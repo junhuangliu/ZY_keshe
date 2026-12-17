@@ -1,11 +1,16 @@
 # -*- coding: utf-8 -*-
-import os, json, numpy as np, mujoco
-HERE=os.path.dirname(os.path.abspath(__file__))
-xml=os.path.join(HERE,'sw_graph','CheLiang_mjcf','mjcf','CheLiang_level.xml')
-m=mujoco.MjModel.from_xml_path(xml); d=mujoco.MjData(m); mujoco.mj_forward(m,d)
-# 按 body 名找麦轮/底盘，看世界 z
-for b in range(m.nbody):
-    nm=mujoco.mj_id2name(m,mujoco.mjtObj.mjOBJ_BODY,b) or ""
-    if any(k in nm for k in ["MaiLun","DiPan","JiaLiChuang","TXCE"]):
-        print(f"{nm[:30]:<30} z={d.xpos[b,2]:.3f} x={d.xpos[b,0]:.3f} y={d.xpos[b,1]:.3f}")
-print("整车 z min/max", round(d.xpos[:,2].min(),3), round(d.xpos[:,2].max(),3))
+import json, os, numpy as np, trimesh, pickle
+SIM=r'D:\ProgramData\git_program\ZY_keshe\simulation'
+items=pickle.load(open(os.path.join(SIM,'_rebuild_items.pkl'),'rb'))
+STL=os.path.join(SIM,'sw_graph','CheLiang_mjcf','mjcf','assets')
+# wheel z centers & chassis
+for grp,nm,ln,M3,stls in items:
+    p=M3[:3,3]
+    if 'MaiLun' in ln or 'DiPan' in nm or 'TXCE' in ln or 'JiaLiChuang' in ln:
+        # wheel lowest vertex
+        zs=[]
+        for f in stls:
+            m=trimesh.load(os.path.join(STL,f)); v=np.array(m.vertices)
+            vw=(M3[:3,:3]@v.T).T+M3[:3,3]; zs.append(vw[:,2])
+        zs=np.concatenate(zs)
+        print(f"{nm[:22]:<22} {ln[:30]:<30} p={np.round(p,3)} zmin={zs.min():.3f} zmax={zs.max():.3f}")

@@ -1,0 +1,58 @@
+# ---- MuJoCo / sw2robot generated caches (rebuildable) ----
+**/.mesh_cache/
+simulation/sw_graph/**/meshes/.mesh_cache/
+simulation/sw_graph/**/meshes/*.mesh_cache/
+
+# extracted intermediate packages (keep final mjcf + source graph)
+simulation/sw_graph/CheLiang/
+simulation/sw_graph/CheLiang_v2/
+simulation/sw_graph/CheLiang_v3/
+simulation/sw_graph/CheLiang_v4/
+
+# 3dxml solidworks native dump (rebuildable, large)
+simulation/sw_graph/**/*.3dxml
+
+# loose intermediate / probe xml and world_parts
+simulation/sw_graph/CheLiang_mjcf/
+simulation/sw_graph/**/world_parts/
+simulation/sw_graph/**/_probe*.xml
+
+# raw solid parts cache and debug npy/pkl
+simulation/parts_solid/
+simulation/_rebuild_data.npy
+simulation/_rebuild_items.pkl
+
+# debug / scratch screenshots (keep v5_chain previews)
+simulation/v5_static/
+simulation/v5_state/
+simulation/v4_*.png
+simulation/ax_*.png
+simulation/ay_*.png
+simulation/back_*.png
+simulation/settle*.png
+simulation/top_*.png
+simulation/drop_*.png
+simulation/torso_*.png
+simulation/ch_*.png
+simulation/db_*.png
+simulation/debug_*.png
+simulation/dabi_*.png
+simulation/lock_*.png
+simulation/rb_*.png
+simulation/view_*.png
+simulation/w2_*.png
+simulation/world_*.png
+simulation/lock_*.png
+simulation/turn_*.png
+simulation/yaw_*.png
+simulation/restore_*.png
+simulation/orig_*.png
+simulation/probe_*.png
+simulation/view_now_*.png
+simulation/MUJOCO_LOG.TXT
+
+# os / editor
+Thumbs.db
+.DS_Store
+__pycache__/
+*.pyc

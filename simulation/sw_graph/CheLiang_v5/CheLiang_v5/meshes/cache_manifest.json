@@ -1,0 +1,432 @@
+{
+ "Board_step_1_STEP__Open_CASCADE_STEP_translator_6_8_1_1_1_step_STEP_1.3dxml": {
+  "config": "Default",
+  "source": "C:\\Users\\JunHuangliu\\AppData\\Local\\Temp\\swx20636\\IC~~\\Open CASCADE STEP translator 6.8 1.1.1.step.STEP.SLDPRT",
+  "textures": {}
+ },
+ "Board_step_STEP__Open_CASCADE_STEP_translator_6_8_2_1_1_step_STEP_1.3dxml": {
+  "config": "Default",
+  "source": "C:\\Users\\JunHuangliu\\AppData\\Local\\Temp\\swx20636\\IC~~\\Open CASCADE STEP translator 6.8 2.1.1.step.STEP.SLDPRT",
+  "textures": {}
+ },
+ "DM_J4340_2EC_V1_1_3d_20260325_1_stp_1.3dxml": {
+  "config": "默认",
+  "source": "C:\\Users\\JunHuangliu\\AppData\\Local\\Temp\\swx20636\\IC~~\\DM-J4340-2EC-V1.1_3d_20260325_1.stp.SLDASM",
+  "textures": {}
+ },
+ "DM_J4340_2EC_V1_1_3d_20260325_1_stp__DM_4340_3D_1_1_1_1_4_stp_1.3dxml": {
+  "config": "Default",
+  "source": "C:\\Users\\JunHuangliu\\AppData\\Local\\Temp\\swx20636\\IC~~\\DM_4340_3D_1_1_1_1_4.stp.SLDPRT",
+  "textures": {}
+ },
+ "DM_J4340_2EC_V1_1_3d_20260325_1_stp__G43_V1_1_3_230824_4_stp_1.3dxml": {
+  "config": "Default",
+  "source": "C:\\Users\\JunHuangliu\\AppData\\Local\\Temp\\swx20636\\IC~~\\G43_V1_1_3-230824_4.stp.SLDPRT",
+  "textures": {}
+ },
+ "DM_J4340_2EC_V1_1_3d_20260325_1_stp__M2_5_100001_stp_1.3dxml": {
+  "config": "Default",
+  "source": "C:\\Users\\JunHuangliu\\AppData\\Local\\Temp\\swx20636\\IC~~\\_M2_5-100001.stp.SLDPRT",
+  "textures": {}
+ },
+ "DM_J4340_2EC_V1_1_3d_20260325_1_stp__M2_5_800_stp_1.3dxml": {
+  "config": "Default",
+  "source": "C:\\Users\\JunHuangliu\\AppData\\Local\\Temp\\swx20636\\IC~~\\M2_5-800.stp.SLDPRT",
+  "textures": {}
+ },
+ "DM_J4340_2EC_V1_1_3d_20260325_1_stp__M2_5_L4_stp_1.3dxml": {
+  "config": "Default",
+  "source": "C:\\Users\\JunHuangliu\\AppData\\Local\\Temp\\swx20636\\IC~~\\M2_5-L4.stp.SLDPRT",
+  "textures": {}
+ },
+ "DM_J4340_2EC_V1_1_3d_20260325_1_stp__M2_5_L6_stp_1.3dxml": {
+  "config": "Default",
+  "source": "C:\\Users\\JunHuangliu\\AppData\\Local\\Temp\\swx20636\\IC~~\\M2_5-L6.stp.SLDPRT",
+  "textures": {}
+ },
+ "DM_J4340_2EC_V1_1_3d_20260325_1_stp__c_4040V300_stp_1.3dxml": {
+  "config": "Default",
+  "source": "C:\\Users\\JunHuangliu\\AppData\\Local\\Temp\\swx20636\\IC~~\\4040V300.stp.SLDPRT",
+  "textures": {}
+ },
+ "DM_J4340_2EC_V1_1_3d_20260325_1_stp__c_4310_202409130001_stp_1.3dxml": {
+  "config": "Default",
+  "source": "C:\\Users\\JunHuangliu\\AppData\\Local\\Temp\\swx20636\\IC~~\\4310_202409130001.stp.SLDPRT",
+  "textures": {}
+ },
+ "DM_J4340_2EC_V1_1_3d_20260325_1_stp__c_4340__3D_20240814_1_2_4_stp_1.3dxml": {
+  "config": "Default",
+  "source": "C:\\Users\\JunHuangliu\\AppData\\Local\\Temp\\swx20636\\IC~~\\4340__3D_20240814_1_2_4.stp.SLDPRT",
+  "textures": {}
+ },
+ "DaBi2_1_1.3dxml": {
+  "config": "Default",
+  "source": "D:\\ProgramData\\git_program\\ZY_keshe\\大臂2_1.SLDPRT",
+  "textures": {}
+ },
+ "DaBi2_2_2.3dxml": {
+  "config": "Default",
+  "source": "D:\\ProgramData\\git_program\\ZY_keshe\\大臂2_2.SLDPRT",
+  "textures": {}
+ },
+ "DaBiDianJiGuDing_1.3dxml": {
+  "config": "Default",
+  "source": "D:\\ProgramData\\git_program\\ZY_keshe\\大臂电机固定.SLDPRT",
+  "textures": {}
+ },
+ "DiPan1_1.3dxml": {
+  "config": "Default",
+  "source": "D:\\ProgramData\\git_program\\ZY_keshe\\底盘1.SLDPRT",
+  "textures": {}
+ },
+ "DianJiGuDing_2.3dxml": {
+  "config": "Default",
+  "source": "D:\\ProgramData\\git_program\\ZY_keshe\\电机固定.SLDPRT",
+  "textures": {}
+ },
+ "Enter_step_1_STEP__ts_1145a_b_a_White_step_1_STEP_1.3dxml": {
+  "config": "Default",
+  "source": "C:\\Users\\JunHuangliu\\AppData\\Local\\Temp\\swx20636\\IC~~\\ts-1145a-b-a_White.step_1.STEP.SLDPRT",
+  "textures": {}
+ },
+ "Enter_step_STEP__ts_1145a_b_a_White_step_STEP_1.3dxml": {
+  "config": "Default",
+  "source": "C:\\Users\\JunHuangliu\\AppData\\Local\\Temp\\swx20636\\IC~~\\ts-1145a-b-a_White.step.STEP.SLDPRT",
+  "textures": {}
+ },
+ "FaLand4D10H10D22_1.3dxml": {
+  "config": "Default",
+  "source": "D:\\ProgramData\\git_program\\ZY_keshe\\法兰d4D10H10D22.SLDPRT",
+  "textures": {}
+ },
+ "FaLand5D15H12D28_1.3dxml": {
+  "config": "Default",
+  "source": "D:\\ProgramData\\git_program\\ZY_keshe\\法兰d5D15H12D28.SLDPRT",
+  "textures": {}
+ },
+ "FaLand8D16H10D32_1.3dxml": {
+  "config": "Default",
+  "source": "D:\\ProgramData\\git_program\\ZY_keshe\\法兰d8D16H10D32.SLDPRT",
+  "textures": {}
+ },
+ "J1_step_1_STEP__c_6308926832_step_1_STEP_1.3dxml": {
+  "config": "默认",
+  "source": "C:\\Users\\JunHuangliu\\AppData\\Local\\Temp\\swx20636\\IC~~\\6308926832.step_1.STEP.SLDASM",
+  "textures": {}
+ },
+ "J1_step_1_STEP__c_6308926992_step_1_STEP_1.3dxml": {
+  "config": "默认",
+  "source": "C:\\Users\\JunHuangliu\\AppData\\Local\\Temp\\swx20636\\IC~~\\6308926992.step_1.STEP.SLDASM",
+  "textures": {}
+ },
+ "J1_step_STEP__c_6308926832_step_STEP_1.3dxml": {
+  "config": "默认",
+  "source": "C:\\Users\\JunHuangliu\\AppData\\Local\\Temp\\swx20636\\IC~~\\6308926832.step.STEP.SLDASM",
+  "textures": {}
+ },
+ "J1_step_STEP__c_6308926992_step_STEP_1.3dxml": {
+  "config": "默认",
+  "source": "C:\\Users\\JunHuangliu\\AppData\\Local\\Temp\\swx20636\\IC~~\\6308926992.step.STEP.SLDASM",
+  "textures": {}
+ },
+ "J3_step_1_STEP__PH2_0_WI_8P_step_STEP_1.3dxml": {
+  "config": "默认",
+  "source": "C:\\Users\\JunHuangliu\\AppData\\Local\\Temp\\swx20636\\IC~~\\PH2.0-WI-8P.step.STEP.SLDASM",
+  "textures": {}
+ },
+ "J3_step_STEP__XH2_54_8P_H_step_STEP_1.3dxml": {
+  "config": "默认",
+  "source": "C:\\Users\\JunHuangliu\\AppData\\Local\\Temp\\swx20636\\IC~~\\XH2.54-8P_H.step.STEP.SLDASM",
+  "textures": {}
+ },
+ "J6_step_1_STEP__PH2_0_WI_4P_step_STEP_1.3dxml": {
+  "config": "默认",
+  "source": "C:\\Users\\JunHuangliu\\AppData\\Local\\Temp\\swx20636\\IC~~\\PH2.0-WI-4P.step.STEP.SLDASM",
+  "textures": {}
+ },
+ "J6_step_STEP__User_Library_XH2_54_4P_AW_step_STEP_1.3dxml": {
+  "config": "Default",
+  "source": "C:\\Users\\JunHuangliu\\AppData\\Local\\Temp\\swx20636\\IC~~\\User_Library-XH2_54-4P-AW.step.STEP.SLDPRT",
+  "textures": {}
+ },
+ "JiXieBiDiZuoGuDing_1_1.3dxml": {
+  "config": "Default",
+  "source": "D:\\ProgramData\\git_program\\ZY_keshe\\机械臂底座固定_1.SLDPRT",
+  "textures": {}
+ },
+ "JiXieBiDiZuoGuDing_2.3dxml": {
+  "config": "Default",
+  "source": "D:\\ProgramData\\git_program\\ZY_keshe\\机械臂底座固定.SLDPRT",
+  "textures": {}
+ },
+ "JiXieBiDiZuo_1.3dxml": {
+  "config": "Default",
+  "source": "D:\\ProgramData\\git_program\\ZY_keshe\\机械臂底座.SLDPRT",
+  "textures": {}
+ },
+ "JianSuQiL43D36_1.3dxml": {
+  "config": "Default",
+  "source": "D:\\ProgramData\\git_program\\ZY_keshe\\减速器L43D36.SLDPRT",
+  "textures": {}
+ },
+ "LunZhouFaLan1_1.3dxml": {
+  "config": "Default",
+  "source": "D:\\ProgramData\\git_program\\ZY_keshe\\轮轴法兰1.SLDPRT",
+  "textures": {}
+ },
+ "PH2_0_WI_4P_step_STEP__PH2_0_WI_4P_0_step_STEP_1.3dxml": {
+  "config": "Default",
+  "source": "C:\\Users\\JunHuangliu\\AppData\\Local\\Temp\\swx20636\\IC~~\\PH2.0-WI-4P-0.step.STEP.SLDPRT",
+  "textures": {}
+ },
+ "PH2_0_WI_4P_step_STEP__PH2_0_WI______step_STEP_1.3dxml": {
+  "config": "Default",
+  "source": "C:\\Users\\JunHuangliu\\AppData\\Local\\Temp\\swx20636\\IC~~\\PH2.0-WI-____.step.STEP.SLDPRT",
+  "textures": {}
+ },
+ "PH2_0_WI_8P_step_STEP__PH2_0_WI_8P_3_step_STEP_1.3dxml": {
+  "config": "Default",
+  "source": "C:\\Users\\JunHuangliu\\AppData\\Local\\Temp\\swx20636\\IC~~\\PH2.0-WI-8P-3.step.STEP.SLDPRT",
+  "textures": {}
+ },
+ "PH2_0_WI_8P_step_STEP__PH2_0_WI______1_step_STEP_1.3dxml": {
+  "config": "Default",
+  "source": "C:\\Users\\JunHuangliu\\AppData\\Local\\Temp\\swx20636\\IC~~\\PH2.0-WI-____-1.step.STEP.SLDPRT",
+  "textures": {}
+ },
+ "S3M_D18d4H11_1.3dxml": {
+  "config": "Default",
+  "source": "D:\\program\\SOLIDWORKS Data\\CopiedParts\\S3M_D18d4H11.SLDPRT",
+  "textures": {}
+ },
+ "S3M_D18d8H11_1.3dxml": {
+  "config": "Default",
+  "source": "d:\\program\\solidworks data\\CopiedParts\\S3M_D18d8H11.SLDPRT",
+  "textures": {}
+ },
+ "SiZhouBi2_1.3dxml": {
+  "config": "Default",
+  "source": "D:\\ProgramData\\git_program\\ZY_keshe\\四轴臂2.SLDPRT",
+  "textures": {}
+ },
+ "SiZhouBi_2.3dxml": {
+  "config": "Default",
+  "source": "D:\\ProgramData\\git_program\\ZY_keshe\\四轴臂.SLDPRT",
+  "textures": {}
+ },
+ "SiZhouDianJiGuDing1_1.3dxml": {
+  "config": "Default",
+  "source": "D:\\ProgramData\\git_program\\ZY_keshe\\四轴电机固定1.SLDPRT",
+  "textures": {}
+ },
+ "SiZhouDianJiGuDing2_1.3dxml": {
+  "config": "Default",
+  "source": "D:\\ProgramData\\git_program\\ZY_keshe\\四轴电机固定2.SLDPRT",
+  "textures": {}
+ },
+ "SiZhouGuDing_3.3dxml": {
+  "config": "Default",
+  "source": "D:\\ProgramData\\git_program\\ZY_keshe\\四轴固定.SLDPRT",
+  "textures": {}
+ },
+ "TXCE_H7_1515_L310JiaLiChuangFA_www_jlcfa_com_1.3dxml": {
+  "config": "默认",
+  "source": "D:\\ProgramData\\git_program\\ZY_keshe\\TXCE-H7-1515-L310嘉立创FA（www.jlcfa.com）.sldprt",
+  "textures": {}
+ },
+ "WuZhouGuDing_1.3dxml": {
+  "config": "Default",
+  "source": "D:\\ProgramData\\git_program\\ZY_keshe\\五轴固定.SLDPRT",
+  "textures": {}
+ },
+ "XH2_54_8P_H_step_STEP__XH2_54_8P_H_1_step_STEP_1.3dxml": {
+  "config": "Default",
+  "source": "C:\\Users\\JunHuangliu\\AppData\\Local\\Temp\\swx20636\\IC~~\\XH2.54-8P_H-1.step.STEP.SLDPRT",
+  "textures": {}
+ },
+ "XiaoBiDianJiGuDing_1.3dxml": {
+  "config": "Default",
+  "source": "D:\\ProgramData\\git_program\\ZY_keshe\\小臂电机固定.SLDPRT",
+  "textures": {}
+ },
+ "XiaoBi_1_1.3dxml": {
+  "config": "Default",
+  "source": "D:\\ProgramData\\git_program\\ZY_keshe\\小臂_1.SLDPRT",
+  "textures": {}
+ },
+ "XiaoBi_2.3dxml": {
+  "config": "Default",
+  "source": "D:\\ProgramData\\git_program\\ZY_keshe\\小臂.SLDPRT",
+  "textures": {}
+ },
+ "ZDT_X28_L32Motor_STEP_1.3dxml": {
+  "config": "默认",
+  "source": "C:\\Users\\JunHuangliu\\AppData\\Local\\Temp\\swx20636\\IC~~\\ZDT_X28_L32Motor.STEP.SLDASM",
+  "textures": {}
+ },
+ "ZDT_X28_L32Motor_STEP__M2_5x9mm_Phillips_STEP_1.3dxml": {
+  "config": "Default",
+  "source": "C:\\Users\\JunHuangliu\\AppData\\Local\\Temp\\swx20636\\IC~~\\M2.5x9mm_Phillips.STEP.SLDPRT",
+  "textures": {}
+ },
+ "ZDT_X28_L32Motor_STEP__SHIM_2_7x4x6_STEP_1.3dxml": {
+  "config": "Default",
+  "source": "C:\\Users\\JunHuangliu\\AppData\\Local\\Temp\\swx20636\\IC~~\\SHIM_2.7x4x6.STEP.SLDPRT",
+  "textures": {}
+ },
+ "ZDT_X28_L32Motor_STEP__WIRE_2_0_STEP_1.3dxml": {
+  "config": "Default",
+  "source": "C:\\Users\\JunHuangliu\\AppData\\Local\\Temp\\swx20636\\IC~~\\WIRE_2.0.STEP.SLDPRT",
+  "textures": {}
+ },
+ "ZDT_X28_L32Motor_STEP__ZDT_X28_V1_2_PCB_step_STEP_1.3dxml": {
+  "config": "默认",
+  "source": "C:\\Users\\JunHuangliu\\AppData\\Local\\Temp\\swx20636\\IC~~\\ZDT_X28_V1.2_PCB.step.STEP.SLDASM",
+  "textures": {}
+ },
+ "ZDT_X28_L32Motor_STEP__ZDT_X28_V1_2_STEP_1.3dxml": {
+  "config": "Default",
+  "source": "C:\\Users\\JunHuangliu\\AppData\\Local\\Temp\\swx20636\\IC~~\\ZDT_X28_V1.2.STEP.SLDPRT",
+  "textures": {}
+ },
+ "ZDT_X28_L32Motor_STEP__c_28_STEPPER_MOTOR_STEP_1.3dxml": {
+  "config": "Default",
+  "source": "C:\\Users\\JunHuangliu\\AppData\\Local\\Temp\\swx20636\\IC~~\\28_STEPPER_MOTOR.STEP.SLDPRT",
+  "textures": {}
+ },
+ "ZDT_X28_V1_2_PCB_step_STEP__Board_step_1_STEP_1.3dxml": {
+  "config": "默认",
+  "source": "C:\\Users\\JunHuangliu\\AppData\\Local\\Temp\\swx20636\\IC~~\\Board.step_1.STEP.SLDASM",
+  "textures": {}
+ },
+ "ZDT_X28_V1_2_PCB_step_STEP__Enter_step_1_STEP_1.3dxml": {
+  "config": "默认",
+  "source": "C:\\Users\\JunHuangliu\\AppData\\Local\\Temp\\swx20636\\IC~~\\Enter.step_1.STEP.SLDASM",
+  "textures": {}
+ },
+ "ZDT_X28_V1_2_PCB_step_STEP__J1_step_1_STEP_1.3dxml": {
+  "config": "默认",
+  "source": "C:\\Users\\JunHuangliu\\AppData\\Local\\Temp\\swx20636\\IC~~\\J1.step_1.STEP.SLDASM",
+  "textures": {}
+ },
+ "ZDT_X28_V1_2_PCB_step_STEP__J3_step_1_STEP_1.3dxml": {
+  "config": "默认",
+  "source": "C:\\Users\\JunHuangliu\\AppData\\Local\\Temp\\swx20636\\IC~~\\J3.step_1.STEP.SLDASM",
+  "textures": {}
+ },
+ "ZDT_X28_V1_2_PCB_step_STEP__J6_step_1_STEP_1.3dxml": {
+  "config": "默认",
+  "source": "C:\\Users\\JunHuangliu\\AppData\\Local\\Temp\\swx20636\\IC~~\\J6.step_1.STEP.SLDASM",
+  "textures": {}
+ },
+ "ZDT_X28_V1_2_PCB_step_STEP__Next_step_1_STEP_1.3dxml": {
+  "config": "默认",
+  "source": "C:\\Users\\JunHuangliu\\AppData\\Local\\Temp\\swx20636\\IC~~\\Next.step_1.STEP.SLDASM",
+  "textures": {}
+ },
+ "ZDT_X35_L40Motor_STEP_1.3dxml": {
+  "config": "默认",
+  "source": "C:\\Users\\JunHuangliu\\AppData\\Local\\Temp\\swx20636\\IC~~\\ZDT_X35_L40Motor.STEP.SLDASM",
+  "textures": {}
+ },
+ "ZDT_X35_L40Motor_STEP__M3x6mm_Phillips_STEP_1.3dxml": {
+  "config": "Default",
+  "source": "C:\\Users\\JunHuangliu\\AppData\\Local\\Temp\\swx20636\\IC~~\\M3x6mm_Phillips.STEP.SLDPRT",
+  "textures": {}
+ },
+ "ZDT_X35_L40Motor_STEP__SHIM_3x7x3_STEP_1.3dxml": {
+  "config": "Default",
+  "source": "C:\\Users\\JunHuangliu\\AppData\\Local\\Temp\\swx20636\\IC~~\\SHIM_3x7x3.STEP.SLDPRT",
+  "textures": {}
+ },
+ "ZDT_X35_L40Motor_STEP__WIRE_2_54_STEP_1.3dxml": {
+  "config": "Default",
+  "source": "C:\\Users\\JunHuangliu\\AppData\\Local\\Temp\\swx20636\\IC~~\\WIRE_2.54.STEP.SLDPRT",
+  "textures": {}
+ },
+ "ZDT_X35_L40Motor_STEP__ZDT_X35_V1_2_PCB_step_STEP_1.3dxml": {
+  "config": "默认",
+  "source": "C:\\Users\\JunHuangliu\\AppData\\Local\\Temp\\swx20636\\IC~~\\ZDT_X35_V1.2_PCB.step.STEP.SLDASM",
+  "textures": {}
+ },
+ "ZDT_X35_L40Motor_STEP__ZDT_X35_V1_2_STEP_1.3dxml": {
+  "config": "Default",
+  "source": "C:\\Users\\JunHuangliu\\AppData\\Local\\Temp\\swx20636\\IC~~\\ZDT_X35_V1.2.STEP.SLDPRT",
+  "textures": {}
+ },
+ "ZDT_X35_L40Motor_STEP__c_35_STEPPER_MOTOR_STEP_1.3dxml": {
+  "config": "Default",
+  "source": "C:\\Users\\JunHuangliu\\AppData\\Local\\Temp\\swx20636\\IC~~\\35_STEPPER_MOTOR.STEP.SLDPRT",
+  "textures": {}
+ },
+ "ZDT_X35_V1_2_PCB_step_STEP__Board_step_STEP_1.3dxml": {
+  "config": "默认",
+  "source": "C:\\Users\\JunHuangliu\\AppData\\Local\\Temp\\swx20636\\IC~~\\Board.step.STEP.SLDASM",
+  "textures": {}
+ },
+ "ZDT_X35_V1_2_PCB_step_STEP__Enter_step_STEP_1.3dxml": {
+  "config": "默认",
+  "source": "C:\\Users\\JunHuangliu\\AppData\\Local\\Temp\\swx20636\\IC~~\\Enter.step.STEP.SLDASM",
+  "textures": {}
+ },
+ "ZDT_X35_V1_2_PCB_step_STEP__J1_step_STEP_1.3dxml": {
+  "config": "默认",
+  "source": "C:\\Users\\JunHuangliu\\AppData\\Local\\Temp\\swx20636\\IC~~\\J1.step.STEP.SLDASM",
+  "textures": {}
+ },
+ "ZDT_X35_V1_2_PCB_step_STEP__J3_step_STEP_1.3dxml": {
+  "config": "默认",
+  "source": "C:\\Users\\JunHuangliu\\AppData\\Local\\Temp\\swx20636\\IC~~\\J3.step.STEP.SLDASM",
+  "textures": {}
+ },
+ "ZDT_X35_V1_2_PCB_step_STEP__J6_step_STEP_1.3dxml": {
+  "config": "默认",
+  "source": "C:\\Users\\JunHuangliu\\AppData\\Local\\Temp\\swx20636\\IC~~\\J6.step.STEP.SLDASM",
+  "textures": {}
+ },
+ "ZDT_X35_V1_2_PCB_step_STEP__Next_step_STEP_1.3dxml": {
+  "config": "默认",
+  "source": "C:\\Users\\JunHuangliu\\AppData\\Local\\Temp\\swx20636\\IC~~\\Next.step.STEP.SLDASM",
+  "textures": {}
+ },
+ "ZhuanZhouDianPian_1.3dxml": {
+  "config": "Default",
+  "source": "D:\\ProgramData\\git_program\\ZY_keshe\\转轴垫片.SLDPRT",
+  "textures": {}
+ },
+ "angular_contact_ball_bearings_gb_3.3dxml": {
+  "config": "Rolling bearings S719-4 GB 292-94",
+  "source": "d:\\program\\solidworks data\\browser\\gb\\bearing\\rolling bearings\\angular contact ball bearings gb.sldprt",
+  "textures": {}
+ },
+ "c_6308926832_step_1_STEP__Extruded_4_step_STEP_1.3dxml": {
+  "config": "Default",
+  "source": "C:\\Users\\JunHuangliu\\AppData\\Local\\Temp\\swx20636\\IC~~\\Extruded-4.step.STEP.SLDPRT",
+  "textures": {}
+ },
+ "c_6308926832_step_STEP__Extruded_0_step_STEP_1.3dxml": {
+  "config": "Default",
+  "source": "C:\\Users\\JunHuangliu\\AppData\\Local\\Temp\\swx20636\\IC~~\\Extruded-0.step.STEP.SLDPRT",
+  "textures": {}
+ },
+ "c_6308926992_step_1_STEP__Extruded_step_1_STEP_1.3dxml": {
+  "config": "Default",
+  "source": "C:\\Users\\JunHuangliu\\AppData\\Local\\Temp\\swx20636\\IC~~\\Extruded.step_1.STEP.SLDPRT",
+  "textures": {}
+ },
+ "c_6308926992_step_STEP__Extruded_step_STEP_1.3dxml": {
+  "config": "Default",
+  "source": "C:\\Users\\JunHuangliu\\AppData\\Local\\Temp\\swx20636\\IC~~\\Extruded.step.STEP.SLDPRT",
+  "textures": {}
+ },
+ "c_75mmMaiLun_You_stp_1.3dxml": {
+  "config": "Default",
+  "source": "C:\\Users\\JunHuangliu\\AppData\\Local\\Temp\\swx20636\\IC~~\\75mm麦轮_右.stp.SLDPRT",
+  "textures": {}
+ },
+ "c_75mmMaiLun_Zuo_stp_1.3dxml": {
+  "config": "Default",
+  "source": "C:\\Users\\JunHuangliu\\AppData\\Local\\Temp\\swx20636\\IC~~\\75mm麦轮_左.stp.SLDPRT",
+  "textures": {}
+ }
+}
