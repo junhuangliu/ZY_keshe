@@ -1,0 +1,81 @@
+# MuJoCo 模型：5 自由度机械臂 + 夹爪，网格来自 SolidWorks 装配体分组
+# 坐标系：Z 向上，底座原点；单位米。关节：J1 腰转(Z)，J2/J3/J4 俯仰(Y)，J5 滚转(臂向)。
+# 连杆父子原点按装配系分组质心在模型系中的位置对齐；局部网格已减去参考点。
+<mujoco model="arm5dof">
+  <compiler angle="radian" meshdir="mj_mesh" autolimits="true"/>
+  <option timestep="0.002"/>
+  <size nstack="300000"/>
+  <visual>
+    <global offwidth="640" offheight="480"/>
+  </visual>
+
+  <default>
+    <joint damping="0.5" armature="0.01" limited="true"/>
+    <geom condim="3" friction="1.0 0.1 0.1" contype="1" conaffinity="1"/>
+  </default>
+
+  <asset>
+    <mesh name="base"      file="base.stl"/>
+    <mesh name="upper_arm" file="upper_arm.stl"/>
+    <mesh name="fore_arm"  file="fore_arm.stl"/>
+    <mesh name="wrist"     file="wrist.stl"/>
+    <mesh name="gripper"   file="gripper.stl"/>
+    <mesh name="other"     file="other.stl"/>
+  </asset>
+
+  <worldbody>
+    <light name="key_light" pos="0 0.6 1.2" dir="0 -0.3 -1" diffuse="0.9 0.9 0.9" specular="0.3 0.3 0.3"/>
+    <light name="fill_light" pos="-0.6 -0.4 0.6" dir="0.3 0.3 -1" diffuse="0.4 0.4 0.4"/>
+    <geom name="floor" type="plane" size="2 2 0.05" rgba="0.85 0.85 0.85 1" condim="3"/>
+
+    <!-- 底座（固定连杆，含底盘/麦轮/底座电机） -->
+    <body name="base_link" pos="0 0 0">
+      <inertial pos="0 0 0" mass="2.0" diaginertia="0.02 0.02 0.02"/>
+      <geom name="base_geom" mesh="base" rgba="0.55 0.57 0.6 1" type="mesh"/>
+      <geom name="other_geom" mesh="other" rgba="0.75 0.75 0.75 1" type="mesh"/>
+
+      <!-- J1 腰转：绕 Z；原点=底座质心上方 -->
+      <body name="yaw_link" pos="-0.037 0.091 0.065">
+        <inertial pos="0 0 0" mass="0.3" diaginertia="0.001 0.001 0.001"/>
+        <joint name="J1_yaw" type="hinge" axis="0 0 1" range="-3.14 3.14"/>
+
+        <!-- J2 肩俯仰：绕 Y；upper 原点=自身盒中心 -->
+        <body name="upper_link" pos="0 0 0">
+          <inertial pos="0 0 0" mass="0.3" diaginertia="0.001 0.001 0.001"/>
+          <joint name="J2_shoulder" type="hinge" axis="0 1 0" range="-2.26 1.57"/>
+          <geom name="upper_geom" mesh="upper_arm" rgba="0.31 0.53 0.78 1" type="mesh"/>
+
+          <!-- J3 肘俯仰：绕 Y；fore 相对 upper -->
+          <body name="fore_link" pos="-0.004 0.052 -0.006">
+            <inertial pos="0 0 0" mass="0.25" diaginertia="0.0008 0.0008 0.0008"/>
+            <joint name="J3_elbow" type="hinge" axis="0 1 0" range="-2.62 2.62"/>
+            <geom name="fore_geom" mesh="fore_arm" rgba="0.44 0.70 0.53 1" type="mesh"/>
+
+            <!-- J4 腕俯仰：绕 Y；wrist 相对 fore -->
+            <body name="wrist_link" pos="0.075 0.033 -0.105">
+              <inertial pos="0 0 0" mass="0.15" diaginertia="0.0003 0.0003 0.0003"/>
+              <joint name="J4_wrist" type="hinge" axis="0 1 0" range="-2.62 2.62"/>
+              <geom name="wrist_geom" mesh="wrist" rgba="0.88 0.66 0.29 1" type="mesh"/>
+
+              <!-- J5 腕滚转：绕臂向(局部 Z)；gripper 相对 wrist -->
+              <body name="gripper_link" pos="0.000 -0.015 0.053">
+                <inertial pos="0 0 0" mass="0.15" diaginertia="0.0003 0.0003 0.0003"/>
+                <joint name="J5_roll" type="hinge" axis="0 0 1" range="-3.14 3.14"/>
+                <geom name="grip_geom" mesh="gripper" rgba="0.75 0.31 0.30 1" type="mesh"/>
+                <site name="end_effector" pos="0 0 0.12" size="0.015" rgba="0.2 0.2 0.2 1"/>
+              </body>
+            </body>
+          </body>
+        </body>
+      </body>
+    </body>
+  </worldbody>
+
+  <actuator>
+    <position name="act_J1" joint="J1_yaw"      kp="80"  kv="8"  ctrlrange="-3.14 3.14"/>
+    <position name="act_J2" joint="J2_shoulder" kp="120" kv="12" ctrlrange="-2.26 1.57"/>
+    <position name="act_J3" joint="J3_elbow"     kp="120" kv="12" ctrlrange="-2.62 2.62"/>
+    <position name="act_J4" joint="J4_wrist"     kp="80"  kv="8"  ctrlrange="-2.62 2.62"/>
+    <position name="act_J5" joint="J5_roll"     kp="40"  kv="4"  ctrlrange="-3.14 3.14"/>
+  </actuator>
+</mujoco>

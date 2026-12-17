@@ -1,0 +1,40 @@
+# Closed-loop closures for loop_closure_relay (runtime IK).
+closures:
+- link_a: S3M_D18d8H11_1
+  link_b: JianSuQiL43D36_2
+  point: [0.01388918, 0.12283135, -0.11368227]
+  axis: [-0.98622796, -0.0, 0.1653917]
+- link_a: DaBi2_2_2
+  link_b: XiaoBi_2
+  point: [-0.05268121, 0.12283135, -0.10251833]
+  axis: [-0.98622796, -0.0, 0.1653917]
+- link_a: S3M_D18d4H11_2
+  link_b: ZDT_X35_L40Motor_STEP_7
+  point: [0.05173714, 0.13506254, -0.04656943]
+  axis: [-0.98622796, -0.0, 0.1653917]
+- link_a: S3M_D18d4H11_1
+  link_b: ZDT_X35_L40Motor_STEP_6
+  point: [-0.06236755, 0.07727734, -0.06518954]
+  axis: [0.98622796, -0.0, -0.1653917]
+- link_a: S3M_D18d8H11_2
+  link_b: JianSuQiL43D36_1
+  point: [-0.02712127, 0.036, 0.00454827]
+  axis: [0.98622796, 0.0, -0.1653917]
+- link_a: ZDT_X35_L40Motor_STEP_8
+  link_b: JiXieBiDiZuo_1
+  point: [-0.0, 0.016, 0.0]
+  axis: [-0.0, 1.0, 0.0]
+- link_a: DaBi2_2_2
+  link_b: JiXieBiDiZuoGuDing_1_1
+  point: [-0.05227008, 0.036, 0.00876576]
+  axis: [0.98622796, -0.0, -0.1653917]
+- link_a: angular_contact_ball_bearings_gb_3
+  link_b: JiXieBiDiZuoGuDing_1_1
+  point: [-0.03451798, 0.036, 0.00578871]
+  axis: [0.98622796, 0.0, -0.1653917]
+- link_a: ZDT_X35_L40Motor_STEP_9
+  link_b: FaLand5D15H12D28_1
+  point: [0.05439151, 0.10401513, 0.09327489]
+  axis: [0.84193086, -0.511452, -0.17195719]
+dependent: [DaBi2_1_1__XiaoBi_1_1, JiXieBiDiZuo_1__DaBi2_1_1]
+independent: [DiPan1_1__JiXieBiDiZuo_1, SiZhouBi_2__WuZhouGuDing_1, XiaoBi_2__SiZhouGuDing_3]

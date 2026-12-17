@@ -1,0 +1,69 @@
+{
+  "底盘": [
+    "ZDT_X35_L40Motor.STEP-1",
+    "ZDT_X35_L40Motor.STEP-2",
+    "ZDT_X35_L40Motor.STEP-3",
+    "ZDT_X35_L40Motor.STEP-4",
+    "75mm麦轮_右.stp-1",
+    "75mm麦轮_右.stp-2",
+    "75mm麦轮_左.stp-1",
+    "75mm麦轮_左.stp-2",
+    "TXCE-H7-1515-L310嘉立创FA（www.jlcfa.com）-1",
+    "TXCE-H7-1515-L310嘉立创FA（www.jlcfa.com）-2",
+    "底盘1-1",
+    "轮轴法兰1-1",
+    "轮轴法兰1-2",
+    "电机固定-2",
+    "转轴垫片-1",
+    "转轴垫片-2",
+    "转轴垫片-3"
+  ],
+  "小臂": [
+    "小臂_1-1",
+    "小臂-2",
+    "减速器L43D36-2",
+    "法兰d8D16H10D32-4",
+    "法兰d4D10H10D22-1",
+    "angular contact ball bearings gb-4",
+    "S3M_D18d8H11-1",
+    "小臂电机固定-1",
+    "ZDT_X35_L40Motor.STEP-7",
+    "S3M_D18d4H11-2"
+  ],
+  "大臂": [
+    "ZDT_X35_L40Motor.STEP-6",
+    "大臂2_1-1",
+    "大臂2_2-2",
+    "减速器L43D36-1",
+    "法兰d8D16H10D32-1",
+    "angular contact ball bearings gb-3",
+    "法兰d4D10H10D22-2",
+    "S3M_D18d8H11-2",
+    "大臂电机固定-1",
+    "S3M_D18d4H11-1"
+  ],
+  "中轴转盘": [
+    "机械臂底座固定-2",
+    "机械臂底座-1",
+    "ZDT_X35_L40Motor.STEP-8",
+    "机械臂底座固定_1-1"
+  ],
+  "腕关节": [
+    "ZDT_X35_L40Motor.STEP-9",
+    "五轴固定-1",
+    "法兰d5D15H12D28-1",
+    "法兰d4D10H10D22-3",
+    "angular contact ball bearings gb-5"
+  ],
+  "顶部法兰轴": [
+    "ZDT_X28_L32Motor.STEP-1"
+  ],
+  "桡关节": [
+    "四轴臂-2",
+    "DM-J4340-2EC-V1.1_3d_20260325_1.stp-1",
+    "四轴电机固定1-1",
+    "四轴电机固定2-1",
+    "四轴固定-3",
+    "四轴臂2-1"
+  ]
+}

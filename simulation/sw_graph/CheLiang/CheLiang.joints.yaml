@@ -1,0 +1,353 @@
+# Joint config -- this IS the kinematic tree.  Edit parent/child to
+# re-wire the chain and 'type' per edge, then re-run:
+#   uv run python -m sw2robot.exporter.export <asm> --config this_file.yaml
+# type: fixed | revolute | prismatic | continuous | planar | floating
+# Sub-assemblies with moving internals expand automatically;
+# override with  expand: [name-substr]  /  no_expand: [name-substr]
+# Embedded SW2URDF CoordSys/RefAxis config auto-applies when present;
+# set sw2urdf_config: off | require  to disable or enforce it, or
+#   sw2urdf_config: sw2urdf_compat  to migrate the add-in's OWN output --
+#   authored axis signs and its mass/inertia, instead of re-deriving
+# A CAD-only part (a dummy axis) can stay in the tree but export as a
+# bare frame -- no visual, no collision, no inertial:
+#   frame_only: [<part or link name>, ...]   (editor: the row checkbox)
+# Named SolidWorks coordinate systems become frame-only links (an
+# empty dummy_link on a fixed joint -- no visual/collision/inertial),
+# on the part/sub-assembly they were drawn in.  Turn off or pick:
+#   coordinate_system_links: off | all | [<CoordSys name>, ...]
+# Gazebo sensors for the ROS 2 export's gz_sim.launch.py, each on a
+# URDF link (a coordinate-system link puts one exactly where drawn);
+# type: imu | contact, topic default /<name>, update_rate default 100:
+#   gazebo_sensors:
+#     - {name: body_imu, type: imu, link: base_link}
+#     - {name: foot_contact, type: contact, link: foot, update_rate: 50}
+#   optional pose: [x, y, z, roll, pitch, yaw] in the link's frame
+#   (a turned IMU gets its own frame link <name>_frame to report in);
+#   a contact sensor's collisions: [<URDF collision name>, ...]
+# Per-link <collision> geometry (default: the CAD mesh, as the visual;
+# inertia never depends on it).  mode: mesh | hull | coacd | file | none
+# plus primitives (link frame, m/rad) that replace or add to it:
+#   collision:
+#     <link>: {mode: coacd, coacd: {quality: fine, threshold: 0.05}}
+#     <link>: {mode: file, file: meshes/<part>_collision.stl}
+#     <link>:
+#       combine: replace            # or add
+#       primitives:
+#         - {name: arc_0, type: cylinder, xyz: [0, 0, 0], rpy: [0, 0, 0],
+#            radius: 0.01, length: 0.03}   # box: size [x, y, z];
+#           # sphere: radius; capsule: radius + length (along local Z)
+# Model only half a symmetric robot and generate the rest -- links,
+# joints, inertials and meshes reflected through a base_link plane
+# (same q on both sides = mirror pose; limits carry over unchanged):
+#   mirror_limbs:
+#     - {root: right_arm_0, plane: xz, rename: {right: left}}
+# Build variants (--variant NAME): the same model with CAD
+# sub-assemblies as single links; the normal build ignores them:
+#   variants:
+#     modules: {default: no_expand, subassemblies: {arm-1: expand}}
+# A CAD reference axis can define ONE joint the mates do not show:
+#   axis_joints: [{axis: <RefAxis name>, parent: <part>, child: <part>}]
+#   (the pair may have no mate at all -- a forgotten constraint)
+# Optional per-joint actuator/physics (movable joints only):
+#   effort: 5   velocity: 2   dynamics: {damping: 0.1, friction: 0.0}
+#   safety_controller: {soft_lower_limit: -1, soft_upper_limit: 1, k_position: 100, k_velocity: 10}   calibration: {rising: 0.0}
+base: DaBi2_2_2
+joints:
+  - parent: DaBi2_2_2
+    child:  DaBi2_1_1
+    type:   fixed # mates: CONCENTRIC, PARALLEL, COINCIDENT, CONCENTRIC, PARALLEL, COINCIDENT | geo: only axial slide along a fastener axis
+  - parent: DaBi2_2_2
+    child:  DaBiDianJiGuDing_1
+    type:   fixed # mates: COINCIDENT, COINCIDENT, COINCIDENT, COINCIDENT | geo: only axial slide along a fastener axis
+  - parent: DaBiDianJiGuDing_1
+    child:  ZDT_X35_L40Motor_STEP_6
+    type:   fixed # mates: CONCENTRIC, CONCENTRIC, COINCIDENT, CONCENTRIC, CONCENTRIC, COINCIDENT | geo: fully constrained
+  - parent: ZDT_X35_L40Motor_STEP_6
+    child:  S3M_D18d4H11_1
+    type:   revolute # mates: CONCENTRIC, DISTANCE, CONCENTRIC, DISTANCE | geo: free rotation about mate axis (1 DOF)
+    lower: -3.141592
+    upper: 3.141592
+  - parent: DaBi2_1_1
+    child:  XiaoBi_1_1
+    type:   revolute # mates: CONCENTRIC, DISTANCE, CONCENTRIC, DISTANCE | geo: free rotation about mate axis (1 DOF)
+    lower: -3.141592
+    upper: 3.141592
+  - parent: XiaoBi_1_1
+    child:  XiaoBiDianJiGuDing_1
+    type:   fixed # mates: PARALLEL, DISTANCE, PARALLEL, DISTANCE | geo: under-constrained (2 DOF) -> fixed; verify
+  - parent: XiaoBi_1_1
+    child:  ZDT_X35_L40Motor_STEP_7
+    type:   fixed # mates: PARALLEL, PARALLEL | geo: under-constrained (4 DOF) -> fixed; verify
+  - parent: XiaoBi_1_1
+    child:  XiaoBi_2
+    type:   fixed # mates: PARALLEL, PARALLEL | geo: under-constrained (4 DOF) -> fixed; verify
+  - parent: XiaoBi_2
+    child:  SiZhouDianJiGuDing1_1
+    type:   fixed # mates: COINCIDENT, COINCIDENT, COINCIDENT, COINCIDENT, COINCIDENT, COINCIDENT | geo: fully constrained
+  - parent: SiZhouDianJiGuDing1_1
+    child:  DM_J4340_2EC_V1_1_3d_20260325_1_stp_1
+    type:   fixed # mates: CONCENTRIC, CONCENTRIC, COINCIDENT, CONCENTRIC, CONCENTRIC, COINCIDENT | geo: fully constrained
+  - parent: DM_J4340_2EC_V1_1_3d_20260325_1_stp_1
+    child:  SiZhouDianJiGuDing2_1
+    type:   revolute # mates: COINCIDENT, CONCENTRIC, COINCIDENT, CONCENTRIC | geo: free rotation about mate axis (1 DOF)
+    lower: -3.141592
+    upper: 3.141592
+  - parent: ZDT_X35_L40Motor_STEP_7
+    child:  S3M_D18d4H11_2
+    type:   revolute # mates: CONCENTRIC, DISTANCE, CONCENTRIC, DISTANCE | geo: free rotation about mate axis (1 DOF)
+    lower: -3.141592
+    upper: 3.141592
+  - parent: DaBi2_1_1
+    child:  FaLand4D10H10D22_1
+    type:   revolute # mates: CONCENTRIC, COINCIDENT, CONCENTRIC, COINCIDENT | geo: free rotation about mate axis (1 DOF)
+    lower: -3.141592
+    upper: 3.141592
+  - parent: DaBi2_1_1
+    child:  FaLand8D16H10D32_1
+    type:   revolute # mates: CONCENTRIC, COINCIDENT, CONCENTRIC, COINCIDENT | geo: free rotation about mate axis (1 DOF)
+    lower: -3.141592
+    upper: 3.141592
+  - parent: DaBi2_2_2
+    child:  JiXieBiDiZuoGuDing_1_1
+    type:   revolute # mates: CONCENTRIC, DISTANCE, CONCENTRIC, DISTANCE | geo: free rotation about mate axis (1 DOF)
+    lower: -3.141592
+    upper: 3.141592
+  - parent: JiXieBiDiZuoGuDing_1_1
+    child:  JiXieBiDiZuoGuDing_2
+    type:   fixed # mates: PARALLEL, PARALLEL | geo: under-constrained (4 DOF) -> fixed; verify
+  - parent: DaBi2_2_2
+    child:  FaLand8D16H10D32_4
+    type:   revolute # mates: CONCENTRIC, COINCIDENT, CONCENTRIC, COINCIDENT | geo: free rotation about mate axis (1 DOF)
+    lower: -3.141592
+    upper: 3.141592
+  - parent: XiaoBi_2
+    child:  JianSuQiL43D36_2
+    type:   revolute # mates: CONCENTRIC, DISTANCE, CONCENTRIC, DISTANCE | geo: free rotation about mate axis (1 DOF)
+    lower: -3.141592
+    upper: 3.141592
+  - parent: JianSuQiL43D36_2
+    child:  S3M_D18d8H11_1
+    type:   revolute # mates: CONCENTRIC, DISTANCE, CONCENTRIC, DISTANCE | geo: free rotation about mate axis (1 DOF)
+    lower: -3.141592
+    upper: 3.141592
+  - parent: JiXieBiDiZuoGuDing_2
+    child:  JianSuQiL43D36_1
+    type:   revolute # mates: COINCIDENT, CONCENTRIC, COINCIDENT, CONCENTRIC | geo: free rotation about mate axis (1 DOF)
+    lower: -3.141592
+    upper: 3.141592
+  - parent: JianSuQiL43D36_1
+    child:  S3M_D18d8H11_2
+    type:   revolute # mates: CONCENTRIC, DISTANCE, CONCENTRIC, DISTANCE | geo: free rotation about mate axis (1 DOF)
+    lower: -3.141592
+    upper: 3.141592
+  - parent: JiXieBiDiZuoGuDing_2
+    child:  JiXieBiDiZuo_1
+    type:   revolute # mates: COINCIDENT, CONCENTRIC, COINCIDENT, CONCENTRIC | geo: free rotation about mate axis (1 DOF)
+    lower: -3.141592
+    upper: 3.141592
+  - parent: JiXieBiDiZuo_1
+    child:  ZhuanZhouDianPian_1
+    type:   fixed # mates: CONCENTRIC, COINCIDENT, CONCENTRIC, COINCIDENT | fastener welded fixed
+  - parent: ZhuanZhouDianPian_1
+    child:  DiPan1_1
+    type:   fixed # mates: COINCIDENT, CONCENTRIC, PARALLEL, COINCIDENT, CONCENTRIC, PARALLEL | fastener welded fixed
+  - parent: ZhuanZhouDianPian_1
+    child:  ZhuanZhouDianPian_2
+    type:   fixed # mates: CONCENTRIC, DISTANCE, PARALLEL, CONCENTRIC, DISTANCE, PARALLEL | fastener welded fixed
+  - parent: DiPan1_1
+    child:  TXCE_H7_1515_L310JiaLiChuangFA_www_jlcfa_com_2
+    type:   fixed # mates: COINCIDENT, COINCIDENT, COINCIDENT, COINCIDENT, COINCIDENT, COINCIDENT | geo: fully constrained
+  - parent: ZhuanZhouDianPian_2
+    child:  ZhuanZhouDianPian_3
+    type:   fixed # mates: CONCENTRIC, PARALLEL, DISTANCE, CONCENTRIC, PARALLEL, DISTANCE | fastener welded fixed
+  - parent: TXCE_H7_1515_L310JiaLiChuangFA_www_jlcfa_com_2
+    child:  ZDT_X35_L40Motor_STEP_2
+    type:   fixed # mates: COINCIDENT, COINCIDENT, COINCIDENT, COINCIDENT, COINCIDENT, COINCIDENT | geo: fully constrained
+  - parent: ZhuanZhouDianPian_3
+    child:  ZDT_X35_L40Motor_STEP_8
+    type:   fixed # mates: PARALLEL, COINCIDENT, PARALLEL, COINCIDENT | fastener welded fixed
+  - parent: ZDT_X35_L40Motor_STEP_2
+    child:  c_75mmMaiLun_You_stp_2
+    type:   revolute # mates: CONCENTRIC, DISTANCE, CONCENTRIC, DISTANCE | geo: free rotation about mate axis (1 DOF)
+    lower: -3.141592
+    upper: 3.141592
+  - parent: JiXieBiDiZuoGuDing_1_1
+    child:  angular_contact_ball_bearings_gb_3
+    type:   revolute # mates: CONCENTRIC, COINCIDENT, CONCENTRIC, COINCIDENT | geo: free rotation about mate axis (1 DOF)
+    lower: -3.141592
+    upper: 3.141592
+  - parent: SiZhouDianJiGuDing1_1
+    child:  SiZhouGuDing_3
+    type:   revolute # mates: CONCENTRIC, CONCENTRIC | geo: free rotation about mate axis (2 DOF)
+    lower: -3.141592
+    upper: 3.141592
+  - parent: SiZhouGuDing_3
+    child:  SiZhouBi_2
+    type:   fixed # mates: COINCIDENT, COINCIDENT, CONCENTRIC, COINCIDENT, COINCIDENT, CONCENTRIC | geo: fully constrained
+  - parent: SiZhouGuDing_3
+    child:  SiZhouBi2_1
+    type:   fixed # mates: COINCIDENT, CONCENTRIC, PARALLEL, COINCIDENT, CONCENTRIC, PARALLEL | geo: fully constrained
+  - parent: SiZhouBi_2
+    child:  ZDT_X35_L40Motor_STEP_9
+    type:   fixed # mates: CONCENTRIC, COINCIDENT, PARALLEL, CONCENTRIC, COINCIDENT, PARALLEL | geo: fully constrained
+  - parent: ZDT_X35_L40Motor_STEP_9
+    child:  FaLand5D15H12D28_1
+    type:   revolute # mates: CONCENTRIC, DISTANCE, CONCENTRIC, DISTANCE | geo: free rotation about mate axis (1 DOF)
+    lower: -3.141592
+    upper: 3.141592
+  - parent: SiZhouBi2_1
+    child:  angular_contact_ball_bearings_gb_5
+    type:   revolute # mates: CONCENTRIC, COINCIDENT, CONCENTRIC, COINCIDENT | geo: free rotation about mate axis (1 DOF)
+    lower: -3.141592
+    upper: 3.141592
+  - parent: SiZhouBi_2
+    child:  WuZhouGuDing_1
+    type:   revolute # mates: CONCENTRIC, CONCENTRIC | geo: free rotation about mate axis (2 DOF)
+    lower: -3.141592
+    upper: 3.141592
+  - parent: WuZhouGuDing_1
+    child:  ZDT_X28_L32Motor_STEP_1
+    type:   fixed # mates: WIDTH, WIDTH, COINCIDENT, WIDTH, WIDTH, COINCIDENT | geo: fully constrained
+  - parent: WuZhouGuDing_1
+    child:  FaLand4D10H10D22_3
+    type:   revolute # mates: CONCENTRIC, COINCIDENT, CONCENTRIC, COINCIDENT | geo: free rotation about mate axis (1 DOF)
+    lower: -3.141592
+    upper: 3.141592
+  - parent: XiaoBi_1_1
+    child:  angular_contact_ball_bearings_gb_4
+    type:   revolute # mates: CONCENTRIC, CONCENTRIC | geo: free rotation about mate axis (2 DOF)
+    lower: -3.141592
+    upper: 3.141592
+  - parent: DaBi2_2_2
+    child:  FaLand4D10H10D22_2
+    type:   revolute # mates: COINCIDENT, COINCIDENT | geo: free rotation about mate axis (2 DOF)
+    lower: -3.141592
+    upper: 3.141592
+  - parent: TXCE_H7_1515_L310JiaLiChuangFA_www_jlcfa_com_2
+    child:  ZDT_X35_L40Motor_STEP_3
+    type:   fixed # mates: COINCIDENT, COINCIDENT | geo: under-constrained (3 DOF) -> fixed; verify
+  - parent: ZDT_X35_L40Motor_STEP_3
+    child:  c_75mmMaiLun_You_stp_1
+    type:   revolute # mates: CONCENTRIC, CONCENTRIC | geo: free rotation about mate axis (2 DOF)
+    lower: -3.141592
+    upper: 3.141592
+  - parent: ZDT_X35_L40Motor_STEP_3
+    child:  ZDT_X35_L40Motor_STEP_1
+    type:   prismatic # mates: COINCIDENT, COINCIDENT, COINCIDENT, COINCIDENT | geo: 1 DOF pure translation
+    lower: -0.05
+    upper: 0.05
+  - parent: ZDT_X35_L40Motor_STEP_1
+    child:  DianJiGuDing_2
+    type:   revolute # mates: COINCIDENT, CONCENTRIC, COINCIDENT, CONCENTRIC | geo: free rotation about mate axis (1 DOF)
+    lower: -3.141592
+    upper: 3.141592
+  - parent: ZDT_X35_L40Motor_STEP_1
+    child:  c_75mmMaiLun_Zuo_stp_1
+    type:   revolute # mates: CONCENTRIC, CONCENTRIC | geo: free rotation about mate axis (2 DOF)
+    lower: -3.141592
+    upper: 3.141592
+  - parent: c_75mmMaiLun_Zuo_stp_1
+    child:  LunZhouFaLan1_2
+    type:   revolute # mates: CONCENTRIC, CONCENTRIC | geo: free rotation about mate axis (2 DOF)
+    lower: -3.141592
+    upper: 3.141592
+  - parent: ZDT_X35_L40Motor_STEP_1
+    child:  ZDT_X35_L40Motor_STEP_4
+    type:   prismatic # mates: COINCIDENT, COINCIDENT, COINCIDENT, COINCIDENT | geo: 1 DOF pure translation
+    lower: -0.05
+    upper: 0.05
+  - parent: ZDT_X35_L40Motor_STEP_4
+    child:  TXCE_H7_1515_L310JiaLiChuangFA_www_jlcfa_com_1
+    type:   fixed # mates: COINCIDENT, COINCIDENT, COINCIDENT, COINCIDENT, COINCIDENT, COINCIDENT | geo: fully constrained
+  - parent: ZDT_X35_L40Motor_STEP_4
+    child:  c_75mmMaiLun_Zuo_stp_2
+    type:   revolute # mates: CONCENTRIC, CONCENTRIC | geo: free rotation about mate axis (2 DOF)
+    lower: -3.141592
+    upper: 3.141592
+  - parent: c_75mmMaiLun_Zuo_stp_2
+    child:  LunZhouFaLan1_1
+    type:   revolute # mates: CONCENTRIC, CONCENTRIC | geo: free rotation about mate axis (2 DOF)
+    lower: -3.141592
+    upper: 3.141592
+
+# --- robot-compiler module interface (optional) ---
+# up_axis: z   # z turns SolidWorks Y-up into URDF Z-up; y (default) keeps the CAD frame
+# root_link_name: base_link   # input port; '' keeps the part name
+# ports:                       # output connectors (-> dummy_link)
+#   - parent: <tip link>       # xyz/rpy in that link's frame,
+#     xyz: [0, 0, 0]           # +Z = outgoing connector axis
+#     rpy: [0, 0, 0]
+
+# --- all mate-connected pairs (for reference; re-wire above) ---
+#   DM_J4340_2EC_V1_1_3d_20260325_1_stp_1  <->  SiZhouDianJiGuDing1_1   (CONCENTRIC, CONCENTRIC, COINCIDENT, CONCENTRIC, CONCENTRIC, COINCIDENT)
+#   DM_J4340_2EC_V1_1_3d_20260325_1_stp_1  <->  SiZhouDianJiGuDing2_1   (COINCIDENT, CONCENTRIC, COINCIDENT, CONCENTRIC)
+#   DM_J4340_2EC_V1_1_3d_20260325_1_stp_1  <->  SiZhouGuDing_3   (COINCIDENT, COINCIDENT)
+#   DaBi2_1_1  <->  DaBi2_2_2   (CONCENTRIC, PARALLEL, COINCIDENT, CONCENTRIC, PARALLEL, COINCIDENT)
+#   DaBi2_1_1  <->  FaLand4D10H10D22_1   (CONCENTRIC, COINCIDENT, CONCENTRIC, COINCIDENT)
+#   DaBi2_1_1  <->  FaLand8D16H10D32_1   (CONCENTRIC, COINCIDENT, CONCENTRIC, COINCIDENT)
+#   DaBi2_1_1  <->  JiXieBiDiZuoGuDing_2   (DISTANCE, DISTANCE)
+#   DaBi2_1_1  <->  XiaoBi_1_1   (CONCENTRIC, DISTANCE, CONCENTRIC, DISTANCE)
+#   DaBi2_2_2  <->  DaBiDianJiGuDing_1   (COINCIDENT, COINCIDENT, COINCIDENT, COINCIDENT)
+#   DaBi2_2_2  <->  FaLand4D10H10D22_2   (COINCIDENT, COINCIDENT)
+#   DaBi2_2_2  <->  FaLand8D16H10D32_4   (CONCENTRIC, COINCIDENT, CONCENTRIC, COINCIDENT)
+#   DaBi2_2_2  <->  JiXieBiDiZuoGuDing_1_1   (CONCENTRIC, DISTANCE, CONCENTRIC, DISTANCE)
+#   DaBi2_2_2  <->  XiaoBi_2   (CONCENTRIC, DISTANCE, CONCENTRIC, DISTANCE)
+#   DiPan1_1  <->  DianJiGuDing_2   (PARALLEL, PARALLEL)
+#   DiPan1_1  <->  ZhuanZhouDianPian_1   (COINCIDENT, CONCENTRIC, PARALLEL, COINCIDENT, CONCENTRIC, PARALLEL)
+#   JiXieBiDiZuoGuDing_2  <->  JiXieBiDiZuoGuDing_1_1   (PARALLEL, PARALLEL)
+#   JiXieBiDiZuo_1  <->  JiXieBiDiZuoGuDing_1_1   (CONCENTRIC, COINCIDENT, CONCENTRIC, COINCIDENT)
+#   JiXieBiDiZuo_1  <->  JiXieBiDiZuoGuDing_2   (COINCIDENT, CONCENTRIC, COINCIDENT, CONCENTRIC)
+#   JiXieBiDiZuo_1  <->  ZhuanZhouDianPian_1   (CONCENTRIC, COINCIDENT, CONCENTRIC, COINCIDENT)
+#   JianSuQiL43D36_1  <->  JiXieBiDiZuoGuDing_2   (COINCIDENT, CONCENTRIC, COINCIDENT, CONCENTRIC)
+#   JianSuQiL43D36_2  <->  XiaoBiDianJiGuDing_1   (CONCENTRIC, CONCENTRIC)
+#   JianSuQiL43D36_2  <->  XiaoBi_2   (CONCENTRIC, DISTANCE, CONCENTRIC, DISTANCE)
+#   S3M_D18d4H11_1  <->  ZDT_X35_L40Motor_STEP_6   (CONCENTRIC, DISTANCE, CONCENTRIC, DISTANCE)
+#   S3M_D18d4H11_2  <->  ZDT_X35_L40Motor_STEP_7   (CONCENTRIC, DISTANCE, CONCENTRIC, DISTANCE)
+#   S3M_D18d8H11_1  <->  JianSuQiL43D36_2   (CONCENTRIC, DISTANCE, CONCENTRIC, DISTANCE)
+#   S3M_D18d8H11_2  <->  JianSuQiL43D36_1   (CONCENTRIC, DISTANCE, CONCENTRIC, DISTANCE)
+#   SiZhouDianJiGuDing1_1  <->  XiaoBi_2   (COINCIDENT, COINCIDENT, COINCIDENT, COINCIDENT, COINCIDENT, COINCIDENT)
+#   SiZhouDianJiGuDing2_1  <->  XiaoBi_1_1   (PARALLEL, PARALLEL)
+#   SiZhouGuDing_3  <->  SiZhouBi2_1   (COINCIDENT, CONCENTRIC, PARALLEL, COINCIDENT, CONCENTRIC, PARALLEL)
+#   SiZhouGuDing_3  <->  SiZhouBi_2   (COINCIDENT, COINCIDENT, CONCENTRIC, COINCIDENT, COINCIDENT, CONCENTRIC)
+#   SiZhouGuDing_3  <->  SiZhouDianJiGuDing1_1   (CONCENTRIC, CONCENTRIC)
+#   TXCE_H7_1515_L310JiaLiChuangFA_www_jlcfa_com_1  <->  DiPan1_1   (COINCIDENT, COINCIDENT)
+#   TXCE_H7_1515_L310JiaLiChuangFA_www_jlcfa_com_1  <->  ZDT_X35_L40Motor_STEP_1   (COINCIDENT, COINCIDENT)
+#   TXCE_H7_1515_L310JiaLiChuangFA_www_jlcfa_com_1  <->  ZDT_X35_L40Motor_STEP_4   (COINCIDENT, COINCIDENT, COINCIDENT, COINCIDENT, COINCIDENT, COINCIDENT)
+#   TXCE_H7_1515_L310JiaLiChuangFA_www_jlcfa_com_2  <->  DiPan1_1   (COINCIDENT, COINCIDENT, COINCIDENT, COINCIDENT, COINCIDENT, COINCIDENT)
+#   TXCE_H7_1515_L310JiaLiChuangFA_www_jlcfa_com_2  <->  ZDT_X35_L40Motor_STEP_2   (COINCIDENT, COINCIDENT, COINCIDENT, COINCIDENT, COINCIDENT, COINCIDENT)
+#   TXCE_H7_1515_L310JiaLiChuangFA_www_jlcfa_com_2  <->  ZDT_X35_L40Motor_STEP_3   (COINCIDENT, COINCIDENT)
+#   WuZhouGuDing_1  <->  FaLand4D10H10D22_3   (CONCENTRIC, COINCIDENT, CONCENTRIC, COINCIDENT)
+#   WuZhouGuDing_1  <->  FaLand5D15H12D28_1   (COINCIDENT, COINCIDENT)
+#   WuZhouGuDing_1  <->  SiZhouBi_2   (CONCENTRIC, CONCENTRIC)
+#   XiaoBi_1_1  <->  XiaoBiDianJiGuDing_1   (PARALLEL, DISTANCE, PARALLEL, DISTANCE)
+#   XiaoBi_2  <->  XiaoBi_1_1   (PARALLEL, PARALLEL)
+#   ZDT_X28_L32Motor_STEP_1  <->  WuZhouGuDing_1   (WIDTH, WIDTH, COINCIDENT, WIDTH, WIDTH, COINCIDENT)
+#   ZDT_X35_L40Motor_STEP_1  <->  DianJiGuDing_2   (COINCIDENT, CONCENTRIC, COINCIDENT, CONCENTRIC)
+#   ZDT_X35_L40Motor_STEP_1  <->  ZDT_X35_L40Motor_STEP_2   (COINCIDENT, COINCIDENT)
+#   ZDT_X35_L40Motor_STEP_1  <->  ZDT_X35_L40Motor_STEP_3   (COINCIDENT, COINCIDENT, COINCIDENT, COINCIDENT)
+#   ZDT_X35_L40Motor_STEP_1  <->  ZDT_X35_L40Motor_STEP_4   (COINCIDENT, COINCIDENT, COINCIDENT, COINCIDENT)
+#   ZDT_X35_L40Motor_STEP_2  <->  ZDT_X35_L40Motor_STEP_3   (COINCIDENT, COINCIDENT)
+#   ZDT_X35_L40Motor_STEP_2  <->  ZDT_X35_L40Motor_STEP_4   (PARALLEL, COINCIDENT, PARALLEL, COINCIDENT)
+#   ZDT_X35_L40Motor_STEP_4  <->  LunZhouFaLan1_1   (COINCIDENT, COINCIDENT)
+#   ZDT_X35_L40Motor_STEP_6  <->  DaBiDianJiGuDing_1   (CONCENTRIC, CONCENTRIC, COINCIDENT, CONCENTRIC, CONCENTRIC, COINCIDENT)
+#   ZDT_X35_L40Motor_STEP_6  <->  JianSuQiL43D36_1   (COINCIDENT, COINCIDENT)
+#   ZDT_X35_L40Motor_STEP_7  <->  XiaoBiDianJiGuDing_1   (CONCENTRIC, COINCIDENT, CONCENTRIC, COINCIDENT)
+#   ZDT_X35_L40Motor_STEP_7  <->  XiaoBi_1_1   (PARALLEL, PARALLEL)
+#   ZDT_X35_L40Motor_STEP_7  <->  XiaoBi_2   (COINCIDENT, COINCIDENT)
+#   ZDT_X35_L40Motor_STEP_8  <->  JiXieBiDiZuo_1   (CONCENTRIC, CONCENTRIC)
+#   ZDT_X35_L40Motor_STEP_8  <->  ZhuanZhouDianPian_3   (PARALLEL, COINCIDENT, PARALLEL, COINCIDENT)
+#   ZDT_X35_L40Motor_STEP_9  <->  FaLand5D15H12D28_1   (CONCENTRIC, DISTANCE, CONCENTRIC, DISTANCE)
+#   ZDT_X35_L40Motor_STEP_9  <->  SiZhouBi_2   (CONCENTRIC, COINCIDENT, PARALLEL, CONCENTRIC, COINCIDENT, PARALLEL)
+#   ZhuanZhouDianPian_1  <->  ZhuanZhouDianPian_2   (CONCENTRIC, DISTANCE, PARALLEL, CONCENTRIC, DISTANCE, PARALLEL)
+#   ZhuanZhouDianPian_2  <->  ZhuanZhouDianPian_3   (CONCENTRIC, PARALLEL, DISTANCE, CONCENTRIC, PARALLEL, DISTANCE)
+#   angular_contact_ball_bearings_gb_3  <->  JiXieBiDiZuoGuDing_1_1   (CONCENTRIC, COINCIDENT, CONCENTRIC, COINCIDENT)
+#   angular_contact_ball_bearings_gb_4  <->  XiaoBi_1_1   (CONCENTRIC, CONCENTRIC)
+#   angular_contact_ball_bearings_gb_5  <->  SiZhouBi2_1   (CONCENTRIC, COINCIDENT, CONCENTRIC, COINCIDENT)
+#   c_75mmMaiLun_You_stp_1  <->  ZDT_X35_L40Motor_STEP_3   (CONCENTRIC, CONCENTRIC)
+#   c_75mmMaiLun_You_stp_1  <->  c_75mmMaiLun_You_stp_2   (COINCIDENT, COINCIDENT)
+#   c_75mmMaiLun_You_stp_2  <->  ZDT_X35_L40Motor_STEP_2   (CONCENTRIC, DISTANCE, CONCENTRIC, DISTANCE)
+#   c_75mmMaiLun_Zuo_stp_1  <->  LunZhouFaLan1_2   (CONCENTRIC, CONCENTRIC)
+#   c_75mmMaiLun_Zuo_stp_1  <->  ZDT_X35_L40Motor_STEP_1   (CONCENTRIC, CONCENTRIC)
+#   c_75mmMaiLun_Zuo_stp_1  <->  c_75mmMaiLun_Zuo_stp_2   (COINCIDENT, COINCIDENT)
+#   c_75mmMaiLun_Zuo_stp_2  <->  LunZhouFaLan1_1   (CONCENTRIC, CONCENTRIC)
+#   c_75mmMaiLun_Zuo_stp_2  <->  ZDT_X35_L40Motor_STEP_4   (CONCENTRIC, CONCENTRIC)

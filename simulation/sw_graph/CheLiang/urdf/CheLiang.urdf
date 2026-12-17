@@ -1,0 +1,1423 @@
+<?xml version="1.0"?>
+<robot name="CheLiang">
+  <link name="c_75mmMaiLun_You_stp_1">
+    <!-- sw2robot key="c_75mmMaiLun_You_stp_1" appearance="color" density="1000" inertia="solidworks" -->
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="../meshes/c_75mmMaiLun_You_stp_1.3dxml"/>
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="../meshes/c_75mmMaiLun_You_stp_1.3dxml"/>
+      </geometry>
+    </collision>
+    <inertial>
+      <origin xyz="9.962202542e-09 0.01449233744 2.79558043e-08" rpy="0 0 0"/>
+      <mass value="0.048155"/>
+      <inertia ixx="2.03929e-05" ixy="-1.21276e-12" ixz="-7.98906e-12" iyy="3.30575e-05" iyz="5.31801e-12" izz="2.03929e-05"/>
+    </inertial>
+  </link>
+  <link name="c_75mmMaiLun_You_stp_2">
+    <!-- sw2robot key="c_75mmMaiLun_You_stp_2" appearance="color" density="1000" inertia="solidworks" -->
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="../meshes/c_75mmMaiLun_You_stp_1.3dxml"/>
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="../meshes/c_75mmMaiLun_You_stp_1.3dxml"/>
+      </geometry>
+    </collision>
+    <inertial>
+      <origin xyz="9.962202542e-09 0.01449233744 2.79558043e-08" rpy="0 0 0"/>
+      <mass value="0.048155"/>
+      <inertia ixx="2.03929e-05" ixy="-1.21276e-12" ixz="-7.98906e-12" iyy="3.30575e-05" iyz="5.31801e-12" izz="2.03929e-05"/>
+    </inertial>
+  </link>
+  <link name="c_75mmMaiLun_Zuo_stp_1">
+    <!-- sw2robot key="c_75mmMaiLun_Zuo_stp_1" appearance="color" density="1000" inertia="solidworks" -->
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="../meshes/c_75mmMaiLun_Zuo_stp_1.3dxml"/>
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="../meshes/c_75mmMaiLun_Zuo_stp_1.3dxml"/>
+      </geometry>
+    </collision>
+    <inertial>
+      <origin xyz="8.664883019e-10 0.014511505 3.582108562e-10" rpy="0 0 0"/>
+      <mass value="0.0481559"/>
+      <inertia ixx="2.03933e-05" ixy="-1.98892e-13" ixz="1.90851e-21" iyy="3.30582e-05" iyz="-9.21741e-14" izz="2.03933e-05"/>
+    </inertial>
+  </link>
+  <link name="c_75mmMaiLun_Zuo_stp_2">
+    <!-- sw2robot key="c_75mmMaiLun_Zuo_stp_2" appearance="color" density="1000" inertia="solidworks" -->
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="../meshes/c_75mmMaiLun_Zuo_stp_1.3dxml"/>
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="../meshes/c_75mmMaiLun_Zuo_stp_1.3dxml"/>
+      </geometry>
+    </collision>
+    <inertial>
+      <origin xyz="8.664883019e-10 0.014511505 3.582108562e-10" rpy="0 0 0"/>
+      <mass value="0.0481559"/>
+      <inertia ixx="2.03933e-05" ixy="-1.98892e-13" ixz="1.90851e-21" iyy="3.30582e-05" iyz="-9.21741e-14" izz="2.03933e-05"/>
+    </inertial>
+  </link>
+  <link name="DM_J4340_2EC_V1_1_3d_20260325_1_stp_1">
+    <!-- sw2robot key="DM_J4340_2EC_V1_1_3d_20260325_1_stp_1" inertia="solidworks" -->
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="../meshes/DM_J4340_2EC_V1_1_3d_20260325_1_stp_1.3dxml"/>
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="../meshes/DM_J4340_2EC_V1_1_3d_20260325_1_stp_1.3dxml"/>
+      </geometry>
+    </collision>
+    <inertial>
+      <origin xyz="-9.108761524e-05 0.02402875474 1.678406527e-05" rpy="0 0 0"/>
+      <mass value="0.113327"/>
+      <inertia ixx="4.41153e-05" ixy="2.71395e-07" ixz="1.1353e-08" iyy="4.70786e-05" iyz="-3.85805e-08" izz="4.43339e-05"/>
+    </inertial>
+  </link>
+  <link name="S3M_D18d4H11_1">
+    <!-- sw2robot key="S3M_D18d4H11_1" appearance="color" density="1000" inertia="solidworks" -->
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="../meshes/S3M_D18d4H11_1.3dxml"/>
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="../meshes/S3M_D18d4H11_1.3dxml"/>
+      </geometry>
+    </collision>
+    <inertial>
+      <origin xyz="0.0035 -3.010618578e-18 4.006039804e-20" rpy="0 0 0"/>
+      <mass value="0.00177447"/>
+      <inertia ixx="6.31102e-08" ixy="0" ixz="0" iyy="5.42999e-08" iyz="0" izz="5.42999e-08"/>
+    </inertial>
+  </link>
+  <link name="S3M_D18d4H11_2">
+    <!-- sw2robot key="S3M_D18d4H11_2" appearance="color" density="1000" inertia="solidworks" -->
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="../meshes/S3M_D18d4H11_1.3dxml"/>
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="../meshes/S3M_D18d4H11_1.3dxml"/>
+      </geometry>
+    </collision>
+    <inertial>
+      <origin xyz="0.0035 -3.010618578e-18 4.006039804e-20" rpy="0 0 0"/>
+      <mass value="0.00177447"/>
+      <inertia ixx="6.31102e-08" ixy="0" ixz="0" iyy="5.42999e-08" iyz="0" izz="5.42999e-08"/>
+    </inertial>
+  </link>
+  <link name="S3M_D18d8H11_1">
+    <!-- sw2robot key="S3M_D18d8H11_1" appearance="color" density="1000" inertia="solidworks" -->
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="../meshes/S3M_D18d8H11_1.3dxml"/>
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="../meshes/S3M_D18d8H11_1.3dxml"/>
+      </geometry>
+    </collision>
+    <inertial>
+      <origin xyz="0.0035 -3.648831036e-18 -1.483498787e-19" rpy="0 0 0"/>
+      <mass value="0.00143753"/>
+      <inertia ixx="5.93618e-08" ixy="0" ixz="0" iyy="4.90283e-08" iyz="0" izz="4.90283e-08"/>
+    </inertial>
+  </link>
+  <link name="S3M_D18d8H11_2">
+    <!-- sw2robot key="S3M_D18d8H11_2" appearance="color" density="1000" inertia="solidworks" -->
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="../meshes/S3M_D18d8H11_1.3dxml"/>
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="../meshes/S3M_D18d8H11_1.3dxml"/>
+      </geometry>
+    </collision>
+    <inertial>
+      <origin xyz="0.0035 -3.648831036e-18 -1.483498787e-19" rpy="0 0 0"/>
+      <mass value="0.00143753"/>
+      <inertia ixx="5.93618e-08" ixy="0" ixz="0" iyy="4.90283e-08" iyz="0" izz="4.90283e-08"/>
+    </inertial>
+  </link>
+  <link name="TXCE_H7_1515_L310JiaLiChuangFA_www_jlcfa_com_1">
+    <!-- sw2robot key="TXCE_H7_1515_L310JiaLiChuangFA_www_jlcfa_com_1" appearance="color" density="1000" inertia="solidworks" -->
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="../meshes/TXCE_H7_1515_L310JiaLiChuangFA_www_jlcfa_com_1.3dxml"/>
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="../meshes/TXCE_H7_1515_L310JiaLiChuangFA_www_jlcfa_com_1.3dxml"/>
+      </geometry>
+    </collision>
+    <inertial>
+      <origin xyz="3.153236144e-15 -3.926518661e-17 0.155" rpy="0 0 0"/>
+      <mass value="0.0244274"/>
+      <inertia ixx="0.000196185" ixy="-2.59866e-39" ixz="4.97032e-22" iyy="0.000196185" iyz="1.01984e-21" izz="1.12529e-06"/>
+    </inertial>
+  </link>
+  <link name="TXCE_H7_1515_L310JiaLiChuangFA_www_jlcfa_com_2">
+    <!-- sw2robot key="TXCE_H7_1515_L310JiaLiChuangFA_www_jlcfa_com_2" appearance="color" density="1000" inertia="solidworks" -->
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="../meshes/TXCE_H7_1515_L310JiaLiChuangFA_www_jlcfa_com_1.3dxml"/>
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="../meshes/TXCE_H7_1515_L310JiaLiChuangFA_www_jlcfa_com_1.3dxml"/>
+      </geometry>
+    </collision>
+    <inertial>
+      <origin xyz="3.153236144e-15 -3.926518661e-17 0.155" rpy="0 0 0"/>
+      <mass value="0.0244274"/>
+      <inertia ixx="0.000196185" ixy="-2.59866e-39" ixz="4.97032e-22" iyy="0.000196185" iyz="1.01984e-21" izz="1.12529e-06"/>
+    </inertial>
+  </link>
+  <link name="ZDT_X28_L32Motor_STEP_1">
+    <!-- sw2robot key="ZDT_X28_L32Motor_STEP_1" inertia="solidworks" -->
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="../meshes/ZDT_X28_L32Motor_STEP_1.3dxml"/>
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="../meshes/ZDT_X28_L32Motor_STEP_1.3dxml"/>
+      </geometry>
+    </collision>
+    <inertial>
+      <origin xyz="-0.002012362229 -0.0001390574501 0.07234818553" rpy="0 0 0"/>
+      <mass value="0.02947"/>
+      <inertia ixx="6.24822e-06" ixy="-6.49298e-10" ixz="2.62715e-08" iyy="6.05065e-06" iyz="-1.32786e-07" izz="3.92751e-06"/>
+    </inertial>
+  </link>
+  <link name="ZDT_X35_L40Motor_STEP_1">
+    <!-- sw2robot key="ZDT_X35_L40Motor_STEP_1" inertia="solidworks" -->
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="../meshes/ZDT_X35_L40Motor_STEP_1.3dxml"/>
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="../meshes/ZDT_X35_L40Motor_STEP_1.3dxml"/>
+      </geometry>
+    </collision>
+    <inertial>
+      <origin xyz="-0.002459104173 -0.003996792189 0.0528988497" rpy="0 0 0"/>
+      <mass value="0.0548904"/>
+      <inertia ixx="1.63754e-05" ixy="1.24813e-10" ixz="-1.94358e-08" iyy="1.6e-05" iyz="-3.27513e-07" izz="1.12216e-05"/>
+    </inertial>
+  </link>
+  <link name="ZDT_X35_L40Motor_STEP_2">
+    <!-- sw2robot key="ZDT_X35_L40Motor_STEP_2" inertia="solidworks" -->
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="../meshes/ZDT_X35_L40Motor_STEP_1.3dxml"/>
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="../meshes/ZDT_X35_L40Motor_STEP_1.3dxml"/>
+      </geometry>
+    </collision>
+    <inertial>
+      <origin xyz="-0.002459104173 -0.003996792189 0.0528988497" rpy="0 0 0"/>
+      <mass value="0.0548904"/>
+      <inertia ixx="1.63754e-05" ixy="1.24813e-10" ixz="-1.94358e-08" iyy="1.6e-05" iyz="-3.27513e-07" izz="1.12216e-05"/>
+    </inertial>
+  </link>
+  <link name="ZDT_X35_L40Motor_STEP_3">
+    <!-- sw2robot key="ZDT_X35_L40Motor_STEP_3" inertia="solidworks" -->
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="../meshes/ZDT_X35_L40Motor_STEP_1.3dxml"/>
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="../meshes/ZDT_X35_L40Motor_STEP_1.3dxml"/>
+      </geometry>
+    </collision>
+    <inertial>
+      <origin xyz="-0.002459104173 -0.003996792189 0.0528988497" rpy="0 0 0"/>
+      <mass value="0.0548904"/>
+      <inertia ixx="1.63754e-05" ixy="1.24813e-10" ixz="-1.94358e-08" iyy="1.6e-05" iyz="-3.27513e-07" izz="1.12216e-05"/>
+    </inertial>
+  </link>
+  <link name="ZDT_X35_L40Motor_STEP_4">
+    <!-- sw2robot key="ZDT_X35_L40Motor_STEP_4" inertia="solidworks" -->
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="../meshes/ZDT_X35_L40Motor_STEP_1.3dxml"/>
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="../meshes/ZDT_X35_L40Motor_STEP_1.3dxml"/>
+      </geometry>
+    </collision>
+    <inertial>
+      <origin xyz="-0.002459104173 -0.003996792189 0.0528988497" rpy="0 0 0"/>
+      <mass value="0.0548904"/>
+      <inertia ixx="1.63754e-05" ixy="1.24813e-10" ixz="-1.94358e-08" iyy="1.6e-05" iyz="-3.27513e-07" izz="1.12216e-05"/>
+    </inertial>
+  </link>
+  <link name="ZDT_X35_L40Motor_STEP_6">
+    <!-- sw2robot key="ZDT_X35_L40Motor_STEP_6" inertia="solidworks" -->
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="../meshes/ZDT_X35_L40Motor_STEP_1.3dxml"/>
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="../meshes/ZDT_X35_L40Motor_STEP_1.3dxml"/>
+      </geometry>
+    </collision>
+    <inertial>
+      <origin xyz="-0.002459104173 -0.003996792189 0.0528988497" rpy="0 0 0"/>
+      <mass value="0.0548904"/>
+      <inertia ixx="1.63754e-05" ixy="1.24813e-10" ixz="-1.94358e-08" iyy="1.6e-05" iyz="-3.27513e-07" izz="1.12216e-05"/>
+    </inertial>
+  </link>
+  <link name="ZDT_X35_L40Motor_STEP_7">
+    <!-- sw2robot key="ZDT_X35_L40Motor_STEP_7" inertia="solidworks" -->
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="../meshes/ZDT_X35_L40Motor_STEP_1.3dxml"/>
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="../meshes/ZDT_X35_L40Motor_STEP_1.3dxml"/>
+      </geometry>
+    </collision>
+    <inertial>
+      <origin xyz="-0.002459104173 -0.003996792189 0.0528988497" rpy="0 0 0"/>
+      <mass value="0.0548904"/>
+      <inertia ixx="1.63754e-05" ixy="1.24813e-10" ixz="-1.94358e-08" iyy="1.6e-05" iyz="-3.27513e-07" izz="1.12216e-05"/>
+    </inertial>
+  </link>
+  <link name="ZDT_X35_L40Motor_STEP_8">
+    <!-- sw2robot key="ZDT_X35_L40Motor_STEP_8" inertia="solidworks" -->
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="../meshes/ZDT_X35_L40Motor_STEP_1.3dxml"/>
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="../meshes/ZDT_X35_L40Motor_STEP_1.3dxml"/>
+      </geometry>
+    </collision>
+    <inertial>
+      <origin xyz="-0.002459104173 -0.003996792189 0.0528988497" rpy="0 0 0"/>
+      <mass value="0.0548904"/>
+      <inertia ixx="1.63754e-05" ixy="1.24813e-10" ixz="-1.94358e-08" iyy="1.6e-05" iyz="-3.27513e-07" izz="1.12216e-05"/>
+    </inertial>
+  </link>
+  <link name="ZDT_X35_L40Motor_STEP_9">
+    <!-- sw2robot key="ZDT_X35_L40Motor_STEP_9" inertia="solidworks" -->
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="../meshes/ZDT_X35_L40Motor_STEP_1.3dxml"/>
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="../meshes/ZDT_X35_L40Motor_STEP_1.3dxml"/>
+      </geometry>
+    </collision>
+    <inertial>
+      <origin xyz="-0.002459104173 -0.003996792189 0.0528988497" rpy="0 0 0"/>
+      <mass value="0.0548904"/>
+      <inertia ixx="1.63754e-05" ixy="1.24813e-10" ixz="-1.94358e-08" iyy="1.6e-05" iyz="-3.27513e-07" izz="1.12216e-05"/>
+    </inertial>
+  </link>
+  <link name="angular_contact_ball_bearings_gb_3">
+    <!-- sw2robot key="angular_contact_ball_bearings_gb_3" appearance="metal/steel/satin finish stainless steel" density="7700" inertia="solidworks" -->
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="../meshes/angular_contact_ball_bearings_gb_3.3dxml"/>
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="../meshes/angular_contact_ball_bearings_gb_3.3dxml"/>
+      </geometry>
+    </collision>
+    <inertial>
+      <origin xyz="-3.669143643e-05 -1.580719641e-12 7.87751772e-13" rpy="0 0 0"/>
+      <mass value="0.00181118"/>
+      <inertia ixx="3.26165e-08" ixy="0" ixz="0" iyy="1.84828e-08" iyz="0" izz="1.84828e-08"/>
+    </inertial>
+  </link>
+  <link name="angular_contact_ball_bearings_gb_4">
+    <!-- sw2robot key="angular_contact_ball_bearings_gb_4" appearance="metal/steel/satin finish stainless steel" density="7700" inertia="solidworks" -->
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="../meshes/angular_contact_ball_bearings_gb_3.3dxml"/>
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="../meshes/angular_contact_ball_bearings_gb_3.3dxml"/>
+      </geometry>
+    </collision>
+    <inertial>
+      <origin xyz="-3.669143643e-05 -1.580719641e-12 7.87751772e-13" rpy="0 0 0"/>
+      <mass value="0.00181118"/>
+      <inertia ixx="3.26165e-08" ixy="0" ixz="0" iyy="1.84828e-08" iyz="0" izz="1.84828e-08"/>
+    </inertial>
+  </link>
+  <link name="angular_contact_ball_bearings_gb_5">
+    <!-- sw2robot key="angular_contact_ball_bearings_gb_5" appearance="metal/steel/satin finish stainless steel" density="7700" inertia="solidworks" -->
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="../meshes/angular_contact_ball_bearings_gb_3.3dxml"/>
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="../meshes/angular_contact_ball_bearings_gb_3.3dxml"/>
+      </geometry>
+    </collision>
+    <inertial>
+      <origin xyz="-3.669143643e-05 -1.580719641e-12 7.87751772e-13" rpy="0 0 0"/>
+      <mass value="0.00181118"/>
+      <inertia ixx="3.26165e-08" ixy="0" ixz="0" iyy="1.84828e-08" iyz="0" izz="1.84828e-08"/>
+    </inertial>
+  </link>
+  <link name="WuZhouGuDing_1">
+    <!-- sw2robot key="WuZhouGuDing_1" appearance="color" density="1000" inertia="solidworks" -->
+    <visual>
+      <origin xyz="0.001405236848 -0.01245534687 0.08658835804" rpy="-1.663858619 0.4476977268 -0.5194047334"/>
+      <geometry>
+        <mesh filename="../meshes/WuZhouGuDing_1.3dxml"/>
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0.001405236848 -0.01245534687 0.08658835804" rpy="-1.663858619 0.4476977268 -0.5194047334"/>
+      <geometry>
+        <mesh filename="../meshes/WuZhouGuDing_1.3dxml"/>
+      </geometry>
+    </collision>
+    <inertial>
+      <origin xyz="-0.005466309146 0.007826786048 0.0541178714" rpy="0 0 0"/>
+      <mass value="0.0433487"/>
+      <inertia ixx="5.24643e-05" ixy="1.57414e-05" ixz="-5.37489e-07" iyy="7.44083e-05" iyz="-3.02877e-06" izz="4.79502e-05"/>
+    </inertial>
+  </link>
+  <link name="JianSuQiL43D36_1">
+    <!-- sw2robot key="JianSuQiL43D36_1" appearance="rubber/gloss/glossy rubber" density="1000" inertia="solidworks" -->
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="../meshes/JianSuQiL43D36_1.3dxml"/>
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="../meshes/JianSuQiL43D36_1.3dxml"/>
+      </geometry>
+    </collision>
+    <inertial>
+      <origin xyz="-1.977745529e-05 -0.013 7.428499437e-20" rpy="0 0 0"/>
+      <mass value="0.0455731"/>
+      <inertia ixx="1.24877e-05" ixy="-5.2353e-24" ixz="2.95048e-24" iyy="6.86509e-06" iyz="-3.77994e-23" izz="1.24849e-05"/>
+    </inertial>
+  </link>
+  <link name="JianSuQiL43D36_2">
+    <!-- sw2robot key="JianSuQiL43D36_2" appearance="rubber/gloss/glossy rubber" density="1000" inertia="solidworks" -->
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="../meshes/JianSuQiL43D36_1.3dxml"/>
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="../meshes/JianSuQiL43D36_1.3dxml"/>
+      </geometry>
+    </collision>
+    <inertial>
+      <origin xyz="-1.977745529e-05 -0.013 7.428499437e-20" rpy="0 0 0"/>
+      <mass value="0.0455731"/>
+      <inertia ixx="1.24877e-05" ixy="-5.2353e-24" ixz="2.95048e-24" iyy="6.86509e-06" iyz="-3.77994e-23" izz="1.24849e-05"/>
+    </inertial>
+  </link>
+  <link name="SiZhouGuDing_3">
+    <!-- sw2robot key="SiZhouGuDing_3" appearance="color" density="1000" inertia="solidworks" -->
+    <visual>
+      <origin xyz="-0.02848590489 0.008622395595 -0.001513670422" rpy="1.084857693 -0.3847677736 -1.89448866"/>
+      <geometry>
+        <mesh filename="../meshes/SiZhouGuDing_3.3dxml"/>
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="-0.02848590489 0.008622395595 -0.001513670422" rpy="1.084857693 -0.3847677736 -1.89448866"/>
+      <geometry>
+        <mesh filename="../meshes/SiZhouGuDing_3.3dxml"/>
+      </geometry>
+    </collision>
+    <inertial>
+      <origin xyz="-0.02668754066 0.009167157413 0.001174243809" rpy="0 0 0"/>
+      <mass value="0.0248355"/>
+      <inertia ixx="6.34302e-06" ixy="1.02868e-06" ixz="1.72834e-06" iyy="6.78225e-06" iyz="-1.9056e-07" izz="8.12014e-06"/>
+    </inertial>
+  </link>
+  <link name="SiZhouDianJiGuDing1_1">
+    <!-- sw2robot key="SiZhouDianJiGuDing1_1" appearance="color" density="1000" inertia="solidworks" -->
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="../meshes/SiZhouDianJiGuDing1_1.3dxml"/>
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="../meshes/SiZhouDianJiGuDing1_1.3dxml"/>
+      </geometry>
+    </collision>
+    <inertial>
+      <origin xyz="9.33186102e-19 0.004 3.11062034e-19" rpy="0 0 0"/>
+      <mass value="0.0212737"/>
+      <inertia ixx="4.55013e-06" ixy="2.56878e-23" ixz="-4.65289e-22" iyy="1.92158e-05" iyz="-2.73842e-23" izz="1.48926e-05"/>
+    </inertial>
+  </link>
+  <link name="SiZhouDianJiGuDing2_1">
+    <!-- sw2robot key="SiZhouDianJiGuDing2_1" appearance="color" density="1000" inertia="solidworks" -->
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="../meshes/SiZhouDianJiGuDing2_1.3dxml"/>
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="../meshes/SiZhouDianJiGuDing2_1.3dxml"/>
+      </geometry>
+    </collision>
+    <inertial>
+      <origin xyz="6.146420497e-19 -7.398861793e-19 0.004" rpy="0 0 0"/>
+      <mass value="0.0250498"/>
+      <inertia ixx="4.83778e-06" ixy="1.89831e-22" ixz="-1.04778e-24" iyy="8.79965e-06" iyz="6.15011e-23" izz="1.33702e-05"/>
+    </inertial>
+  </link>
+  <link name="SiZhouBi_2">
+    <!-- sw2robot key="SiZhouBi_2" appearance="color" density="1000" inertia="solidworks" -->
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="../meshes/SiZhouBi_2.3dxml"/>
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="../meshes/SiZhouBi_2.3dxml"/>
+      </geometry>
+    </collision>
+    <inertial>
+      <origin xyz="0.01249870654 0.0025 -4.844666396e-18" rpy="0 0 0"/>
+      <mass value="0.00748479"/>
+      <inertia ixx="9.16526e-07" ixy="3.15039e-23" ixz="-7.61798e-23" iyy="2.96461e-06" iyz="-8.07794e-26" izz="2.07927e-06"/>
+    </inertial>
+  </link>
+  <link name="SiZhouBi2_1">
+    <!-- sw2robot key="SiZhouBi2_1" appearance="color" density="1000" inertia="solidworks" -->
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="../meshes/SiZhouBi2_1.3dxml"/>
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="../meshes/SiZhouBi2_1.3dxml"/>
+      </geometry>
+    </collision>
+    <inertial>
+      <origin xyz="0.01033514302 0.0025 -9.661742625e-19" rpy="0 0 0"/>
+      <mass value="0.00905166"/>
+      <inertia ixx="9.97663e-07" ixy="3.1403e-23" ixz="-7.42794e-23" iyy="3.32276e-06" iyz="-1.53693e-53" izz="2.36281e-06"/>
+    </inertial>
+  </link>
+  <link name="DaBi2_1_1">
+    <!-- sw2robot key="DaBi2_1_1" appearance="plastic/high gloss/red high gloss plastic" density="1000" inertia="solidworks" -->
+    <visual>
+      <origin xyz="-0.00692652839 -0.0005442505595 0.00433540473" rpy="2.794421839 0.9274798187 2.796877113"/>
+      <geometry>
+        <mesh filename="../meshes/DaBi2_1_1.3dxml"/>
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="-0.00692652839 -0.0005442505595 0.00433540473" rpy="2.794421839 0.9274798187 2.796877113"/>
+      <geometry>
+        <mesh filename="../meshes/DaBi2_1_1.3dxml"/>
+      </geometry>
+    </collision>
+    <inertial>
+      <origin xyz="-0.04199656665 0.02117136544 -0.05139078938" rpy="0 0 0"/>
+      <mass value="0.0513871"/>
+      <inertia ixx="8.63062e-05" ixy="2.30562e-05" ixz="-4.38145e-05" iyy="9.27697e-05" iyz="3.06719e-05" izz="5.78329e-05"/>
+    </inertial>
+  </link>
+  <link name="DaBi2_2_2">
+    <!-- sw2robot key="DaBi2_2_2" appearance="plastic/high gloss/red high gloss plastic" density="1000" inertia="solidworks" -->
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="../meshes/DaBi2_2_2.3dxml"/>
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="../meshes/DaBi2_2_2.3dxml"/>
+      </geometry>
+    </collision>
+    <inertial>
+      <origin xyz="0.06619315549 0.007054990795 0.004" rpy="0 0 0"/>
+      <mass value="0.0513871"/>
+      <inertia ixx="1.29435e-05" ixy="-2.07667e-05" ixz="4.8245e-22" iyy="0.000105051" iyz="5.31165e-23" izz="0.000117446"/>
+    </inertial>
+  </link>
+  <link name="DaBiDianJiGuDing_1">
+    <!-- sw2robot key="DaBiDianJiGuDing_1" appearance="plastic/medium gloss/red medium gloss plastic" density="1000" inertia="solidworks" -->
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="../meshes/DaBiDianJiGuDing_1.3dxml"/>
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="../meshes/DaBiDianJiGuDing_1.3dxml"/>
+      </geometry>
+    </collision>
+    <inertial>
+      <origin xyz="0.06846572921 0.004 -0.004345906594" rpy="0 0 0"/>
+      <mass value="0.0335067"/>
+      <inertia ixx="6.88296e-06" ixy="3.2144e-22" ixz="6.6284e-06" iyy="4.28517e-05" iyz="-2.52524e-22" izz="3.63261e-05"/>
+    </inertial>
+  </link>
+  <link name="XiaoBi_2">
+    <!-- sw2robot key="XiaoBi_2" appearance="plastic/high gloss/yellow high gloss plastic" density="1000" inertia="solidworks" -->
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="../meshes/XiaoBi_2.3dxml"/>
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="../meshes/XiaoBi_2.3dxml"/>
+      </geometry>
+    </collision>
+    <inertial>
+      <origin xyz="0.07227363859 0.01379371012 0.004" rpy="0 0 0"/>
+      <mass value="0.0493517"/>
+      <inertia ixx="6.79269e-06" ixy="-9.27419e-06" ixz="7.11014e-22" iyy="0.000125275" iyz="5.71167e-23" izz="0.000131541"/>
+    </inertial>
+  </link>
+  <link name="XiaoBi_1_1">
+    <!-- sw2robot key="XiaoBi_1_1" appearance="plastic/high gloss/yellow high gloss plastic" density="1000" inertia="solidworks" -->
+    <visual>
+      <origin xyz="0.006646740478 0.0001446702065 -0.004660572943" rpy="-0.1763964555 -0.9606889934 0.2941342111"/>
+      <geometry>
+        <mesh filename="../meshes/XiaoBi_1_1.3dxml"/>
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0.006646740478 0.0001446702065 -0.004660572943" rpy="-0.1763964555 -0.9606889934 0.2941342111"/>
+      <geometry>
+        <mesh filename="../meshes/XiaoBi_1_1.3dxml"/>
+      </geometry>
+    </collision>
+    <inertial>
+      <origin xyz="0.04122582858 0.02564697989 0.05587188284" rpy="0 0 0"/>
+      <mass value="0.0489888"/>
+      <inertia ixx="9.39265e-05" ixy="-1.48761e-05" ixz="-5.37267e-05" iyy="0.000117255" iyz="-2.31458e-05" izz="4.84471e-05"/>
+    </inertial>
+  </link>
+  <link name="XiaoBiDianJiGuDing_1">
+    <!-- sw2robot key="XiaoBiDianJiGuDing_1" appearance="plastic/high gloss/yellow high gloss plastic" density="1000" inertia="solidworks" -->
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="../meshes/XiaoBiDianJiGuDing_1.3dxml"/>
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="../meshes/XiaoBiDianJiGuDing_1.3dxml"/>
+      </geometry>
+    </collision>
+    <inertial>
+      <origin xyz="0.03738812936 0.004 -0.01284944295" rpy="0 0 0"/>
+      <mass value="0.0236145"/>
+      <inertia ixx="3.67694e-06" ixy="3.47507e-22" ixz="2.8444e-06" iyy="2.20952e-05" iyz="-6.16015e-23" izz="1.86701e-05"/>
+    </inertial>
+  </link>
+  <link name="base_link">
+    <!-- sw2robot key="DiPan1_1" appearance="glass/gloss/reflective clear glass" density="1000" inertia="solidworks" -->
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="../meshes/DiPan1_1.3dxml"/>
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="../meshes/DiPan1_1.3dxml"/>
+      </geometry>
+    </collision>
+    <inertial>
+      <origin xyz="4.209478906e-17 0.004 1.434358607e-18" rpy="0 0 0"/>
+      <mass value="0.437131"/>
+      <inertia ixx="0.00323868" ixy="5.7076e-21" ixz="-4.24033e-19" iyy="0.00508332" iyz="-4.68896e-21" izz="0.00184931"/>
+    </inertial>
+  </link>
+  <link name="JiXieBiDiZuo_1">
+    <!-- sw2robot key="JiXieBiDiZuo_1" appearance="glass/gloss/clear glass" density="1000" inertia="solidworks" -->
+    <visual>
+      <origin xyz="7.378715198e-05 -0.001738450636 -0.0001124299295" rpy="-0.1641733184 -0.4249277861 0.2512180881"/>
+      <geometry>
+        <mesh filename="../meshes/JiXieBiDiZuo_1.3dxml"/>
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="7.378715198e-05 -0.001738450636 -0.0001124299295" rpy="-0.1641733184 -0.4249277861 0.2512180881"/>
+      <geometry>
+        <mesh filename="../meshes/JiXieBiDiZuo_1.3dxml"/>
+      </geometry>
+    </collision>
+    <inertial>
+      <origin xyz="-0.0006461280586 0.002150890251 -0.0007080384909" rpy="0 0 0"/>
+      <mass value="0.054293"/>
+      <inertia ixx="3.28821e-05" ixy="-5.47564e-06" ixz="8.38532e-07" iyy="6.14506e-05" iyz="-4.53017e-06" izz="3.25623e-05"/>
+    </inertial>
+  </link>
+  <link name="JiXieBiDiZuoGuDing_2">
+    <!-- sw2robot key="JiXieBiDiZuoGuDing_2" density="1000" inertia="solidworks" -->
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="../meshes/JiXieBiDiZuoGuDing_2.3dxml"/>
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="../meshes/JiXieBiDiZuoGuDing_2.3dxml"/>
+      </geometry>
+    </collision>
+    <inertial>
+      <origin xyz="-9.891252884e-08 -0.00996261193 0.0299689217" rpy="0 0 0"/>
+      <mass value="0.0272945"/>
+      <inertia ixx="4.58436e-06" ixy="-4.1251e-11" ixz="1.12569e-10" iyy="1.33119e-05" iyz="-1.21143e-06" izz="1.29664e-05"/>
+    </inertial>
+  </link>
+  <link name="JiXieBiDiZuoGuDing_1_1">
+    <!-- sw2robot key="JiXieBiDiZuoGuDing_1_1" density="1000" inertia="solidworks" -->
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="../meshes/JiXieBiDiZuoGuDing_1_1.3dxml"/>
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="../meshes/JiXieBiDiZuoGuDing_1_1.3dxml"/>
+      </geometry>
+    </collision>
+    <inertial>
+      <origin xyz="-1.002276541e-07 -0.01009507323 0.02984884592" rpy="0 0 0"/>
+      <mass value="0.0269364"/>
+      <inertia ixx="4.51269e-06" ixy="-4.08934e-11" ixz="1.12893e-10" iyy="1.32762e-05" iyz="-1.17877e-06" izz="1.29221e-05"/>
+    </inertial>
+  </link>
+  <link name="FaLand4D10H10D22_1">
+    <!-- sw2robot key="FaLand4D10H10D22_1" appearance="plastic/low gloss/blue low gloss plastic" density="1000" inertia="solidworks" -->
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="../meshes/FaLand4D10H10D22_1.3dxml"/>
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="../meshes/FaLand4D10H10D22_1.3dxml"/>
+      </geometry>
+    </collision>
+    <inertial>
+      <origin xyz="-1.072760165e-10 0.003008880816 5.090044361e-05" rpy="0 0 0"/>
+      <mass value="0.00145781"/>
+      <inertia ixx="4.50885e-08" ixy="1.45748e-15" ixz="-1.44139e-15" iyy="6.98049e-08" iyz="-2.59067e-10" izz="4.5349e-08"/>
+    </inertial>
+  </link>
+  <link name="FaLand4D10H10D22_2">
+    <!-- sw2robot key="FaLand4D10H10D22_2" appearance="plastic/low gloss/blue low gloss plastic" density="1000" inertia="solidworks" -->
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="../meshes/FaLand4D10H10D22_1.3dxml"/>
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="../meshes/FaLand4D10H10D22_1.3dxml"/>
+      </geometry>
+    </collision>
+    <inertial>
+      <origin xyz="-1.072760165e-10 0.003008880816 5.090044361e-05" rpy="0 0 0"/>
+      <mass value="0.00145781"/>
+      <inertia ixx="4.50885e-08" ixy="1.45748e-15" ixz="-1.44139e-15" iyy="6.98049e-08" iyz="-2.59067e-10" izz="4.5349e-08"/>
+    </inertial>
+  </link>
+  <link name="FaLand4D10H10D22_3">
+    <!-- sw2robot key="FaLand4D10H10D22_3" appearance="plastic/low gloss/blue low gloss plastic" density="1000" inertia="solidworks" -->
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="../meshes/FaLand4D10H10D22_1.3dxml"/>
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="../meshes/FaLand4D10H10D22_1.3dxml"/>
+      </geometry>
+    </collision>
+    <inertial>
+      <origin xyz="-1.072760165e-10 0.003008880816 5.090044361e-05" rpy="0 0 0"/>
+      <mass value="0.00145781"/>
+      <inertia ixx="4.50885e-08" ixy="1.45748e-15" ixz="-1.44139e-15" iyy="6.98049e-08" iyz="-2.59067e-10" izz="4.5349e-08"/>
+    </inertial>
+  </link>
+  <link name="FaLand5D15H12D28_1">
+    <!-- sw2robot key="FaLand5D15H12D28_1" appearance="plastic/low gloss/blue low gloss plastic" density="1000" inertia="solidworks" -->
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="../meshes/FaLand5D15H12D28_1.3dxml"/>
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="../meshes/FaLand5D15H12D28_1.3dxml"/>
+      </geometry>
+    </collision>
+    <inertial>
+      <origin xyz="9.394471556e-10 0.004151531551 0.0001028954394" rpy="0 0 0"/>
+      <mass value="0.0030525"/>
+      <inertia ixx="1.43946e-07" ixy="-3.84652e-15" ixz="2.66992e-16" iyy="2.1381e-07" iyz="-1.05179e-09" izz="1.4558e-07"/>
+    </inertial>
+  </link>
+  <link name="FaLand8D16H10D32_1">
+    <!-- sw2robot key="FaLand8D16H10D32_1" appearance="painted/car/gloss blue" density="1000" inertia="solidworks" -->
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="../meshes/FaLand8D16H10D32_1.3dxml"/>
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="../meshes/FaLand8D16H10D32_1.3dxml"/>
+      </geometry>
+    </collision>
+    <inertial>
+      <origin xyz="-2.191479541e-10 0.004154032725 8.451230187e-05" rpy="0 0 0"/>
+      <mass value="0.00356802"/>
+      <inertia ixx="2.21606e-07" ixy="1.15383e-14" ixz="-1.76979e-15" iyy="3.43999e-07" iyz="-1.15979e-09" izz="2.2343e-07"/>
+    </inertial>
+  </link>
+  <link name="FaLand8D16H10D32_4">
+    <!-- sw2robot key="FaLand8D16H10D32_4" appearance="painted/car/gloss blue" density="1000" inertia="solidworks" -->
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="../meshes/FaLand8D16H10D32_1.3dxml"/>
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="../meshes/FaLand8D16H10D32_1.3dxml"/>
+      </geometry>
+    </collision>
+    <inertial>
+      <origin xyz="-2.191479541e-10 0.004154032725 8.451230187e-05" rpy="0 0 0"/>
+      <mass value="0.00356802"/>
+      <inertia ixx="2.21606e-07" ixy="1.15383e-14" ixz="-1.76979e-15" iyy="3.43999e-07" iyz="-1.15979e-09" izz="2.2343e-07"/>
+    </inertial>
+  </link>
+  <link name="DianJiGuDing_2">
+    <!-- sw2robot key="DianJiGuDing_2" appearance="glass/gloss/blue glass" density="1000" inertia="solidworks" -->
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="../meshes/DianJiGuDing_2.3dxml"/>
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="../meshes/DianJiGuDing_2.3dxml"/>
+      </geometry>
+    </collision>
+    <inertial>
+      <origin xyz="0.006849051981 0.004 -0.01326662215" rpy="0 0 0"/>
+      <mass value="0.0197363"/>
+      <inertia ixx="7.73625e-06" ixy="4.81228e-23" ixz="1.68907e-06" iyy="1.22154e-05" iyz="-5.50834e-23" izz="4.68963e-06"/>
+    </inertial>
+  </link>
+  <link name="ZhuanZhouDianPian_1">
+    <!-- sw2robot key="ZhuanZhouDianPian_1" appearance="painted/sprayed/black spray paint" density="1000" inertia="solidworks" -->
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="../meshes/ZhuanZhouDianPian_1.3dxml"/>
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="../meshes/ZhuanZhouDianPian_1.3dxml"/>
+      </geometry>
+    </collision>
+    <inertial>
+      <origin xyz="-4.491112898e-18 0.001 1.988745394e-17" rpy="0 0 0"/>
+      <mass value="0.00569277"/>
+      <inertia ixx="7.81645e-06" ixy="0" ixz="0" iyy="1.56291e-05" iyz="0" izz="7.81645e-06"/>
+    </inertial>
+  </link>
+  <link name="ZhuanZhouDianPian_2">
+    <!-- sw2robot key="ZhuanZhouDianPian_2" appearance="painted/sprayed/black spray paint" density="1000" inertia="solidworks" -->
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="../meshes/ZhuanZhouDianPian_1.3dxml"/>
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="../meshes/ZhuanZhouDianPian_1.3dxml"/>
+      </geometry>
+    </collision>
+    <inertial>
+      <origin xyz="-4.491112898e-18 0.001 1.988745394e-17" rpy="0 0 0"/>
+      <mass value="0.00569277"/>
+      <inertia ixx="7.81645e-06" ixy="0" ixz="0" iyy="1.56291e-05" iyz="0" izz="7.81645e-06"/>
+    </inertial>
+  </link>
+  <link name="ZhuanZhouDianPian_3">
+    <!-- sw2robot key="ZhuanZhouDianPian_3" appearance="painted/sprayed/black spray paint" density="1000" inertia="solidworks" -->
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="../meshes/ZhuanZhouDianPian_1.3dxml"/>
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="../meshes/ZhuanZhouDianPian_1.3dxml"/>
+      </geometry>
+    </collision>
+    <inertial>
+      <origin xyz="-4.491112898e-18 0.001 1.988745394e-17" rpy="0 0 0"/>
+      <mass value="0.00569277"/>
+      <inertia ixx="7.81645e-06" ixy="0" ixz="0" iyy="1.56291e-05" iyz="0" izz="7.81645e-06"/>
+    </inertial>
+  </link>
+  <link name="LunZhouFaLan1_1">
+    <!-- sw2robot key="LunZhouFaLan1_1" density="1000" inertia="solidworks" -->
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="../meshes/LunZhouFaLan1_1.3dxml"/>
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="../meshes/LunZhouFaLan1_1.3dxml"/>
+      </geometry>
+    </collision>
+    <inertial>
+      <origin xyz="1.732688359e-09 0.004067765006 -9.767519465e-06" rpy="0 0 0"/>
+      <mass value="0.00445246"/>
+      <inertia ixx="3.49894e-07" ixy="-2.86715e-14" ixz="-1.62238e-14" iyy="3.38054e-07" iyz="1.49758e-10" izz="3.50818e-07"/>
+    </inertial>
+  </link>
+  <link name="LunZhouFaLan1_2">
+    <!-- sw2robot key="LunZhouFaLan1_2" density="1000" inertia="solidworks" -->
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="../meshes/LunZhouFaLan1_1.3dxml"/>
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="../meshes/LunZhouFaLan1_1.3dxml"/>
+      </geometry>
+    </collision>
+    <inertial>
+      <origin xyz="1.732688359e-09 0.004067765006 -9.767519465e-06" rpy="0 0 0"/>
+      <mass value="0.00445246"/>
+      <inertia ixx="3.49894e-07" ixy="-2.86715e-14" ixz="-1.62238e-14" iyy="3.38054e-07" iyz="1.49758e-10" izz="3.50818e-07"/>
+    </inertial>
+  </link>
+  <joint name="DiPan1_1__JiXieBiDiZuo_1" type="revolute">
+    <origin xyz="6.362882783e-05 0.00968689585 0.0004366112783" rpy="0.2307288768 -0.4061611372 -0.197193344"/>
+    <parent link="base_link"/>
+    <child link="JiXieBiDiZuo_1"/>
+    <axis xyz="-0.18 0.972 -0.149"/>
+    <limit lower="-3.14159" upper="3.14159" effort="10" velocity="3.14"/>
+    <!-- sw2robot-drive: motor; turned by a motor (ZDT_X35_L40Motor_STEP_8) -->
+  </joint>
+  <joint name="JiXieBiDiZuo_1__JiXieBiDiZuoGuDing_1_1" type="fixed">
+    <origin xyz="-0.004965619322 0.02548693557 -0.004281689859" rpy="-0.2580930435 -0.9479033621 0.3942340048"/>
+    <parent link="JiXieBiDiZuo_1"/>
+    <child link="JiXieBiDiZuoGuDing_1_1"/>
+    <axis xyz="0 1 0"/>
+    <!-- mates: CONCENTRIC, COINCIDENT, CONCENTRIC, COINCIDENT -->
+    <!-- sw2robot-note: geo: free rotation about mate axis (1 DOF); config sets fixed (inference said revolute) -->
+  </joint>
+  <joint name="JiXieBiDiZuo_1__JiXieBiDiZuoGuDing_2" type="fixed">
+    <origin xyz="-0.004965619322 0.02548693557 -0.004281689859" rpy="-2.88349961 0.9479033621 -2.747358649"/>
+    <parent link="JiXieBiDiZuo_1"/>
+    <child link="JiXieBiDiZuoGuDing_2"/>
+    <axis xyz="0 1 0"/>
+    <!-- mates: COINCIDENT, CONCENTRIC, COINCIDENT, CONCENTRIC -->
+    <!-- sw2robot-note: geo: free rotation about mate axis (1 DOF); config sets fixed (inference said revolute) -->
+  </joint>
+  <joint name="JiXieBiDiZuo_1__DaBi2_1_1" type="revolute">
+    <origin xyz="0.039 0.029 -0.034" rpy="0 0 0"/>
+    <parent link="JiXieBiDiZuo_1"/>
+    <child link="DaBi2_1_1"/>
+    <axis xyz="0.823 0.066 -0.564"/>
+    <limit lower="-1.5708" upper="1.5708" effort="10" velocity="3.14"/>
+    <!-- sw2robot-drive: free; no motor on its axis -->
+  </joint>
+  <joint name="DaBi2_1_1__DaBiDianJiGuDing_1" type="fixed">
+    <origin xyz="-0.05713507388 -0.004568642696 0.03874334318" rpy="-1.917967141 0.9274798187 2.796877113"/>
+    <parent link="DaBi2_1_1"/>
+    <child link="DaBiDianJiGuDing_1"/>
+  </joint>
+  <joint name="DaBi2_1_1__ZDT_X35_L40Motor_STEP_6" type="fixed">
+    <origin xyz="-0.1232653362 0.02232607324 -0.01472017374" rpy="2.410804959 0.7113355409 2.280278587"/>
+    <parent link="DaBi2_1_1"/>
+    <child link="ZDT_X35_L40Motor_STEP_6"/>
+    <axis xyz="0 0 -1"/>
+  </joint>
+  <joint name="JiXieBiDiZuoGuDing_2__JianSuQiL43D36_1" type="fixed">
+    <origin xyz="0 0 0.0265" rpy="1.570796327 0 -2.12593999"/>
+    <parent link="JiXieBiDiZuoGuDing_2"/>
+    <child link="JianSuQiL43D36_1"/>
+    <axis xyz="0 -1 0"/>
+    <!-- mates: COINCIDENT, CONCENTRIC, COINCIDENT, CONCENTRIC -->
+    <!-- sw2robot-note: geo: free rotation about mate axis (1 DOF); config sets fixed (inference said revolute) -->
+  </joint>
+  <joint name="DaBi2_1_1__FaLand4D10H10D22_1" type="fixed">
+    <origin xyz="-0.0726530777 0.06000232755 -0.1039934123" rpy="1.087635137 -0.8802231957 0.6775461459"/>
+    <parent link="DaBi2_1_1"/>
+    <child link="FaLand4D10H10D22_1"/>
+    <axis xyz="0 -1 0"/>
+    <!-- mates: CONCENTRIC, COINCIDENT, CONCENTRIC, COINCIDENT -->
+    <!-- sw2robot-note: geo: free rotation about mate axis (1 DOF); config sets fixed (inference said revolute) -->
+  </joint>
+  <joint name="DaBi2_1_1__FaLand8D16H10D32_1" type="fixed">
+    <origin xyz="0.002127471616 0.0001814594979 -0.001869305482" rpy="1.274737611 -0.9400828817 0.4411072909"/>
+    <parent link="DaBi2_1_1"/>
+    <child link="FaLand8D16H10D32_1"/>
+    <axis xyz="0 -1 0"/>
+    <!-- mates: CONCENTRIC, COINCIDENT, CONCENTRIC, COINCIDENT -->
+    <!-- sw2robot-note: geo: free rotation about mate axis (1 DOF); config sets fixed (inference said revolute) -->
+  </joint>
+  <joint name="DaBi2_1_1__XiaoBi_1_1" type="revolute">
+    <origin xyz="-0.09 0.059 -0.092" rpy="0 0 0"/>
+    <parent link="DaBi2_1_1"/>
+    <child link="XiaoBi_1_1"/>
+    <axis xyz="-0.823 -0.066 0.564"/>
+    <limit lower="-1.5708" upper="1.5708" effort="10" velocity="3.14"/>
+    <!-- mates: CONCENTRIC, DISTANCE, CONCENTRIC, DISTANCE -->
+    <!-- sw2robot-note: geo: free rotation about mate axis (1 DOF) -->
+    <!-- sw2robot-drive: free; no motor on its axis -->
+  </joint>
+  <joint name="XiaoBi_1_1__XiaoBiDianJiGuDing_1" type="fixed">
+    <origin xyz="-0.008991986805 -0.001108828984 0.006056653786" rpy="1.394399871 -0.9606889934 0.2941342111"/>
+    <parent link="XiaoBi_1_1"/>
+    <child link="XiaoBiDianJiGuDing_1"/>
+    <axis xyz="0 0 -1"/>
+    <!-- mates: PARALLEL, DISTANCE, PARALLEL, DISTANCE -->
+    <!-- sw2robot-note: geo: under-constrained (2 DOF) -> fixed; verify -->
+  </joint>
+  <joint name="XiaoBi_1_1__ZDT_X35_L40Motor_STEP_7" type="fixed">
+    <origin xyz="0.04705991755 0.03318721033 0.05197063095" rpy="-0.1763964555 -0.9606889934 0.2941342111"/>
+    <parent link="XiaoBi_1_1"/>
+    <child link="ZDT_X35_L40Motor_STEP_7"/>
+    <axis xyz="0 0 -1"/>
+    <!-- mates: PARALLEL, PARALLEL -->
+    <!-- sw2robot-note: geo: under-constrained (4 DOF) -> fixed; verify -->
+  </joint>
+  <joint name="XiaoBi_1_1__XiaoBi_2" type="fixed">
+    <origin xyz="-0.05755435047 -0.005001273837 0.0393364631" rpy="-0.1763964555 -0.9606889934 0.2941342111"/>
+    <parent link="XiaoBi_1_1"/>
+    <child link="XiaoBi_2"/>
+    <axis xyz="0 1 0"/>
+    <!-- mates: PARALLEL, PARALLEL -->
+    <!-- sw2robot-note: geo: under-constrained (4 DOF) -> fixed; verify -->
+  </joint>
+  <joint name="XiaoBi_2__JianSuQiL43D36_2" type="fixed">
+    <origin xyz="0 0 -0.0395" rpy="-1.570796327 0 2.300882732"/>
+    <parent link="XiaoBi_2"/>
+    <child link="JianSuQiL43D36_2"/>
+    <axis xyz="0 -1 0"/>
+    <!-- mates: CONCENTRIC, DISTANCE, CONCENTRIC, DISTANCE -->
+    <!-- sw2robot-note: geo: free rotation about mate axis (1 DOF); config sets fixed (inference said revolute) -->
+  </joint>
+  <joint name="XiaoBi_1_1__angular_contact_ball_bearings_gb_4" type="fixed">
+    <origin xyz="-0.0499093061 -0.004388496546 0.03409731081" rpy="1.687091678 0.599299957 0.0799825371"/>
+    <parent link="XiaoBi_1_1"/>
+    <child link="angular_contact_ball_bearings_gb_4"/>
+    <axis xyz="-1 0 0"/>
+    <!-- mates: CONCENTRIC, CONCENTRIC -->
+    <!-- sw2robot-note: geo: free rotation about mate axis (2 DOF); config sets fixed (inference said revolute) -->
+  </joint>
+  <joint name="XiaoBi_2__SiZhouGuDing_3" type="revolute">
+    <origin xyz="0.1844785674 0.00365500592 -0.05702383068" rpy="-0.1164321484 0.9668323549 -0.2632214709"/>
+    <parent link="XiaoBi_2"/>
+    <child link="SiZhouGuDing_3"/>
+    <axis xyz="-0.783 0.447 0.433"/>
+    <limit lower="-3.14159" upper="3.14159" effort="10" velocity="3.14"/>
+    <!-- sw2robot-drive: free; no motor on its axis -->
+  </joint>
+  <joint name="SiZhouGuDing_3__SiZhouDianJiGuDing1_1" type="fixed">
+    <origin xyz="-0.03344846337 0.007119133721 -0.008930928477" rpy="1.448729754 0.599299957 0.0799825371"/>
+    <parent link="SiZhouGuDing_3"/>
+    <child link="SiZhouDianJiGuDing1_1"/>
+    <axis xyz="0 1 0"/>
+    <!-- mates: CONCENTRIC, CONCENTRIC -->
+    <!-- sw2robot-note: geo: free rotation about mate axis (2 DOF); config sets fixed (inference said revolute) -->
+  </joint>
+  <joint name="SiZhouDianJiGuDing1_1__DM_J4340_2EC_V1_1_3d_20260325_1_stp_1" type="fixed">
+    <origin xyz="0 0.001 0" rpy="-3.141592654 0 0"/>
+    <parent link="SiZhouDianJiGuDing1_1"/>
+    <child link="DM_J4340_2EC_V1_1_3d_20260325_1_stp_1"/>
+    <axis xyz="0 -1 0"/>
+    <!-- mates: CONCENTRIC, CONCENTRIC, COINCIDENT, CONCENTRIC, CONCENTRIC, COINCIDENT -->
+    <!-- sw2robot-note: geo: fully constrained -->
+  </joint>
+  <joint name="DM_J4340_2EC_V1_1_3d_20260325_1_stp_1__SiZhouDianJiGuDing2_1" type="fixed">
+    <origin xyz="0 0.05325 0" rpy="1.570796327 0 3.141592654"/>
+    <parent link="DM_J4340_2EC_V1_1_3d_20260325_1_stp_1"/>
+    <child link="SiZhouDianJiGuDing2_1"/>
+    <axis xyz="0 0 -1"/>
+    <!-- mates: COINCIDENT, CONCENTRIC, COINCIDENT, CONCENTRIC -->
+    <!-- sw2robot-note: geo: free rotation about mate axis (1 DOF); config sets fixed (inference said revolute) -->
+  </joint>
+  <joint name="SiZhouGuDing_3__SiZhouBi_2" type="fixed">
+    <origin xyz="0.01868696885 0.002034842533 0.02011557201" rpy="2.285113133 0.9606889934 -2.847458442"/>
+    <parent link="SiZhouGuDing_3"/>
+    <child link="SiZhouBi_2"/>
+    <axis xyz="0 1 0"/>
+    <!-- mates: COINCIDENT, COINCIDENT, CONCENTRIC, COINCIDENT, COINCIDENT, CONCENTRIC -->
+    <!-- sw2robot-note: geo: fully constrained -->
+  </joint>
+  <joint name="SiZhouGuDing_3__SiZhouBi2_1" type="fixed">
+    <origin xyz="-0.02904911332 0.02932898283 0.0465219418" rpy="-0.8564795202 0.9606889934 -2.847458442"/>
+    <parent link="SiZhouGuDing_3"/>
+    <child link="SiZhouBi2_1"/>
+    <axis xyz="0 -1 0"/>
+    <!-- mates: COINCIDENT, CONCENTRIC, PARALLEL, COINCIDENT, CONCENTRIC, PARALLEL -->
+    <!-- sw2robot-note: geo: fully constrained -->
+  </joint>
+  <joint name="SiZhouBi_2__ZDT_X35_L40Motor_STEP_9" type="fixed">
+    <origin xyz="-0.002466432519 -0.0255 0.004344892546" rpy="1.570796327 0 3.141592654"/>
+    <parent link="SiZhouBi_2"/>
+    <child link="ZDT_X35_L40Motor_STEP_9"/>
+    <axis xyz="0 0 -1"/>
+    <!-- mates: CONCENTRIC, COINCIDENT, PARALLEL, CONCENTRIC, COINCIDENT, PARALLEL -->
+    <!-- sw2robot-note: geo: fully constrained -->
+  </joint>
+  <joint name="SiZhouBi2_1__angular_contact_ball_bearings_gb_5" type="fixed">
+    <origin xyz="0 0.003 0" rpy="0.148260973 0 1.570796327"/>
+    <parent link="SiZhouBi2_1"/>
+    <child link="angular_contact_ball_bearings_gb_5"/>
+    <axis xyz="1 0 0"/>
+    <!-- mates: CONCENTRIC, COINCIDENT, CONCENTRIC, COINCIDENT -->
+    <!-- sw2robot-note: geo: free rotation about mate axis (1 DOF); config sets fixed (inference said revolute) -->
+  </joint>
+  <joint name="SiZhouBi_2__WuZhouGuDing_1" type="revolute">
+    <origin xyz="-7.114149452e-05 -0.0003105854946 0.0001050472939" rpy="1.974472961 -0.299260718 -2.182000597"/>
+    <parent link="SiZhouBi_2"/>
+    <child link="WuZhouGuDing_1"/>
+    <axis xyz="-0.783 0.447 0.433"/>
+    <limit lower="-3.14159" upper="3.14159" effort="10" velocity="3.14"/>
+    <!-- mates: CONCENTRIC, CONCENTRIC -->
+    <!-- sw2robot-note: geo: free rotation about mate axis (2 DOF) -->
+    <!-- sw2robot-drive: motor; turned by a motor (ZDT_X35_L40Motor_STEP_9) -->
+  </joint>
+  <joint name="WuZhouGuDing_1__ZDT_X28_L32Motor_STEP_1" type="fixed">
+    <origin xyz="0.02870901452 -0.002225660221 0.1299149086" rpy="-3.048530362 -0.4476977268 2.62218792"/>
+    <parent link="WuZhouGuDing_1"/>
+    <child link="ZDT_X28_L32Motor_STEP_1"/>
+    <axis xyz="0 1 0"/>
+    <!-- mates: WIDTH, WIDTH, COINCIDENT, WIDTH, WIDTH, COINCIDENT -->
+    <!-- sw2robot-note: geo: fully constrained -->
+  </joint>
+  <joint name="WuZhouGuDing_1__FaLand4D10H10D22_3" type="fixed">
+    <origin xyz="-0.05587470056 0.03180343206 0.03085085488" rpy="-2.329037189 -0.9319987049 0.3482655724"/>
+    <parent link="WuZhouGuDing_1"/>
+    <child link="FaLand4D10H10D22_3"/>
+    <axis xyz="0 -1 0"/>
+    <!-- mates: CONCENTRIC, COINCIDENT, CONCENTRIC, COINCIDENT -->
+    <!-- sw2robot-note: geo: free rotation about mate axis (1 DOF); config sets fixed (inference said revolute) -->
+  </joint>
+  <joint name="WuZhouGuDing_1__FaLand5D15H12D28_1" type="fixed">
+    <origin xyz="0.007512556085 -0.004439606696 -0.004213341068" rpy="0.4576876315 -0.2019897473 0.9528920596"/>
+    <parent link="WuZhouGuDing_1"/>
+    <child link="FaLand5D15H12D28_1"/>
+    <axis xyz="0 -1 0"/>
+    <!-- mates: COINCIDENT, COINCIDENT -->
+    <!-- sw2robot-note: geo: under-constrained (3 DOF) -> fixed; verify -->
+  </joint>
+  <joint name="DiPan1_1__ZhuanZhouDianPian_1" type="fixed">
+    <origin xyz="0 0.01 0" rpy="0 0 -3.141592654"/>
+    <parent link="base_link"/>
+    <child link="ZhuanZhouDianPian_1"/>
+    <axis xyz="0 -1 0"/>
+    <!-- mates: COINCIDENT, CONCENTRIC, PARALLEL, COINCIDENT, CONCENTRIC, PARALLEL -->
+    <!-- sw2robot-note: fastener welded fixed -->
+  </joint>
+  <joint name="DiPan1_1__ZhuanZhouDianPian_2" type="fixed">
+    <origin xyz="0 -0.002 0" rpy="0 0 -3.141592654"/>
+    <parent link="base_link"/>
+    <child link="ZhuanZhouDianPian_2"/>
+  </joint>
+  <joint name="DiPan1_1__ZhuanZhouDianPian_3" type="fixed">
+    <origin xyz="0 -0.02 0" rpy="0 0 -3.141592654"/>
+    <parent link="base_link"/>
+    <child link="ZhuanZhouDianPian_3"/>
+  </joint>
+  <joint name="DiPan1_1__TXCE_H7_1515_L310JiaLiChuangFA_www_jlcfa_com_1" type="fixed">
+    <origin xyz="-0.065 -0.0075 -0.155" rpy="0 0 0"/>
+    <parent link="base_link"/>
+    <child link="TXCE_H7_1515_L310JiaLiChuangFA_www_jlcfa_com_1"/>
+    <axis xyz="-1 0 0"/>
+    <!-- mates: COINCIDENT, COINCIDENT -->
+    <!-- sw2robot-note: geo: under-constrained (3 DOF) -> fixed; verify -->
+  </joint>
+  <joint name="DiPan1_1__TXCE_H7_1515_L310JiaLiChuangFA_www_jlcfa_com_2" type="fixed">
+    <origin xyz="0.065 -0.0075 -0.155" rpy="0 0 0"/>
+    <parent link="base_link"/>
+    <child link="TXCE_H7_1515_L310JiaLiChuangFA_www_jlcfa_com_2"/>
+    <axis xyz="1 0 0"/>
+    <!-- mates: COINCIDENT, COINCIDENT, COINCIDENT, COINCIDENT, COINCIDENT, COINCIDENT -->
+    <!-- sw2robot-note: geo: fully constrained -->
+  </joint>
+  <joint name="DiPan1_1__DianJiGuDing_2" type="fixed">
+    <origin xyz="-0.0725 -0.0325 -0.1375" rpy="-1.582018702 -1.570796327 -3.130370278"/>
+    <parent link="base_link"/>
+    <child link="DianJiGuDing_2"/>
+    <axis xyz="0 0 -1"/>
+    <!-- mates: PARALLEL, PARALLEL -->
+    <!-- sw2robot-note: geo: under-constrained (4 DOF) -> fixed; verify -->
+  </joint>
+  <joint name="DiPan1_1__c_75mmMaiLun_You_stp_1" type="fixed">
+    <origin xyz="0.113 -0.0325 -0.1375" rpy="0 -0.7237525514 1.570796327"/>
+    <parent link="base_link"/>
+    <child link="c_75mmMaiLun_You_stp_1"/>
+  </joint>
+  <joint name="DiPan1_1__c_75mmMaiLun_You_stp_2" type="fixed">
+    <origin xyz="0.113 -0.0325 0.1375" rpy="0 -0.5822470998 1.570796327"/>
+    <parent link="base_link"/>
+    <child link="c_75mmMaiLun_You_stp_2"/>
+  </joint>
+  <joint name="DiPan1_1__c_75mmMaiLun_Zuo_stp_1" type="fixed">
+    <origin xyz="-0.108502758 -0.0325 -0.1375" rpy="0 -1.550138159 1.570796327"/>
+    <parent link="base_link"/>
+    <child link="c_75mmMaiLun_Zuo_stp_1"/>
+  </joint>
+  <joint name="DiPan1_1__c_75mmMaiLun_Zuo_stp_2" type="fixed">
+    <origin xyz="-0.108502758 -0.0325 0.1375" rpy="0 0.7859742866 1.570796327"/>
+    <parent link="base_link"/>
+    <child link="c_75mmMaiLun_Zuo_stp_2"/>
+  </joint>
+  <joint name="DiPan1_1__LunZhouFaLan1_1" type="fixed">
+    <origin xyz="-0.0815 -0.0325 0.1375" rpy="-3.141592654 0.3125339373 -1.570796327"/>
+    <parent link="base_link"/>
+    <child link="LunZhouFaLan1_1"/>
+  </joint>
+  <joint name="DiPan1_1__LunZhouFaLan1_2" type="fixed">
+    <origin xyz="-0.09343571156 -0.0325 -0.1375" rpy="-3.141592654 0.5211684879 -1.570796327"/>
+    <parent link="base_link"/>
+    <child link="LunZhouFaLan1_2"/>
+  </joint>
+  <joint name="DiPan1_1__ZDT_X35_L40Motor_STEP_1" type="fixed">
+    <origin xyz="-0.103 -0.03003356748 -0.1331551075" rpy="1.570796327 0 1.570796327"/>
+    <parent link="base_link"/>
+    <child link="ZDT_X35_L40Motor_STEP_1"/>
+    <axis xyz="0 0 -1"/>
+  </joint>
+  <joint name="DiPan1_1__ZDT_X35_L40Motor_STEP_2" type="fixed">
+    <origin xyz="0.103 -0.03003356748 0.1331551075" rpy="-1.570796327 0 1.570796327"/>
+    <parent link="base_link"/>
+    <child link="ZDT_X35_L40Motor_STEP_2"/>
+    <axis xyz="0 0 -1"/>
+  </joint>
+  <joint name="DiPan1_1__ZDT_X35_L40Motor_STEP_3" type="fixed">
+    <origin xyz="0.103 -0.03003356748 -0.1418448925" rpy="-1.570796327 0 1.570796327"/>
+    <parent link="base_link"/>
+    <child link="ZDT_X35_L40Motor_STEP_3"/>
+    <axis xyz="0 0 -1"/>
+  </joint>
+  <joint name="DiPan1_1__ZDT_X35_L40Motor_STEP_4" type="fixed">
+    <origin xyz="-0.103 -0.03003356748 0.1418448925" rpy="1.570796327 0 1.570796327"/>
+    <parent link="base_link"/>
+    <child link="ZDT_X35_L40Motor_STEP_4"/>
+    <axis xyz="0 0 -1"/>
+  </joint>
+  <joint name="DiPan1_1__ZDT_X35_L40Motor_STEP_8" type="fixed">
+    <origin xyz="-0.004209734901 0.0085 0.002690634251" rpy="1.570796327 -1.518391842 0"/>
+    <parent link="base_link"/>
+    <child link="ZDT_X35_L40Motor_STEP_8"/>
+    <axis xyz="0 0 -1"/>
+  </joint>
+  <joint name="DiPan1_1__angular_contact_ball_bearings_gb_3" type="fixed">
+    <origin xyz="-0.03649043443 0.036 0.006119493027" rpy="0.2697825123 0.1661551714 0"/>
+    <parent link="base_link"/>
+    <child link="angular_contact_ball_bearings_gb_3"/>
+    <axis xyz="-1 0 0"/>
+  </joint>
+  <joint name="DiPan1_1__FaLand4D10H10D22_2" type="fixed">
+    <origin xyz="-0.05522876563 0.036 0.009261935392" rpy="-2.53358842 1.277054451 2.158436107"/>
+    <parent link="base_link"/>
+    <child link="FaLand4D10H10D22_2"/>
+    <axis xyz="0 -1 0"/>
+  </joint>
+  <joint name="DiPan1_1__FaLand8D16H10D32_4" type="fixed">
+    <origin xyz="-0.0733919955 0.1228313488 -0.09904510014" rpy="-2.924825886 -0.6935178988 1.430936162"/>
+    <parent link="base_link"/>
+    <child link="FaLand8D16H10D32_4"/>
+    <axis xyz="0 -1 0"/>
+  </joint>
+  <joint name="DiPan1_1__S3M_D18d4H11_1" type="fixed">
+    <origin xyz="-0.03699504917 0.0772773385 -0.0694445462" rpy="0.2697825122 0.1661551714 0"/>
+    <parent link="base_link"/>
+    <child link="S3M_D18d4H11_1"/>
+  </joint>
+  <joint name="DiPan1_1__S3M_D18d4H11_2" type="fixed">
+    <origin xyz="0.01946104358 0.1350625424 -0.04115668802" rpy="0.2598894947 0.1661551714 0"/>
+    <parent link="base_link"/>
+    <child link="S3M_D18d4H11_2"/>
+  </joint>
+  <joint name="DiPan1_1__S3M_D18d8H11_1" type="fixed">
+    <origin xyz="0.007478697027 0.1228313488 -0.1126072198" rpy="-0.1822256978 0.1661551714 0"/>
+    <parent link="base_link"/>
+    <child link="S3M_D18d8H11_1"/>
+  </joint>
+  <joint name="DiPan1_1__S3M_D18d8H11_2" type="fixed">
+    <origin xyz="-0.02465569894 0.036 0.004134792586" rpy="0.2676119906 0.1661551714 0"/>
+    <parent link="base_link"/>
+    <child link="S3M_D18d8H11_2"/>
+  </joint>
+  <joint name="DiPan1_1__DaBi2_2_2" type="fixed">
+    <origin xyz="-0.05227008176 0.036 0.008765760282" rpy="1.952462355 1.110689586 1.916004753"/>
+    <parent link="base_link"/>
+    <child link="DaBi2_2_2"/>
+  </joint>
+</robot>
