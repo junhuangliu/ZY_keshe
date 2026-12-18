@@ -203,7 +203,32 @@
     <light pos="0 0 3" dir="0 0 -1" directional="true" />
     <geom name="ground" type="plane" size="5 5 0.1" contype="1" conaffinity="1" rgba="0.8 0.8 0.8 1" />
     <body name="root_fix" pos="-0.020982 0.025131 0.219266" quat="0.65180 0.74566 0.13837 0.00000">
-<body name="base_link" pos="0 0 0"><body name="FaLand4D10H10D22_1" pos="0.136055136 0.033 0.106" quat="-0.460539325 0.0749769717 0.881141723 0.0766240697">
+<body name="base_link" pos="0 0 0">
+      <geom pos="0 0 0" quat="1 0 0 0" group="2" contype="0" conaffinity="0" type="mesh" mesh="DaBi2_2_2_0" rgba="0.694117647 0.0980392157 0.0980392157 1" name="base_link_visual0" />
+      <geom pos="0 0 0" quat="1 0 0 0" group="2" contype="0" conaffinity="0" type="mesh" mesh="DaBi2_1_1_1" rgba="0.694117647 0.0980392157 0.0980392157 1" name="base_link_visual1" />
+      <geom pos="0 0 0" quat="1 0 0 0" group="2" contype="0" conaffinity="0" type="mesh" mesh="DaBiDianJiGuDing_1_2" rgba="0.694117647 0.0980392157 0.0980392157 1" name="base_link_visual2" />
+      <geom pos="0 0 0" quat="1 0 0 0" group="2" contype="0" conaffinity="0" type="mesh" mesh="ZDT_X35_L40Motor_STEP_1_4_3" rgba="0 0 0.501960784 1" name="base_link_visual3" />
+      <geom pos="0 0 0" quat="1 0 0 0" group="2" contype="0" conaffinity="0" type="mesh" mesh="ZDT_X35_L40Motor_STEP_1_4_4" rgba="0 0 0.752941176 1" name="base_link_visual4" />
+      <geom pos="0 0 0" quat="1 0 0 0" group="2" contype="0" conaffinity="0" type="mesh" mesh="ZDT_X35_L40Motor_STEP_1_4_5" rgba="0 0.501960784 0 1" name="base_link_visual5" />
+      <geom pos="0 0 0" quat="1 0 0 0" group="2" contype="0" conaffinity="0" type="mesh" mesh="ZDT_X35_L40Motor_STEP_1_4_6" rgba="0.0470588235 0.0470588235 0.0470588235 1" name="base_link_visual6" />
+      <geom pos="0 0 0" quat="1 0 0 0" group="2" contype="0" conaffinity="0" type="mesh" mesh="ZDT_X35_L40Motor_STEP_1_4_7" rgba="0.129411765 0.105882353 0.129411765 1" name="base_link_visual7" />
+      <geom pos="0 0 0" quat="1 0 0 0" group="2" contype="0" conaffinity="0" type="mesh" mesh="ZDT_X35_L40Motor_STEP_1_4_8" rgba="0.250980392 0.250980392 0.250980392 1" name="base_link_visual8" />
+      <geom pos="0 0 0" quat="1 0 0 0" group="2" contype="0" conaffinity="0" type="mesh" mesh="ZDT_X35_L40Motor_STEP_1_4_9" rgba="0.768627451 0.768627451 0.768627451 1" name="base_link_visual9" />
+      <geom pos="0 0 0" quat="1 0 0 0" group="2" contype="0" conaffinity="0" type="mesh" mesh="ZDT_X35_L40Motor_STEP_1_4_10" rgba="0.792156863 0.819607843 0.933333333 1" name="base_link_visual10" />
+      <geom pos="0 0 0" quat="1 0 0 0" group="2" contype="0" conaffinity="0" type="mesh" mesh="ZDT_X35_L40Motor_STEP_1_4_11" rgba="1 0 0 1" name="base_link_visual11" />
+      <geom pos="0 0 0" quat="1 0 0 0" group="2" contype="0" conaffinity="0" type="mesh" mesh="ZDT_X35_L40Motor_STEP_1_4_12" rgba="1 1 1 1" name="base_link_visual12" />
+      <geom pos="0 0 0" quat="1 0 0 0" group="3" type="mesh" mesh="DaBi2_2_2_13" rgba="0.4 0.4 0.4 1" name="base_link_collision0" />
+      <geom pos="0 0 0" quat="1 0 0 0" group="3" type="mesh" mesh="DaBi2_1_1_14" rgba="0.4 0.4 0.4 1" name="base_link_collision1" />
+      <geom pos="0 0 0" quat="1 0 0 0" group="3" type="mesh" mesh="DaBiDianJiGuDing_1_15" rgba="0.4 0.4 0.4 1" name="base_link_collision2" />
+      <geom pos="0 0 0" quat="1 0 0 0" group="3" type="mesh" mesh="ZDT_X35_L40Motor_STEP_1_4_16" rgba="0.4 0.4 0.4 1" name="base_link_collision3" />
+      
+      
+      
+      
+      
+      
+      
+    <body name="FaLand4D10H10D22_1" pos="0.136055136 0.033 0.106" quat="-0.460539325 0.0749769717 0.881141723 0.0766240697">
         <geom pos="0 0 0" quat="1 0 0 0" group="2" contype="0" conaffinity="0" type="mesh" mesh="FaLand4D10H10D22_1_87" rgba="1 0.466666667 0.976470588 1" name="FaLand4D10H10D22_1_visual0" />
         <geom pos="0 0 0" quat="1 0 0 0" group="3" type="mesh" mesh="FaLand4D10H10D22_1_88" rgba="0.4 0.4 0.4 1" name="FaLand4D10H10D22_1_collision0" />
       </body><body name="FaLand8D16H10D32_1" pos="0 0 0.106" quat="-0.460539325 0.0749769717 0.881141723 0.0766240697">
@@ -216,7 +241,7 @@
         <geom pos="0 0 0" quat="1 0 0 0" group="2" contype="0" conaffinity="0" type="mesh" mesh="FaLand4D10H10D22_1_2_191" rgba="1 0.466666667 0.976470588 1" name="FaLand4D10H10D22_2_visual0" />
         <geom pos="0 0 0" quat="1 0 0 0" group="3" type="mesh" mesh="FaLand4D10H10D22_1_2_192" rgba="0.4 0.4 0.4 1" name="FaLand4D10H10D22_2_collision0" />
       </body><body name="J1_JiXieBiDiZuo_1" pos="-0.008356947 -0.018170345 0.053000000" quat="-0.460539325 0.074976972 0.881141723 0.076624070">
-  <joint name="J1_JiXieBiDiZuo_1" pos="0.124533 -1.150227 0.831883" axis="0.834867 0.336105 -0.435924" type="hinge" range="-3.14159 3.14159" damping="3.18471338" />
+  <joint name="J1_JiXieBiDiZuo_1" pos="-0.004124 -0.011133 -0.007821" axis="0.145676 -0.983298 0.109102" type="hinge" range="-3.14159 3.14159" damping="3.18471338" />
           <geom pos="0 0 0" quat="1 0 0 0" group="2" contype="0" conaffinity="0" type="mesh" mesh="JiXieBiDiZuo_1_100" rgba="0.0588235294 0.180392157 1 1" name="JiXieBiDiZuo_1_visual0" />
           <geom pos="0 0 0" quat="1 0 0 0" group="2" contype="0" conaffinity="0" type="mesh" mesh="ZhuanZhouDianPian_1_101" rgba="0.0588235294 0.0588235294 0.0588235294 1" name="JiXieBiDiZuo_1_visual1" />
           <geom pos="0 0 0" quat="1 0 0 0" group="2" contype="0" conaffinity="0" type="mesh" mesh="DiPan1_1_102" rgba="1 1 1 1" name="JiXieBiDiZuo_1_visual2" />
@@ -342,27 +367,11 @@
           <geom pos="0 0 0" quat="1 0 0 0" group="2" contype="0" conaffinity="0" type="mesh" mesh="angular_contact_ball_bearings_gb_3_187" rgba="1 0.949019608 0.909803922 1" name="angular_contact_ball_bearings_gb_3_visual0" />
           <geom pos="0 0 0" quat="1 0 0 0" group="3" type="mesh" mesh="angular_contact_ball_bearings_gb_3_188" rgba="0.4 0.4 0.4 1" name="angular_contact_ball_bearings_gb_3_collision0" />
         </body><body name="J2_S3M_D18d4H11_1" pos="-0.092967340 0.039517609 -0.041106357" quat="1.000000000 0.000000000 0.000000000 0.000000000">
-  <joint name="J2_S3M_D18d4H11_1" pos="0.216812 -1.188839 0.932012" axis="-0.396566 -0.181969 -0.899790" type="hinge" range="-3.14159 3.14159" damping="3.18471338" />
+  <joint name="J2_S3M_D18d4H11_1" pos="0.039542 -0.028843 0.057345" axis="0.858746 0.070917 -0.507470" type="hinge" range="-3.14159 3.14159" damping="3.18471338" />
         <geom pos="0 0 0" quat="1 0 0 0" group="2" contype="0" conaffinity="0" type="mesh" mesh="S3M_D18d4H11_1_17" rgba="0 0.458823529 0.556862745 1" name="S3M_D18d4H11_1_visual0" />
         <geom pos="0 0 0" quat="1 0 0 0" group="3" type="mesh" mesh="S3M_D18d4H11_1_18" rgba="0.4 0.4 0.4 1" name="S3M_D18d4H11_1_collision0" />
-      <geom pos="0 0 0" quat="1 0 0 0" group="2" contype="0" conaffinity="0" type="mesh" mesh="DaBi2_2_2_0" rgba="0.694117647 0.0980392157 0.0980392157 1" name="base_link_visual0" />
-<geom pos="0 0 0" quat="1 0 0 0" group="2" contype="0" conaffinity="0" type="mesh" mesh="DaBi2_1_1_1" rgba="0.694117647 0.0980392157 0.0980392157 1" name="base_link_visual1" />
-<geom pos="0 0 0" quat="1 0 0 0" group="2" contype="0" conaffinity="0" type="mesh" mesh="DaBiDianJiGuDing_1_2" rgba="0.694117647 0.0980392157 0.0980392157 1" name="base_link_visual2" />
-<geom pos="0 0 0" quat="1 0 0 0" group="2" contype="0" conaffinity="0" type="mesh" mesh="ZDT_X35_L40Motor_STEP_1_4_3" rgba="0 0 0.501960784 1" name="base_link_visual3" />
-<geom pos="0 0 0" quat="1 0 0 0" group="2" contype="0" conaffinity="0" type="mesh" mesh="ZDT_X35_L40Motor_STEP_1_4_4" rgba="0 0 0.752941176 1" name="base_link_visual4" />
-<geom pos="0 0 0" quat="1 0 0 0" group="2" contype="0" conaffinity="0" type="mesh" mesh="ZDT_X35_L40Motor_STEP_1_4_5" rgba="0 0.501960784 0 1" name="base_link_visual5" />
-<geom pos="0 0 0" quat="1 0 0 0" group="2" contype="0" conaffinity="0" type="mesh" mesh="ZDT_X35_L40Motor_STEP_1_4_6" rgba="0.0470588235 0.0470588235 0.0470588235 1" name="base_link_visual6" />
-<geom pos="0 0 0" quat="1 0 0 0" group="2" contype="0" conaffinity="0" type="mesh" mesh="ZDT_X35_L40Motor_STEP_1_4_7" rgba="0.129411765 0.105882353 0.129411765 1" name="base_link_visual7" />
-<geom pos="0 0 0" quat="1 0 0 0" group="2" contype="0" conaffinity="0" type="mesh" mesh="ZDT_X35_L40Motor_STEP_1_4_8" rgba="0.250980392 0.250980392 0.250980392 1" name="base_link_visual8" />
-<geom pos="0 0 0" quat="1 0 0 0" group="2" contype="0" conaffinity="0" type="mesh" mesh="ZDT_X35_L40Motor_STEP_1_4_9" rgba="0.768627451 0.768627451 0.768627451 1" name="base_link_visual9" />
-<geom pos="0 0 0" quat="1 0 0 0" group="2" contype="0" conaffinity="0" type="mesh" mesh="ZDT_X35_L40Motor_STEP_1_4_10" rgba="0.792156863 0.819607843 0.933333333 1" name="base_link_visual10" />
-<geom pos="0 0 0" quat="1 0 0 0" group="2" contype="0" conaffinity="0" type="mesh" mesh="ZDT_X35_L40Motor_STEP_1_4_11" rgba="1 0 0 1" name="base_link_visual11" />
-<geom pos="0 0 0" quat="1 0 0 0" group="2" contype="0" conaffinity="0" type="mesh" mesh="ZDT_X35_L40Motor_STEP_1_4_12" rgba="1 1 1 1" name="base_link_visual12" />
-<geom pos="0 0 0" quat="1 0 0 0" group="3" type="mesh" mesh="DaBi2_2_2_13" rgba="0.4 0.4 0.4 1" name="base_link_collision0" />
-<geom pos="0 0 0" quat="1 0 0 0" group="3" type="mesh" mesh="DaBi2_1_1_14" rgba="0.4 0.4 0.4 1" name="base_link_collision1" />
-<geom pos="0 0 0" quat="1 0 0 0" group="3" type="mesh" mesh="DaBiDianJiGuDing_1_15" rgba="0.4 0.4 0.4 1" name="base_link_collision2" />
-<geom pos="0 0 0" quat="1 0 0 0" group="3" type="mesh" mesh="ZDT_X35_L40Motor_STEP_1_4_16" rgba="0.4 0.4 0.4 1" name="base_link_collision3" /><body name="J3_XiaoBi_1_1" pos="0.043395396 0.042059041 -0.083738052" quat="1.000000000 0.000000000 0.000000000 0.000000000">
-  <joint name="J3_XiaoBi_1_1" pos="0.107949 -1.377577 0.976467" axis="0.396566 0.181969 0.899790" type="hinge" range="-3.14159 3.14159" damping="3.18471338" />
+      <body name="J3_XiaoBi_1_1" pos="0.043395396 0.042059041 -0.083738052" quat="1.000000000 0.000000000 0.000000000 0.000000000">
+  <joint name="J3_XiaoBi_1_1" pos="0.005117 0.002312 -0.006914" axis="-0.858746 -0.070917 0.507470" type="hinge" range="-3.14159 3.14159" damping="3.18471338" />
         <geom pos="0 0 0" quat="1 0 0 0" group="2" contype="0" conaffinity="0" type="mesh" mesh="XiaoBi_1_1_19" rgba="1 0.937254902 0.133333333 1" name="XiaoBi_1_1_visual0" />
         <geom pos="0 0 0" quat="1 0 0 0" group="2" contype="0" conaffinity="0" type="mesh" mesh="XiaoBiDianJiGuDing_1_20" rgba="1 0.937254902 0.133333333 1" name="XiaoBi_1_1_visual1" />
         <geom pos="0 0 0" quat="1 0 0 0" group="2" contype="0" conaffinity="0" type="mesh" mesh="ZDT_X35_L40Motor_STEP_1_5_21" rgba="0 0 0.501960784 1" name="XiaoBi_1_1_visual2" />
@@ -407,7 +416,7 @@
           <geom pos="0 0 0" quat="1 0 0 0" group="2" contype="0" conaffinity="0" type="mesh" mesh="angular_contact_ball_bearings_gb_3_2_85" rgba="1 0.949019608 0.909803922 1" name="angular_contact_ball_bearings_gb_4_visual0" />
           <geom pos="0 0 0" quat="1 0 0 0" group="3" type="mesh" mesh="angular_contact_ball_bearings_gb_3_2_86" rgba="0.4 0.4 0.4 1" name="angular_contact_ball_bearings_gb_4_collision0" />
         </body><body name="J4_SiZhouGuDing_3" pos="0.060876316 0.041831103 0.155773820" quat="1.000000000 0.000000000 -0.000000000 -0.000000000">
-  <joint name="J4_SiZhouGuDing_3" pos="-0.011710 -1.244547 0.825798" axis="-0.098016 0.012406 0.995108" type="hinge" range="-3.14159 3.14159" damping="3.18471338" />
+  <joint name="J4_SiZhouGuDing_3" pos="0.024436 -0.016964 0.001987" axis="-0.797072 0.447094 0.405936" type="hinge" range="-3.14159 3.14159" damping="3.18471338" />
           <geom pos="0 0 0" quat="1 0 0 0" group="2" contype="0" conaffinity="0" type="mesh" mesh="SiZhouGuDing_3_49" rgba="0.305882353 1 0.152941176 1" name="SiZhouGuDing_3_visual0" />
           <geom pos="0 0 0" quat="1 0 0 0" group="2" contype="0" conaffinity="0" type="mesh" mesh="SiZhouBi_2_50" rgba="0.305882353 1 0.152941176 1" name="SiZhouGuDing_3_visual1" />
           <geom pos="0 0 0" quat="1 0 0 0" group="2" contype="0" conaffinity="0" type="mesh" mesh="SiZhouBi2_1_51" rgba="0.305882353 1 0.152941176 1" name="SiZhouGuDing_3_visual2" />
@@ -435,7 +444,7 @@
             <geom pos="0 0 0" quat="1 0 0 0" group="2" contype="0" conaffinity="0" type="mesh" mesh="angular_contact_ball_bearings_gb_3_3_68" rgba="1 0.949019608 0.909803922 1" name="angular_contact_ball_bearings_gb_5_visual0" />
             <geom pos="0 0 0" quat="1 0 0 0" group="3" type="mesh" mesh="angular_contact_ball_bearings_gb_3_3_69" rgba="0.4 0.4 0.4 1" name="angular_contact_ball_bearings_gb_5_collision0" />
           </body><body name="J5_WuZhouGuDing_1" pos="0.047748640 -0.006413141 0.022489808" quat="1.000000000 0.000000000 -0.000000000 0.000000000">
-  <joint name="J5_WuZhouGuDing_1" pos="-0.068089 -1.212281 0.797111" axis="-0.098016 0.012406 0.995108" type="hinge" range="-3.14159 3.14159" damping="3.18471338" />
+  <joint name="J5_WuZhouGuDing_1" pos="-0.005605 -0.009786 0.001109" axis="-0.797072 0.447094 0.405936" type="hinge" range="-3.14159 3.14159" damping="3.18471338" />
             <geom pos="0 0 0" quat="1 0 0 0" group="2" contype="0" conaffinity="0" type="mesh" mesh="WuZhouGuDing_1_70" rgba="0.117647059 0.925490196 1 1" name="WuZhouGuDing_1_visual0" />
             <geom pos="0 0 0" quat="1 0 0 0" group="2" contype="0" conaffinity="0" type="mesh" mesh="ZDT_X28_L32Motor_STEP_1_71" rgba="0 0 0.501960784 1" name="WuZhouGuDing_1_visual1" />
             <geom pos="0 0 0" quat="1 0 0 0" group="2" contype="0" conaffinity="0" type="mesh" mesh="ZDT_X28_L32Motor_STEP_1_72" rgba="0 0 0.752941176 1" name="WuZhouGuDing_1_visual2" />
