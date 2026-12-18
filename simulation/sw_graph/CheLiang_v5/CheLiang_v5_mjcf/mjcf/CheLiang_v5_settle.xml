@@ -376,7 +376,7 @@
               <geom pos="0 0 0" quat="1 0 0 0" group="3" type="mesh" mesh="SiZhouDianJiGuDing2_1_160" rgba="0.4 0.4 0.4 1" name="SiZhouGuDing_3_collision3" />
             </body>
             <body name="J4四轴" pos="0.089632570 0.033087263 0.157889455" quat="1 0 0 0">
-              <joint name="J4四轴" pos="0 0 0" axis="-0.782558723 0.447444922 0.432891312" type="hinge" range="-3.14159 3.14159" damping="3.18471338" />
+              <joint name="J4四轴" pos="0 0 0" axis="0.548349004 0.166106284 0.819586525" type="hinge" range="-3.14159 3.14159" damping="3.18471338" />
               <inertial pos="-0.0414377074 0.00507090185 -0.0206268723" mass="0.20102245" diaginertia="0.00010369524 0.000193243454 0.000217278349" quat="0.523540313 -0.699198415 -0.367025709 -0.319873796" />
               <geom pos="0 0 0" quat="1 0 0 0" group="2" contype="0" conaffinity="0" type="mesh" mesh="SiZhouBi_2_155" rgba="0.305882353 1 0.152941176 1" name="SiZhouGuDing_3_visual4" />
               <geom pos="0 0 0" quat="1 0 0 0" group="2" contype="0" conaffinity="0" type="mesh" mesh="SiZhouBi2_1_156" rgba="0.305882353 1 0.152941176 1" name="SiZhouGuDing_3_visual5" />
