@@ -1,8 +1,8 @@
 # -*- coding: utf-8 -*-
 """Interactive MuJoCo viewer for the v5 arm-mobile chassis.
-The built-in MuJoCo GUI exposes the six position-servo sliders in its left control
-panel (Actuators group). Drag them to drive each arm joint; R resets to home.
-This script just opens the approved settle model and keeps the physics running.
+The built-in MuJoCo GUI exposes the five position-servo sliders in its left control
+panel (Actuators group): J1转盘回转 / J2大臂 / J3小臂 / J4四轴 / J5五轴.
+Drag them to drive each arm joint; R resets to home.
 """
 import os, multiprocessing
 import numpy as np

@@ -279,8 +279,8 @@
       <geom pos="0 0 0" quat="1 0 0 0" group="3" type="mesh" mesh="ZhuanZhouDianPian_1_3_71" rgba="0.4 0.4 0.4 1" name="base_link_collision14" />
       <geom pos="0 0 0" quat="1 0 0 0" group="3" type="mesh" mesh="LunZhouFaLan1_1_72" rgba="0.4 0.4 0.4 1" name="base_link_collision15" />
       <geom pos="0 0 0" quat="1 0 0 0" group="3" type="mesh" mesh="LunZhouFaLan1_1_2_73" rgba="0.4 0.4 0.4 1" name="base_link_collision16" />
-      <body name="JiXieBiDiZuo_1" pos="3.39342887e-10 0.0100000001 4.07582523e-10" quat="0.970499436 0.0924741074 -0.210471985 -0.0726699984">
-        <joint name="DiPan1_1__JiXieBiDiZuo_1" pos="0 0 0" axis="0.1799788 -0.972335222 0.14890214" type="hinge" range="-3.14159 3.14159" damping="3.18471338" />
+      <body name="J1转盘回转" pos="3.39342887e-10 0.0100000001 4.07582523e-10" quat="0.970499436 0.0924741074 -0.210471985 -0.0726699984">
+        <joint name="J1转盘回转" pos="0 0 0" axis="0.1799788 -0.972335222 0.14890214" type="hinge" range="-3.14159 3.14159" damping="3.18471338" />
         <inertial pos="0.00109559037 -0.00609268071 0.000941024576" mass="0.1634143" diaginertia="0.000149122251 0.000154494365 0.000186223545" quat="-0.289156783 -0.628825579 0.714964435 0.0989575774" />
         <geom pos="0 0 0" quat="1 0 0 0" group="2" contype="0" conaffinity="0" type="mesh" mesh="JiXieBiDiZuo_1_74" rgba="0.0588235294 0.180392157 1 1" name="JiXieBiDiZuo_1_visual0" />
         <geom pos="0 0 0" quat="1 0 0 0" group="2" contype="0" conaffinity="0" type="mesh" mesh="ZDT_X35_L40Motor_STEP_1_8_75" rgba="0 0 0.501960784 1" name="JiXieBiDiZuo_1_visual1" />
@@ -299,8 +299,8 @@
         <geom pos="0 0 0" quat="1 0 0 0" group="3" type="mesh" mesh="ZDT_X35_L40Motor_STEP_1_8_88" rgba="0.4 0.4 0.4 1" name="JiXieBiDiZuo_1_collision1" />
         <geom pos="0 0 0" quat="1 0 0 0" group="3" type="mesh" mesh="JiXieBiDiZuoGuDing_2_89" rgba="0.4 0.4 0.4 1" name="JiXieBiDiZuo_1_collision2" />
         <geom pos="0 0 0" quat="1 0 0 0" group="3" type="mesh" mesh="JiXieBiDiZuoGuDing_1_1_90" rgba="0.4 0.4 0.4 1" name="JiXieBiDiZuo_1_collision3" />
-        <body name="DaBi2_1_1" pos="-0.04830327 0.021784113 0.026023966" quat="1 0 0 0">
-          <joint name="JiXieBiDiZuo_1__DaBi2_1_1" pos="0 0 0" axis="0.823090907 0.0659736398 -0.564064568" type="hinge" range="-3.14159 3.14159" damping="3.18471338" />
+        <body name="J2大臂" pos="-0.04830327 0.021784113 0.026023966" quat="1 0 0 0">
+          <joint name="J2大臂" pos="0 0 0" axis="0.823090907 0.0659736398 -0.564064568" type="hinge" range="-3.14159 3.14159" damping="3.18471338" />
           <inertial pos="0.0150728292 0.0203557041 -0.0765903202" mass="0.24679341" diaginertia="0.00033831339 0.000534897521 0.000806071474" quat="0.711013273 -0.542867278 -0.204900065 -0.397204238" />
           <geom pos="0 0 0" quat="1 0 0 0" group="2" contype="0" conaffinity="0" type="mesh" mesh="DaBi2_1_1_91" rgba="0.694117647 0.0980392157 0.0980392157 1" name="DaBi2_1_1_visual0" />
           <geom pos="0 0 0" quat="1 0 0 0" group="2" contype="0" conaffinity="0" type="mesh" mesh="S3M_D18d4H11_1_92" rgba="0 0.458823529 0.556862745 1" name="DaBi2_1_1_visual1" />
@@ -332,8 +332,8 @@
           <geom pos="0 0 0" quat="1 0 0 0" group="3" type="mesh" mesh="DaBiDianJiGuDing_1_118" rgba="0.4 0.4 0.4 1" name="DaBi2_1_1_collision7" />
           <geom pos="0 0 0" quat="1 0 0 0" group="3" type="mesh" mesh="FaLand4D10H10D22_1_2_119" rgba="0.4 0.4 0.4 1" name="DaBi2_1_1_collision8" />
           <geom pos="0 0 0" quat="1 0 0 0" group="3" type="mesh" mesh="FaLand8D16H10D32_1_120" rgba="0.4 0.4 0.4 1" name="DaBi2_1_1_collision9" />
-          <body name="XiaoBi_1_1" pos="-0.00234855 0.065626548 -0.151761788" quat="1 0 0 0">
-            <joint name="DaBi2_1_1__XiaoBi_1_1" pos="0 0 0" axis="-0.823090907 -0.0659736398 0.564064568" type="hinge" range="-3.14159 3.14159" damping="3.18471338" />
+          <body name="J3小臂" pos="-0.00234855 0.065626548 -0.151761788" quat="1 0 0 0">
+            <joint name="J3小臂" pos="0 0 0" axis="-0.823090907 -0.0659736398 0.564064568" type="hinge" range="-3.14159 3.14159" damping="3.18471338" />
             <inertial pos="-0.00319544737 0.0173042685 0.0620042943" mass="0.23246751" diaginertia="0.000228108368 0.000525704305 0.000700539104" quat="0.597009846 -0.651744683 -0.419914221 -0.206107152" />
             <geom pos="0 0 0" quat="1 0 0 0" group="2" contype="0" conaffinity="0" type="mesh" mesh="XiaoBi_1_1_121" rgba="1 0.937254902 0.133333333 1" name="XiaoBi_1_1_visual0" />
             <geom pos="0 0 0" quat="1 0 0 0" group="2" contype="0" conaffinity="0" type="mesh" mesh="S3M_D18d4H11_1_2_122" rgba="0 0.458823529 0.556862745 1" name="XiaoBi_1_1_visual1" />
@@ -365,8 +365,8 @@
             <geom pos="0 0 0" quat="1 0 0 0" group="3" type="mesh" mesh="XiaoBiDianJiGuDing_1_148" rgba="0.4 0.4 0.4 1" name="XiaoBi_1_1_collision7" />
             <geom pos="0 0 0" quat="1 0 0 0" group="3" type="mesh" mesh="FaLand4D10H10D22_1_3_149" rgba="0.4 0.4 0.4 1" name="XiaoBi_1_1_collision8" />
             <geom pos="0 0 0" quat="1 0 0 0" group="3" type="mesh" mesh="FaLand8D16H10D32_1_2_150" rgba="0.4 0.4 0.4 1" name="XiaoBi_1_1_collision9" />
-            <body name="SiZhouGuDing_3" pos="0.08963257 0.033087263 0.157889455" quat="1 0 0 0">
-              <joint name="XiaoBi_1_1__SiZhouGuDing_3" pos="0 0 0" axis="-0.782558723 0.447444922 0.432891312" type="hinge" range="-3.14159 3.14159" damping="3.18471338" />
+            <body name="J4四轴" pos="0.08963257 0.033087263 0.157889455" quat="1 0 0 0">
+              <joint name="J4四轴" pos="0 0 0" axis="-0.782558723 0.447444922 0.432891312" type="hinge" range="-3.14159 3.14159" damping="3.18471338" />
               <inertial pos="-0.0414377074 0.00507090185 -0.0206268723" mass="0.20102245" diaginertia="0.00010369524 0.000193243454 0.000217278349" quat="0.523540313 -0.699198415 -0.367025709 -0.319873796" />
               <geom pos="0 0 0" quat="1 0 0 0" group="2" contype="0" conaffinity="0" type="mesh" mesh="SiZhouGuDing_3_151" rgba="0.305882353 1 0.152941176 1" name="SiZhouGuDing_3_visual0" />
               <geom pos="0 0 0" quat="1 0 0 0" group="2" contype="0" conaffinity="0" type="mesh" mesh="DM_J4340_2EC_V1_1_3d_20260325_1_stp_1_152" rgba="0.792156863 0.819607843 0.933333333 1" name="SiZhouGuDing_3_visual1" />
@@ -380,8 +380,8 @@
               <geom pos="0 0 0" quat="1 0 0 0" group="3" type="mesh" mesh="SiZhouDianJiGuDing2_1_160" rgba="0.4 0.4 0.4 1" name="SiZhouGuDing_3_collision3" />
               <geom pos="0 0 0" quat="1 0 0 0" group="3" type="mesh" mesh="SiZhouBi_2_161" rgba="0.4 0.4 0.4 1" name="SiZhouGuDing_3_collision4" />
               <geom pos="0 0 0" quat="1 0 0 0" group="3" type="mesh" mesh="SiZhouBi2_1_162" rgba="0.4 0.4 0.4 1" name="SiZhouGuDing_3_collision5" />
-              <body name="WuZhouGuDing_1" pos="0.01899239 0.002330699 0.020374173" quat="1 0 0 0">
-                <joint name="SiZhouGuDing_3__WuZhouGuDing_1" pos="0 0 0" axis="-0.782558723 0.447444922 0.432891312" type="hinge" range="-3.14159 3.14159" damping="3.18471338" />
+              <body name="J5五轴" pos="0.01899239 0.002330699 0.020374173" quat="1 0 0 0">
+                <joint name="J5五轴" pos="0 0 0" axis="-0.782558723 0.447444922 0.432891312" type="hinge" range="-3.14159 3.14159" damping="3.18471338" />
                 <inertial pos="-0.0114639357 0.00968626819 0.0369486941" mass="0.13403059" diaginertia="7.57941157e-05 0.000147516999 0.000198273237" quat="0.501378291 -0.250433349 0.691883606 0.455192293" />
                 <geom pos="0 0 0" quat="1 0 0 0" group="2" contype="0" conaffinity="0" type="mesh" mesh="WuZhouGuDing_1_163" rgba="0.117647059 0.925490196 1 1" name="WuZhouGuDing_1_visual0" />
                 <geom pos="0 0 0" quat="1 0 0 0" group="2" contype="0" conaffinity="0" type="mesh" mesh="ZDT_X28_L32Motor_STEP_1_164" rgba="0 0 0.501960784 1" name="WuZhouGuDing_1_visual1" />
@@ -422,11 +422,11 @@
     </body>
   </worldbody>
   <actuator>
-    <position name="DiPan1_1__JiXieBiDiZuo_1_act" joint="DiPan1_1__JiXieBiDiZuo_1" kp="50" kv="1" ctrlrange="-3.14159 3.14159" forcerange="-10 10" />
-    <position name="JiXieBiDiZuo_1__DaBi2_1_1_act" joint="JiXieBiDiZuo_1__DaBi2_1_1" kp="50" kv="1" ctrlrange="-3.14159 3.14159" forcerange="-10 10" />
-    <position name="DaBi2_1_1__XiaoBi_1_1_act" joint="DaBi2_1_1__XiaoBi_1_1" kp="50" kv="1" ctrlrange="-3.14159 3.14159" forcerange="-10 10" />
-    <position name="XiaoBi_1_1__SiZhouGuDing_3_act" joint="XiaoBi_1_1__SiZhouGuDing_3" kp="50" kv="1" ctrlrange="-3.14159 3.14159" forcerange="-10 10" />
-    <position name="SiZhouGuDing_3__WuZhouGuDing_1_act" joint="SiZhouGuDing_3__WuZhouGuDing_1" kp="50" kv="1" ctrlrange="-3.14159 3.14159" forcerange="-10 10" />
+    <position name="J1转盘回转" joint="J1转盘回转" kp="50" kv="1" ctrlrange="-3.14159 3.14159" forcerange="-10 10" />
+    <position name="J2大臂" joint="J2大臂" kp="50" kv="1" ctrlrange="-3.14159 3.14159" forcerange="-10 10" />
+    <position name="J3小臂" joint="J3小臂" kp="50" kv="1" ctrlrange="-3.14159 3.14159" forcerange="-10 10" />
+    <position name="J4四轴" joint="J4四轴" kp="50" kv="1" ctrlrange="-3.14159 3.14159" forcerange="-10 10" />
+    <position name="J5五轴" joint="J5五轴" kp="50" kv="1" ctrlrange="-3.14159 3.14159" forcerange="-10 10" />
   </actuator>
   <keyframe>
     <key name="home" qpos="0 0 0 0 0" />
