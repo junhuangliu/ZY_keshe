@@ -223,21 +223,21 @@
   <link name="ZDT_X28_L32Motor_STEP_1">
     <!-- sw2robot key="ZDT_X28_L32Motor_STEP_1" inertia="solidworks" -->
     <visual>
-      <origin xyz="0.08270901452 -0.03222566022 0.09991490856" rpy="-3.048530362 -0.4476977268 2.62218792"/>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
         <mesh filename="../meshes/ZDT_X28_L32Motor_STEP_1.3dxml"/>
       </geometry>
     </visual>
     <collision>
-      <origin xyz="0.08270901452 -0.03222566022 0.09991490856" rpy="-3.048530362 -0.4476977268 2.62218792"/>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
         <mesh filename="../meshes/ZDT_X28_L32Motor_STEP_1.3dxml"/>
       </geometry>
     </collision>
     <inertial>
-      <origin xyz="0.05381204778 -0.02360725039 0.03411964115" rpy="0 0 0"/>
+      <origin xyz="-0.002012362229 -0.0001390574501 0.07234818553" rpy="0 0 0"/>
       <mass value="0.02947"/>
-      <inertia ixx="5.8656e-06" ixy="8.36065e-08" ixz="-8.04293e-07" iyy="6.02382e-06" iyz="3.89847e-07" izz="4.33696e-06"/>
+      <inertia ixx="6.24822e-06" ixy="-6.49298e-10" ixz="2.62715e-08" iyy="6.05065e-06" iyz="-1.32786e-07" izz="3.92751e-06"/>
     </inertial>
   </link>
   <link name="ZDT_X35_L40Motor_STEP_1">
@@ -523,21 +523,21 @@
   <link name="SiZhouGuDing_3">
     <!-- sw2robot key="SiZhouGuDing_3" appearance="color" density="1000" inertia="solidworks" -->
     <visual>
-      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <origin xyz="-0.02818048489 0.008918251595 -0.001255069422" rpy="1.084857693 -0.3847677736 -1.89448866"/>
       <geometry>
         <mesh filename="../meshes/SiZhouGuDing_3.3dxml"/>
       </geometry>
     </visual>
     <collision>
-      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <origin xyz="-0.02818048489 0.008918251595 -0.001255069422" rpy="1.084857693 -0.3847677736 -1.89448866"/>
       <geometry>
         <mesh filename="../meshes/SiZhouGuDing_3.3dxml"/>
       </geometry>
     </collision>
     <inertial>
-      <origin xyz="-3.101965407e-19 0.00327959788 -7.260794331e-18" rpy="0 0 0"/>
+      <origin xyz="-0.02638212066 0.009463013413 0.001432844809" rpy="0 0 0"/>
       <mass value="0.0248355"/>
-      <inertia ixx="7.20876e-06" ixy="-2.79981e-22" ixz="-6.95582e-22" iyy="9.23788e-06" iyz="2.59573e-21" izz="4.79877e-06"/>
+      <inertia ixx="6.34302e-06" ixy="1.02868e-06" ixz="1.72834e-06" iyy="6.78225e-06" iyz="-1.9056e-07" izz="8.12014e-06"/>
     </inertial>
   </link>
   <link name="SiZhouDianJiGuDing1_1">
@@ -583,21 +583,21 @@
   <link name="SiZhouBi_2">
     <!-- sw2robot key="SiZhouBi_2" appearance="color" density="1000" inertia="solidworks" -->
     <visual>
-      <origin xyz="0.002347678846 -0.001342334467 -0.001298673988" rpy="2.285113133 0.9606889934 -2.847458442"/>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
         <mesh filename="../meshes/SiZhouBi_2.3dxml"/>
       </geometry>
     </visual>
     <collision>
-      <origin xyz="0.002347678846 -0.001342334467 -0.001298673988" rpy="2.285113133 0.9606889934 -2.847458442"/>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
         <mesh filename="../meshes/SiZhouBi_2.3dxml"/>
       </geometry>
     </collision>
     <inertial>
-      <origin xyz="-0.006462371244 -0.002299835863 -0.01046021719" rpy="0 0 0"/>
+      <origin xyz="0.01249870654 0.0025 -4.844666396e-18" rpy="0 0 0"/>
       <mass value="0.00748479"/>
-      <inertia ixx="2.27183e-06" ixy="-4.15911e-07" ixz="-8.22482e-07" iyy="2.22444e-06" iyz="1.31909e-08" izz="1.46414e-06"/>
+      <inertia ixx="9.16526e-07" ixy="3.15039e-23" ixz="-7.61798e-23" iyy="2.96461e-06" iyz="-8.07794e-26" izz="2.07927e-06"/>
     </inertial>
   </link>
   <link name="SiZhouBi2_1">
@@ -1086,64 +1086,57 @@
     <!-- sw2robot-note: geo: free rotation about mate axis (1 DOF) -->
     <!-- sw2robot-drive: free; no motor on its axis -->
   </joint>
-  <joint name="XiaoBi_1_1__SiZhouBi_2" type="revolute">
-    <origin xyz="0.10627728 0.036760296 0.179562302" rpy="0 0 0"/>
+  <joint name="XiaoBi_1_1__SiZhouGuDing_3" type="revolute">
+    <origin xyz="0.08963257 0.033087263 0.157889455" rpy="0 0 0"/>
     <parent link="XiaoBi_1_1"/>
-    <child link="SiZhouBi_2"/>
-    <axis xyz="0.78255872 -0.44744492 -0.43289131"/>
+    <child link="SiZhouGuDing_3"/>
+    <axis xyz="-0.78255872 0.44744492 0.43289131"/>
     <limit lower="-3.14159" upper="3.14159" effort="10" velocity="3.14"/>
-    <!-- sw2robot-drive: shaft; rides with WuZhouGuDing_1__ZDT_X28_L32Motor_STEP_1 -->
+    <!-- sw2robot-drive: free; no motor on its axis -->
   </joint>
-  <joint name="SiZhouBi_2__WuZhouGuDing_1" type="revolute">
-    <origin xyz="0.00234768 -0.001342334 -0.001298674" rpy="0 0 0"/>
-    <parent link="SiZhouBi_2"/>
+  <joint name="SiZhouGuDing_3__WuZhouGuDing_1" type="revolute">
+    <origin xyz="0.01899239 0.002330699 0.020374173" rpy="0 0 0"/>
+    <parent link="SiZhouGuDing_3"/>
     <child link="WuZhouGuDing_1"/>
     <axis xyz="-0.78255872 0.44744492 0.43289131"/>
     <limit lower="-3.14159" upper="3.14159" effort="10" velocity="3.14"/>
-    <!-- mates: CONCENTRIC, CONCENTRIC -->
-    <!-- sw2robot-note: geo: free rotation about mate axis (2 DOF) -->
-    <!-- sw2robot-drive: shaft; rides with WuZhouGuDing_1__ZDT_X28_L32Motor_STEP_1 -->
+    <!-- sw2robot-drive: motor; turned by a motor (ZDT_X35_L40Motor_STEP_9) -->
   </joint>
-  <joint name="WuZhouGuDing_1__ZDT_X28_L32Motor_STEP_1" type="revolute">
-    <origin xyz="-0.05368697 0.029965157 0.029884428" rpy="0 0 0"/>
+  <joint name="WuZhouGuDing_1__ZDT_X28_L32Motor_STEP_1" type="fixed">
+    <origin xyz="0.02902204452 -0.002260503221 0.1297993366" rpy="-3.048530362 -0.4476977268 2.62218792"/>
     <parent link="WuZhouGuDing_1"/>
     <child link="ZDT_X28_L32Motor_STEP_1"/>
-    <axis xyz="-0.78255872 0.44744492 0.43289131"/>
-    <limit lower="-3.14159" upper="3.14159" effort="10" velocity="3.14"/>
+    <axis xyz="0 1 0"/>
     <!-- mates: WIDTH, WIDTH, COINCIDENT, WIDTH, WIDTH, COINCIDENT -->
-    <!-- sw2robot-note: geo: fully constrained; config sets revolute (inference said fixed) -->
-    <!-- sw2robot-drive: motor; turned by a motor (ZDT_X35_L40Motor_STEP_9) -->
+    <!-- sw2robot-note: geo: fully constrained -->
   </joint>
   <joint name="DiPan1_1__c_75mmMaiLun_You_stp_1" type="fixed">
     <origin xyz="0.113 -0.0325 -0.1375" rpy="0 -0.7237525514 1.570796327"/>
     <parent link="base_link"/>
     <child link="c_75mmMaiLun_You_stp_1"/>
   </joint>
-  <joint name="c_75mmMaiLun_You_stp_1__c_75mmMaiLun_You_stp_2" type="fixed">
-    <origin xyz="0.1821053334 0 0.2060646683" rpy="0 0.1415054516 0"/>
-    <parent link="c_75mmMaiLun_You_stp_1"/>
+  <joint name="DiPan1_1__c_75mmMaiLun_You_stp_2" type="fixed">
+    <origin xyz="0.113 -0.0325 0.1375" rpy="0 -0.5822470998 1.570796327"/>
+    <parent link="base_link"/>
     <child link="c_75mmMaiLun_You_stp_2"/>
-    <axis xyz="0 -1 0"/>
-    <!-- mates: COINCIDENT, COINCIDENT -->
-    <!-- sw2robot-note: geo: under-constrained (3 DOF) -> fixed; verify -->
   </joint>
   <joint name="DiPan1_1__c_75mmMaiLun_Zuo_stp_1" type="fixed">
     <origin xyz="-0.108502758 -0.0325 -0.1375" rpy="0 -1.550138159 1.570796327"/>
     <parent link="base_link"/>
     <child link="c_75mmMaiLun_Zuo_stp_1"/>
   </joint>
-  <joint name="c_75mmMaiLun_Zuo_stp_1__c_75mmMaiLun_Zuo_stp_2" type="fixed">
-    <origin xyz="0.2749413226 0 0.005680592123" rpy="3.141592654 0.8054802081 -3.141592654"/>
-    <parent link="c_75mmMaiLun_Zuo_stp_1"/>
+  <joint name="DiPan1_1__c_75mmMaiLun_Zuo_stp_2" type="fixed">
+    <origin xyz="-0.108502758 -0.0325 0.1375" rpy="0 0.7859742866 1.570796327"/>
+    <parent link="base_link"/>
     <child link="c_75mmMaiLun_Zuo_stp_2"/>
-    <axis xyz="0 1 0"/>
+  </joint>
+  <joint name="SiZhouGuDing_3__DM_J4340_2EC_V1_1_3d_20260325_1_stp_1" type="fixed">
+    <origin xyz="-0.03259469437 0.007581096006 -0.007852740951" rpy="-1.6928629 0.599299957 0.0799825371"/>
+    <parent link="SiZhouGuDing_3"/>
+    <child link="DM_J4340_2EC_V1_1_3d_20260325_1_stp_1"/>
+    <axis xyz="0 -1 0"/>
     <!-- mates: COINCIDENT, COINCIDENT -->
     <!-- sw2robot-note: geo: under-constrained (3 DOF) -> fixed; verify -->
-  </joint>
-  <joint name="SiZhouBi_2__DM_J4340_2EC_V1_1_3d_20260325_1_stp_1" type="fixed">
-    <origin xyz="-0.04923940437 0.003908063006 -0.02952558795" rpy="-1.6928629 0.599299957 0.0799825371"/>
-    <parent link="SiZhouBi_2"/>
-    <child link="DM_J4340_2EC_V1_1_3d_20260325_1_stp_1"/>
   </joint>
   <joint name="DaBi2_1_1__S3M_D18d4H11_1" type="fixed">
     <origin xyz="-0.02456843792 0.0252647989 -0.08253531955" rpy="0.08846287894 0.599299957 0.0799825371"/>
@@ -1181,51 +1174,41 @@
     <!-- mates: COINCIDENT, COINCIDENT, COINCIDENT, COINCIDENT, COINCIDENT, COINCIDENT -->
     <!-- sw2robot-note: geo: fully constrained -->
   </joint>
-  <joint name="c_75mmMaiLun_Zuo_stp_1__ZDT_X35_L40Motor_STEP_1" type="fixed">
-    <origin xyz="0.004394913819 -0.00550275801 -0.002376155115" rpy="1.570796327 1.550138159 0"/>
-    <parent link="c_75mmMaiLun_Zuo_stp_1"/>
+  <joint name="DiPan1_1__ZDT_X35_L40Motor_STEP_1" type="fixed">
+    <origin xyz="-0.103 -0.03003356748 -0.1331551075" rpy="1.570796327 0 1.570796327"/>
+    <parent link="base_link"/>
     <child link="ZDT_X35_L40Motor_STEP_1"/>
     <axis xyz="0 0 -1"/>
-    <!-- mates: CONCENTRIC, CONCENTRIC -->
-    <!-- sw2robot-note: geo: free rotation about mate axis (2 DOF); config sets fixed (inference said revolute) -->
   </joint>
-  <joint name="ZDT_X35_L40Motor_STEP_1__ZDT_X35_L40Motor_STEP_2" type="fixed">
-    <origin xyz="0 0.2663102149 0.206" rpy="-3.141592654 0 0"/>
-    <parent link="ZDT_X35_L40Motor_STEP_1"/>
+  <joint name="DiPan1_1__ZDT_X35_L40Motor_STEP_2" type="fixed">
+    <origin xyz="0.103 -0.03003356748 0.1331551075" rpy="-1.570796327 0 1.570796327"/>
+    <parent link="base_link"/>
     <child link="ZDT_X35_L40Motor_STEP_2"/>
-    <axis xyz="-1 0 0"/>
-    <!-- mates: COINCIDENT, COINCIDENT -->
-    <!-- sw2robot-note: geo: under-constrained (3 DOF) -> fixed; verify -->
+    <axis xyz="0 0 -1"/>
   </joint>
-  <joint name="ZDT_X35_L40Motor_STEP_1__ZDT_X35_L40Motor_STEP_3" type="fixed">
-    <origin xyz="0 -0.008689785092 0.206" rpy="-3.141592654 0 0"/>
-    <parent link="ZDT_X35_L40Motor_STEP_1"/>
+  <joint name="DiPan1_1__ZDT_X35_L40Motor_STEP_3" type="fixed">
+    <origin xyz="0.103 -0.03003356748 -0.1418448925" rpy="-1.570796327 0 1.570796327"/>
+    <parent link="base_link"/>
     <child link="ZDT_X35_L40Motor_STEP_3"/>
-    <axis xyz="0 0 1"/>
-    <!-- mates: COINCIDENT, COINCIDENT, COINCIDENT, COINCIDENT -->
-    <!-- sw2robot-note: geo: 1 DOF pure translation; config sets fixed (inference said prismatic) -->
+    <axis xyz="0 0 -1"/>
   </joint>
-  <joint name="ZDT_X35_L40Motor_STEP_1__ZDT_X35_L40Motor_STEP_4" type="fixed">
-    <origin xyz="0 0.275 0" rpy="0 0 0"/>
-    <parent link="ZDT_X35_L40Motor_STEP_1"/>
+  <joint name="DiPan1_1__ZDT_X35_L40Motor_STEP_4" type="fixed">
+    <origin xyz="-0.103 -0.03003356748 0.1418448925" rpy="1.570796327 0 1.570796327"/>
+    <parent link="base_link"/>
     <child link="ZDT_X35_L40Motor_STEP_4"/>
-    <axis xyz="0 1 0"/>
-    <!-- mates: COINCIDENT, COINCIDENT, COINCIDENT, COINCIDENT -->
-    <!-- sw2robot-note: geo: 1 DOF pure translation; config sets fixed (inference said prismatic) -->
+    <axis xyz="0 0 -1"/>
   </joint>
-  <joint name="S3M_D18d4H11_1__ZDT_X35_L40Motor_STEP_6" type="fixed">
-    <origin xyz="-0.0135 0.004988800859 0.0002706410882" rpy="1.570796327 1.000297263 1.570796327"/>
-    <parent link="S3M_D18d4H11_1"/>
+  <joint name="DaBi2_1_1__ZDT_X35_L40Motor_STEP_6" type="fixed">
+    <origin xyz="-0.03567589617 0.02933574024 -0.07433390574" rpy="2.410804959 0.7113355409 2.280278587"/>
+    <parent link="DaBi2_1_1"/>
     <child link="ZDT_X35_L40Motor_STEP_6"/>
-    <axis xyz="0 0 1"/>
-    <!-- mates: CONCENTRIC, DISTANCE, CONCENTRIC, DISTANCE -->
-    <!-- sw2robot-note: geo: free rotation about mate axis (1 DOF); config sets fixed (inference said revolute) -->
+    <axis xyz="0 0 -1"/>
   </joint>
   <joint name="XiaoBi_1_1__ZDT_X35_L40Motor_STEP_7" type="fixed">
     <origin xyz="0.04699790755 0.03357032933 0.05211868695" rpy="-0.1763964555 -0.9606889934 0.2941342111"/>
     <parent link="XiaoBi_1_1"/>
     <child link="ZDT_X35_L40Motor_STEP_7"/>
-    <axis xyz="0 0 1"/>
+    <axis xyz="0 0 -1"/>
     <!-- mates: PARALLEL, PARALLEL -->
     <!-- sw2robot-note: geo: under-constrained (4 DOF) -> fixed; verify -->
   </joint>
@@ -1241,6 +1224,7 @@
     <origin xyz="0.02258864668 -0.007182081288 -0.01064810239" rpy="-0.7143168066 -0.9606889934 0.2941342111"/>
     <parent link="WuZhouGuDing_1"/>
     <child link="ZDT_X35_L40Motor_STEP_9"/>
+    <axis xyz="0 0 -1"/>
   </joint>
   <joint name="DaBi2_1_1__angular_contact_ball_bearings_gb_3" type="fixed">
     <origin xyz="0.01316945702 0.001055577831 -0.009025032966" rpy="0.08846287905 0.599299957 0.0799825371"/>
@@ -1262,48 +1246,39 @@
     <child link="angular_contact_ball_bearings_gb_5"/>
     <axis xyz="-1 0 0"/>
   </joint>
-  <joint name="ZDT_X35_L40Motor_STEP_6__JianSuQiL43D36_1" type="fixed">
-    <origin xyz="-0.08299271377 0.02368215442 0.065" rpy="1.570796327 0 -2.966221567"/>
-    <parent link="ZDT_X35_L40Motor_STEP_6"/>
+  <joint name="DaBi2_1_1__JianSuQiL43D36_1" type="fixed">
+    <origin xyz="0.06543572978 0.005244904071 -0.04484313282" rpy="-0.7448720667 -0.5879063974 -1.018091757"/>
+    <parent link="DaBi2_1_1"/>
     <child link="JianSuQiL43D36_1"/>
-    <axis xyz="0 -1 0"/>
-    <!-- mates: COINCIDENT, COINCIDENT -->
-    <!-- sw2robot-note: geo: under-constrained (3 DOF) -> fixed; verify -->
   </joint>
-  <joint name="S3M_D18d8H11_1__JianSuQiL43D36_2" type="fixed">
-    <origin xyz="-0.0215 0 0" rpy="3.141592654 0.4886076469 1.570796327"/>
-    <parent link="S3M_D18d8H11_1"/>
+  <joint name="XiaoBi_1_1__JianSuQiL43D36_2" type="fixed">
+    <origin xyz="-0.02510426954 -0.002012195994 0.0172039688" rpy="-2.337750094 0.6706906062 2.223552058"/>
+    <parent link="XiaoBi_1_1"/>
     <child link="JianSuQiL43D36_2"/>
-    <axis xyz="0 -1 0"/>
-    <!-- mates: CONCENTRIC, DISTANCE, CONCENTRIC, DISTANCE -->
-    <!-- sw2robot-note: geo: free rotation about mate axis (1 DOF); config sets fixed (inference said revolute) -->
   </joint>
-  <joint name="SiZhouBi_2__SiZhouGuDing_3" type="fixed">
-    <origin xyz="-0.04482519489 0.005245218595 -0.02292791642" rpy="1.084857693 -0.3847677736 -1.89448866"/>
-    <parent link="SiZhouBi_2"/>
-    <child link="SiZhouGuDing_3"/>
-    <axis xyz="0 0 1"/>
+  <joint name="SiZhouGuDing_3__SiZhouDianJiGuDing1_1" type="fixed">
+    <origin xyz="-0.03314304337 0.007414989721 -0.008672327477" rpy="1.448729754 0.599299957 0.0799825371"/>
+    <parent link="SiZhouGuDing_3"/>
+    <child link="SiZhouDianJiGuDing1_1"/>
+    <axis xyz="0 1 0"/>
+    <!-- mates: CONCENTRIC, CONCENTRIC -->
+    <!-- sw2robot-note: geo: free rotation about mate axis (2 DOF); config sets fixed (inference said revolute) -->
+  </joint>
+  <joint name="SiZhouGuDing_3__SiZhouDianJiGuDing2_1" type="fixed">
+    <origin xyz="-0.06179427881 -0.001264063638 -0.05149572343" rpy="-3.01952608 -0.599299957 -3.061610116"/>
+    <parent link="SiZhouGuDing_3"/>
+    <child link="SiZhouDianJiGuDing2_1"/>
+  </joint>
+  <joint name="SiZhouGuDing_3__SiZhouBi_2" type="fixed">
+    <origin xyz="0.01899238885 0.002330698533 0.02037417301" rpy="2.285113133 0.9606889934 -2.847458442"/>
+    <parent link="SiZhouGuDing_3"/>
+    <child link="SiZhouBi_2"/>
+    <axis xyz="0 1 0"/>
     <!-- mates: COINCIDENT, COINCIDENT, CONCENTRIC, COINCIDENT, COINCIDENT, CONCENTRIC -->
     <!-- sw2robot-note: geo: fully constrained -->
   </joint>
-  <joint name="DM_J4340_2EC_V1_1_3d_20260325_1_stp_1__SiZhouDianJiGuDing1_1" type="fixed">
-    <origin xyz="0 0.001 0" rpy="3.141592654 0 0"/>
-    <parent link="DM_J4340_2EC_V1_1_3d_20260325_1_stp_1"/>
-    <child link="SiZhouDianJiGuDing1_1"/>
-    <axis xyz="0 1 0"/>
-    <!-- mates: CONCENTRIC, CONCENTRIC, COINCIDENT, CONCENTRIC, CONCENTRIC, COINCIDENT -->
-    <!-- sw2robot-note: geo: fully constrained -->
-  </joint>
-  <joint name="DM_J4340_2EC_V1_1_3d_20260325_1_stp_1__SiZhouDianJiGuDing2_1" type="fixed">
-    <origin xyz="0 0.05325 0" rpy="1.570796327 0 3.141592654"/>
-    <parent link="DM_J4340_2EC_V1_1_3d_20260325_1_stp_1"/>
-    <child link="SiZhouDianJiGuDing2_1"/>
-    <axis xyz="0 0 -1"/>
-    <!-- mates: COINCIDENT, CONCENTRIC, COINCIDENT, CONCENTRIC -->
-    <!-- sw2robot-note: geo: free rotation about mate axis (1 DOF); config sets fixed (inference said revolute) -->
-  </joint>
   <joint name="SiZhouGuDing_3__SiZhouBi2_1" type="fixed">
-    <origin xyz="0 0.0425 0.0305" rpy="-1.570796327 0 -1.570796327"/>
+    <origin xyz="-0.02874369332 0.02962483883 0.0467805428" rpy="-0.8564795202 0.9606889934 -2.847458442"/>
     <parent link="SiZhouGuDing_3"/>
     <child link="SiZhouBi2_1"/>
     <axis xyz="0 -1 0"/>
@@ -1318,13 +1293,10 @@
     <!-- mates: CONCENTRIC, PARALLEL, COINCIDENT, CONCENTRIC, PARALLEL, COINCIDENT -->
     <!-- sw2robot-note: geo: only axial slide along a fastener axis -->
   </joint>
-  <joint name="DaBi2_2_2__DaBiDianJiGuDing_1" type="fixed">
-    <origin xyz="0 0 0.037" rpy="1.570796327 0 0"/>
-    <parent link="DaBi2_2_2"/>
+  <joint name="DaBi2_1_1__DaBiDianJiGuDing_1" type="fixed">
+    <origin xyz="0.03045436612 0.002441024304 -0.02087038882" rpy="-1.917967141 0.9274798187 2.796877113"/>
+    <parent link="DaBi2_1_1"/>
     <child link="DaBiDianJiGuDing_1"/>
-    <axis xyz="0 0 -1"/>
-    <!-- mates: COINCIDENT, COINCIDENT, COINCIDENT, COINCIDENT -->
-    <!-- sw2robot-note: geo: only axial slide along a fastener axis -->
   </joint>
   <joint name="XiaoBi_1_1__XiaoBi_2" type="fixed">
     <origin xyz="-0.05761636047 -0.004618154837 0.0394845191" rpy="-0.1763964555 -0.9606889934 0.2941342111"/>
@@ -1334,13 +1306,13 @@
     <!-- mates: PARALLEL, PARALLEL -->
     <!-- sw2robot-note: geo: under-constrained (4 DOF) -> fixed; verify -->
   </joint>
-  <joint name="JianSuQiL43D36_2__XiaoBiDianJiGuDing_1" type="fixed">
-    <origin xyz="0 0.0195 0" rpy="0 0.8407099219 -3.141592654"/>
-    <parent link="JianSuQiL43D36_2"/>
+  <joint name="XiaoBi_1_1__XiaoBiDianJiGuDing_1" type="fixed">
+    <origin xyz="-0.009053996805 -0.0007257099835 0.006204709786" rpy="1.394399871 -0.9606889934 0.2941342111"/>
+    <parent link="XiaoBi_1_1"/>
     <child link="XiaoBiDianJiGuDing_1"/>
-    <axis xyz="0 -1 0"/>
-    <!-- mates: CONCENTRIC, CONCENTRIC -->
-    <!-- sw2robot-note: geo: free rotation about mate axis (2 DOF); config sets fixed (inference said revolute) -->
+    <axis xyz="0 0 -1"/>
+    <!-- mates: PARALLEL, DISTANCE, PARALLEL, DISTANCE -->
+    <!-- sw2robot-note: geo: under-constrained (2 DOF) -> fixed; verify -->
   </joint>
   <joint name="JiXieBiDiZuo_1__JiXieBiDiZuoGuDing_2" type="fixed">
     <origin xyz="-0.004679449322 0.02528071557 -0.003871455859" rpy="-2.88349961 0.9479033621 -2.747358649"/>
@@ -1362,15 +1334,13 @@
     <origin xyz="0.0172849123 0.001385446547 -0.01184535628" rpy="1.087635137 -0.8802231957 0.6775461459"/>
     <parent link="XiaoBi_1_1"/>
     <child link="FaLand4D10H10D22_1"/>
-    <axis xyz="0 1 0"/>
+    <axis xyz="0 -1 0"/>
   </joint>
-  <joint name="DaBi2_2_2__FaLand4D10H10D22_2" type="fixed">
-    <origin xyz="0 0 -0.003" rpy="1.570796327 0 -0.1877129132"/>
-    <parent link="DaBi2_2_2"/>
+  <joint name="DaBi2_1_1__FaLand4D10H10D22_2" type="fixed">
+    <origin xyz="-0.00246927026 -0.0001979213592 0.001692193763" rpy="-1.661313078 0.9686856273 3.111884803"/>
+    <parent link="DaBi2_1_1"/>
     <child link="FaLand4D10H10D22_2"/>
-    <axis xyz="0 1 0"/>
-    <!-- mates: COINCIDENT, COINCIDENT -->
-    <!-- sw2robot-note: geo: free rotation about mate axis (2 DOF); config sets fixed (inference said revolute) -->
+    <axis xyz="0 -1 0"/>
   </joint>
   <joint name="WuZhouGuDing_1__FaLand4D10H10D22_3" type="fixed">
     <origin xyz="-0.05556167056 0.03176858906 0.03073528288" rpy="-2.329037189 -0.9319987049 0.3482655724"/>
@@ -1380,13 +1350,13 @@
     <!-- mates: CONCENTRIC, COINCIDENT, CONCENTRIC, COINCIDENT -->
     <!-- sw2robot-note: geo: free rotation about mate axis (1 DOF); config sets fixed (inference said revolute) -->
   </joint>
-  <joint name="ZDT_X35_L40Motor_STEP_9__FaLand5D15H12D28_1" type="fixed">
-    <origin xyz="-0.002466432519 -0.004344892546 0.0155" rpy="1.570796327 0 0.9169047308"/>
-    <parent link="ZDT_X35_L40Motor_STEP_9"/>
+  <joint name="WuZhouGuDing_1__FaLand5D15H12D28_1" type="fixed">
+    <origin xyz="0.007825586085 -0.004474449696 -0.004328913068" rpy="0.4576876315 -0.2019897473 0.9528920596"/>
+    <parent link="WuZhouGuDing_1"/>
     <child link="FaLand5D15H12D28_1"/>
     <axis xyz="0 -1 0"/>
-    <!-- mates: CONCENTRIC, DISTANCE, CONCENTRIC, DISTANCE -->
-    <!-- sw2robot-note: geo: free rotation about mate axis (1 DOF); config sets fixed (inference said revolute) -->
+    <!-- mates: COINCIDENT, COINCIDENT -->
+    <!-- sw2robot-note: geo: under-constrained (3 DOF) -> fixed; verify -->
   </joint>
   <joint name="DaBi2_1_1__FaLand8D16H10D32_1" type="fixed">
     <origin xyz="0.08971691162 0.007191126498 -0.06148303748" rpy="1.274737611 -0.9400828817 0.4411072909"/>
@@ -1402,13 +1372,13 @@
     <child link="FaLand8D16H10D32_4"/>
     <axis xyz="0 -1 0"/>
   </joint>
-  <joint name="ZDT_X35_L40Motor_STEP_1__DianJiGuDing_2" type="fixed">
-    <origin xyz="-0.002466432519 -0.004344892546 0.0305" rpy="-1.570796327 0 1.570796327"/>
-    <parent link="ZDT_X35_L40Motor_STEP_1"/>
+  <joint name="DiPan1_1__DianJiGuDing_2" type="fixed">
+    <origin xyz="-0.0725 -0.0325 -0.1375" rpy="-1.582018702 -1.570796327 -3.130370278"/>
+    <parent link="base_link"/>
     <child link="DianJiGuDing_2"/>
-    <axis xyz="0 1 0"/>
-    <!-- mates: COINCIDENT, CONCENTRIC, COINCIDENT, CONCENTRIC -->
-    <!-- sw2robot-note: geo: free rotation about mate axis (1 DOF); config sets fixed (inference said revolute) -->
+    <axis xyz="0 0 -1"/>
+    <!-- mates: PARALLEL, PARALLEL -->
+    <!-- sw2robot-note: geo: under-constrained (4 DOF) -> fixed; verify -->
   </joint>
   <joint name="DiPan1_1__ZhuanZhouDianPian_1" type="fixed">
     <origin xyz="0 0.01 0" rpy="0 0 -3.141592654"/>
@@ -1418,36 +1388,24 @@
     <!-- mates: COINCIDENT, CONCENTRIC, PARALLEL, COINCIDENT, CONCENTRIC, PARALLEL -->
     <!-- sw2robot-note: fastener welded fixed -->
   </joint>
-  <joint name="ZhuanZhouDianPian_1__ZhuanZhouDianPian_2" type="fixed">
-    <origin xyz="0 0.012 0" rpy="0 0 0"/>
-    <parent link="ZhuanZhouDianPian_1"/>
+  <joint name="DiPan1_1__ZhuanZhouDianPian_2" type="fixed">
+    <origin xyz="0 -0.002 0" rpy="0 0 -3.141592654"/>
+    <parent link="base_link"/>
     <child link="ZhuanZhouDianPian_2"/>
-    <axis xyz="0 1 0"/>
-    <!-- mates: CONCENTRIC, DISTANCE, PARALLEL, CONCENTRIC, DISTANCE, PARALLEL -->
-    <!-- sw2robot-note: fastener welded fixed -->
   </joint>
-  <joint name="ZhuanZhouDianPian_2__ZhuanZhouDianPian_3" type="fixed">
-    <origin xyz="0 0.018 0" rpy="0 0 0"/>
-    <parent link="ZhuanZhouDianPian_2"/>
+  <joint name="DiPan1_1__ZhuanZhouDianPian_3" type="fixed">
+    <origin xyz="0 -0.02 0" rpy="0 0 -3.141592654"/>
+    <parent link="base_link"/>
     <child link="ZhuanZhouDianPian_3"/>
-    <axis xyz="0 1 0"/>
-    <!-- mates: CONCENTRIC, PARALLEL, DISTANCE, CONCENTRIC, PARALLEL, DISTANCE -->
-    <!-- sw2robot-note: fastener welded fixed -->
   </joint>
-  <joint name="ZDT_X35_L40Motor_STEP_4__LunZhouFaLan1_1" type="fixed">
-    <origin xyz="-0.002466432519 -0.004344892546 0.0215" rpy="-1.570796327 0 -2.829058716"/>
-    <parent link="ZDT_X35_L40Motor_STEP_4"/>
+  <joint name="DiPan1_1__LunZhouFaLan1_1" type="fixed">
+    <origin xyz="-0.0815 -0.0325 0.1375" rpy="-3.141592654 0.3125339373 -1.570796327"/>
+    <parent link="base_link"/>
     <child link="LunZhouFaLan1_1"/>
-    <axis xyz="0 -1 0"/>
-    <!-- mates: COINCIDENT, COINCIDENT -->
-    <!-- sw2robot-note: geo: under-constrained (3 DOF) -> fixed; verify -->
   </joint>
-  <joint name="c_75mmMaiLun_Zuo_stp_1__LunZhouFaLan1_2" type="fixed">
-    <origin xyz="0 -0.01506704645 0" rpy="-3.141592654 -1.028969671 -3.141592654"/>
-    <parent link="c_75mmMaiLun_Zuo_stp_1"/>
+  <joint name="DiPan1_1__LunZhouFaLan1_2" type="fixed">
+    <origin xyz="-0.09343571156 -0.0325 -0.1375" rpy="-3.141592654 0.5211684879 -1.570796327"/>
+    <parent link="base_link"/>
     <child link="LunZhouFaLan1_2"/>
-    <axis xyz="0 -1 0"/>
-    <!-- mates: CONCENTRIC, CONCENTRIC -->
-    <!-- sw2robot-note: geo: free rotation about mate axis (2 DOF); config sets fixed (inference said revolute) -->
   </joint>
 </robot>

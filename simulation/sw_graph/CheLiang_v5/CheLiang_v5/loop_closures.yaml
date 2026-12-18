@@ -28,6 +28,10 @@ closures:
   link_b: SiZhouBi2_1
   point: [-0.0087533, 0.14237403, 0.10617168]
   axis: [0.84193086, -0.511452, -0.17195719]
+- link_a: WuZhouGuDing_1
+  link_b: SiZhouBi_2
+  point: [0.04260448, 0.11117545, 0.09568229]
+  axis: [-0.84193086, 0.511452, 0.17195719]
 dependent: []
 independent: [DaBi2_1_1__XiaoBi_1_1, DiPan1_1__JiXieBiDiZuo_1, JiXieBiDiZuo_1__DaBi2_1_1,
-  SiZhouBi_2__WuZhouGuDing_1, WuZhouGuDing_1__ZDT_X28_L32Motor_STEP_1, XiaoBi_1_1__SiZhouBi_2]
+  SiZhouGuDing_3__WuZhouGuDing_1, XiaoBi_1_1__SiZhouGuDing_3]

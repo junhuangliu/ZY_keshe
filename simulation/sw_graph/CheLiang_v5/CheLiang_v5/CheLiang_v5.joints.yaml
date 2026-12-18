@@ -27,13 +27,13 @@ joints:
     lower: -3.14159
     upper: 3.14159
   - parent: 小臂_1-1
-    child:  四轴臂-2
+    child:  四轴固定-3
     type:   revolute
-    axis_dir: [0.782558724, -0.447444923, -0.432891308]
-    axis_point: [-1.17466071, 0.434377177, -0.429585754]
+    axis_dir: [-0.782558724, 0.447444923, 0.432891308]
+    axis_point: [-1.19130542, 0.430704144, -0.451258601]
     lower: -3.14159
     upper: 3.14159
-  - parent: 四轴臂-2
+  - parent: 四轴固定-3
     child:  五轴固定-1
     type:   revolute
     axis_dir: [-0.782558724, 0.447444923, 0.432891308]
@@ -42,24 +42,20 @@ joints:
     upper: 3.14159
   - parent: 五轴固定-1
     child:  ZDT_X28_L32Motor.STEP-1
-    type:   revolute
-    axis_dir: [-0.782558724, 0.447444923, 0.432891308]
-    axis_point: [-1.226, 0.463, -0.401]
-    lower: -3.14159
-    upper: 3.14159
+    type:   fixed
   - parent: 底盘1-1
     child:  75mm麦轮_右.stp-1
     type:   fixed
-  - parent: 75mm麦轮_右.stp-1
+  - parent: 底盘1-1
     child:  75mm麦轮_右.stp-2
     type:   fixed
   - parent: 底盘1-1
     child:  75mm麦轮_左.stp-1
     type:   fixed
-  - parent: 75mm麦轮_左.stp-1
+  - parent: 底盘1-1
     child:  75mm麦轮_左.stp-2
     type:   fixed
-  - parent: 四轴臂-2
+  - parent: 四轴固定-3
     child:  DM-J4340-2EC-V1.1_3d_20260325_1.stp-1
     type:   fixed
   - parent: 大臂2_1-1
@@ -80,19 +76,19 @@ joints:
   - parent: 底盘1-1
     child:  TXCE-H7-1515-L310嘉立创FA（www.jlcfa.com）-2
     type:   fixed
-  - parent: 75mm麦轮_左.stp-1
+  - parent: 底盘1-1
     child:  ZDT_X35_L40Motor.STEP-1
     type:   fixed
-  - parent: ZDT_X35_L40Motor.STEP-1
+  - parent: 底盘1-1
     child:  ZDT_X35_L40Motor.STEP-2
     type:   fixed
-  - parent: ZDT_X35_L40Motor.STEP-1
+  - parent: 底盘1-1
     child:  ZDT_X35_L40Motor.STEP-3
     type:   fixed
-  - parent: ZDT_X35_L40Motor.STEP-1
+  - parent: 底盘1-1
     child:  ZDT_X35_L40Motor.STEP-4
     type:   fixed
-  - parent: S3M_D18d4H11-1
+  - parent: 大臂2_1-1
     child:  ZDT_X35_L40Motor.STEP-6
     type:   fixed
   - parent: 小臂_1-1
@@ -113,20 +109,20 @@ joints:
   - parent: 五轴固定-1
     child:  angular contact ball bearings gb-5
     type:   fixed
-  - parent: ZDT_X35_L40Motor.STEP-6
+  - parent: 大臂2_1-1
     child:  减速器L43D36-1
     type:   fixed
-  - parent: S3M_D18d8H11-1
+  - parent: 小臂_1-1
     child:  减速器L43D36-2
     type:   fixed
-  - parent: 四轴臂-2
-    child:  四轴固定-3
-    type:   fixed
-  - parent: DM-J4340-2EC-V1.1_3d_20260325_1.stp-1
+  - parent: 四轴固定-3
     child:  四轴电机固定1-1
     type:   fixed
-  - parent: DM-J4340-2EC-V1.1_3d_20260325_1.stp-1
+  - parent: 四轴固定-3
     child:  四轴电机固定2-1
+    type:   fixed
+  - parent: 四轴固定-3
+    child:  四轴臂-2
     type:   fixed
   - parent: 四轴固定-3
     child:  四轴臂2-1
@@ -134,13 +130,13 @@ joints:
   - parent: 大臂2_1-1
     child:  大臂2_2-2
     type:   fixed
-  - parent: 大臂2_2-2
+  - parent: 大臂2_1-1
     child:  大臂电机固定-1
     type:   fixed
   - parent: 小臂_1-1
     child:  小臂-2
     type:   fixed
-  - parent: 减速器L43D36-2
+  - parent: 小臂_1-1
     child:  小臂电机固定-1
     type:   fixed
   - parent: 机械臂底座-1
@@ -152,13 +148,13 @@ joints:
   - parent: 小臂_1-1
     child:  法兰d4D10H10D22-1
     type:   fixed
-  - parent: 大臂2_2-2
+  - parent: 大臂2_1-1
     child:  法兰d4D10H10D22-2
     type:   fixed
   - parent: 五轴固定-1
     child:  法兰d4D10H10D22-3
     type:   fixed
-  - parent: ZDT_X35_L40Motor.STEP-9
+  - parent: 五轴固定-1
     child:  法兰d5D15H12D28-1
     type:   fixed
   - parent: 大臂2_1-1
@@ -167,21 +163,21 @@ joints:
   - parent: 小臂_1-1
     child:  法兰d8D16H10D32-4
     type:   fixed
-  - parent: ZDT_X35_L40Motor.STEP-1
+  - parent: 底盘1-1
     child:  电机固定-2
     type:   fixed
   - parent: 底盘1-1
     child:  转轴垫片-1
     type:   fixed
-  - parent: 转轴垫片-1
+  - parent: 底盘1-1
     child:  转轴垫片-2
     type:   fixed
-  - parent: 转轴垫片-2
+  - parent: 底盘1-1
     child:  转轴垫片-3
     type:   fixed
-  - parent: ZDT_X35_L40Motor.STEP-4
+  - parent: 底盘1-1
     child:  轮轴法兰1-1
     type:   fixed
-  - parent: 75mm麦轮_左.stp-1
+  - parent: 底盘1-1
     child:  轮轴法兰1-2
     type:   fixed

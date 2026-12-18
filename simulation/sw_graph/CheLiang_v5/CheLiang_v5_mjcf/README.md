@@ -14,5 +14,5 @@ Load it with:
 
 What the exporter derived from the CAD, rather than guessed:
 
-* joint damping from each joint's own `effort / velocity` (N*m*s/rad): 3.185 on 6 joints
+* joint damping from each joint's own `effort / velocity` (N*m*s/rad): 3.185 on 5 joints
 * `home` keyframe with the base at 0 m, the height at which nothing is below the floor

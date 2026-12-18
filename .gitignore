@@ -56,3 +56,23 @@ Thumbs.db
 .DS_Store
 __pycache__/
 *.pyc
+
+# SW lock files (never commit)
+~$*.SLDPRT
+~$*.SLDASM
+~$*.sldprt
+~$*.sldasm
+
+# probe/scratch scripts and dumps (rebuildable)
+simulation/*.py
+!simulation/view_v5_arm.py
+!simulation/build_v5.py
+!simulation/build_v5_yaml2.py
+!simulation/make_v5_settle.py
+!simulation/finalize_v5.py
+simulation/sw_tree.json
+simulation/sw_mates.json
+
+# chain2 debug screenshots
+simulation/v5_chain2/
+simulation/v5_45cluster.png
